@@ -1,0 +1,109 @@
+/*
+ * The studio, "stage monitor": the clips are the light, everything around them is dark and quiet.
+ * One loud thing: template names in the poster face, large, over clips that play edge to edge. Tokens only.
+ */
+.fs-root { --fs-light: var(--ds-slate-0); display: grid; gap: var(--ds-s-6); padding-bottom: 7.5rem; }
+.fs-head { display: grid; gap: var(--ds-s-4); max-width: 46rem; }
+:root:has([data-ui]) .fs-root .fs-head-title, :root .fs-root .fs-head-title { font-weight: 400; font-family: var(--fs-poster), var(--ds-font-display); font-size: clamp(2.5rem, 6vw, 4.25rem); line-height: 0.95; letter-spacing: 0.005em; color: var(--ds-ink); }
+.fs-head-lead { font-size: 1rem; line-height: 1.5rem; color: var(--ds-ink-2); max-width: 60ch; }
+
+/* explore: one hero, then tall cards */
+.fs-explore { display: grid; gap: var(--ds-s-4); }
+.fs-rest { display: grid; gap: var(--ds-s-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+.fs-card { position: relative; display: block; overflow: hidden; isolation: isolate; aspect-ratio: 4 / 3; max-height: 26rem; width: 100%; border-radius: var(--ds-r-sheet); background: var(--ds-sunken); color: var(--fs-light); text-decoration: none; box-shadow: var(--ds-shadow-2); }
+.fs-card.fs-hero { aspect-ratio: auto; max-height: none; min-height: 30rem; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--ds-s-6); padding: var(--ds-s-6); }
+.fs-hero .fs-card-backdrop { position: absolute; inset: -10%; width: 120%; height: 120%; object-fit: cover; filter: blur(40px) saturate(1.3); opacity: 0.55; z-index: -1; }
+.fs-hero .fs-card-media { position: relative; inset: auto; grid-column: 2; grid-row: 1; width: auto; height: min(27rem, 58vh); aspect-ratio: 9 / 16; border-radius: var(--ds-r-card); box-shadow: var(--ds-shadow-3); }
+.fs-hero .fs-card-shade { display: none; }
+.fs-hero .fs-card-text { position: relative; inset: auto; grid-column: 1; grid-row: 1; padding: 0; align-self: end; }
+.fs-hero .fs-card-tag { z-index: 1; }
+.fs-card-media { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.001); transition: transform var(--ds-dur-move) var(--ds-ease-smooth); }
+.fs-card-shade { position: absolute; inset: 0; background: linear-gradient(to top, color-mix(in oklab, var(--ds-slate-950) 92%, transparent) 0%, color-mix(in oklab, var(--ds-slate-950) 35%, transparent) 38%, transparent 62%); }
+.fs-card-text { position: absolute; inset: auto 0 0 0; display: grid; gap: var(--ds-s-2); padding: var(--ds-s-5); }
+.fs-card-title { font-family: var(--fs-poster), var(--ds-font-display); font-size: clamp(1.9rem, 2.6vw, 2.6rem); line-height: 0.95; letter-spacing: 0.01em; color: var(--fs-light); text-wrap: balance; }
+.fs-hero .fs-card-title { font-size: clamp(2.6rem, 5vw, 4.5rem); max-width: 12ch; }
+.fs-card-sub { font-size: 0.875rem; line-height: 1.25rem; color: color-mix(in oklab, var(--fs-light) 78%, transparent); max-width: 34ch; }
+.fs-card-cta { justify-self: start; margin-top: var(--ds-s-2); padding: 0.7rem 1.2rem; border-radius: var(--ds-r-pill); background: var(--ds-brand); color: var(--ds-on-brand); font-weight: 600; font-size: 0.9375rem; }
+.fs-card:hover .fs-card-media, .fs-card:focus-visible .fs-card-media { transform: scale(1.035); }
+.fs-card:focus-visible { outline: 2px solid var(--ds-ring); outline-offset: 3px; }
+.fs-card:active { transform: scale(0.99); transition: transform var(--ds-dur-press) var(--ds-ease-out); }
+
+/* the dock: one large field held at the bottom */
+.fs-dock { position: sticky; bottom: calc(var(--ds-s-4) + var(--ds-banner-h, 0px)); z-index: var(--ds-z-bar); display: grid; gap: var(--ds-s-2); justify-items: center; pointer-events: none; }
+.fs-composer { pointer-events: auto; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--ds-s-2) var(--ds-s-2); width: min(100%, 50rem); padding: 0.55rem 0.55rem 0.6rem 1.1rem; border-radius: var(--ds-r-sheet); background: var(--ds-mat-thick); -webkit-backdrop-filter: var(--ds-mat-blur); backdrop-filter: var(--ds-mat-blur); border: 1px solid var(--ds-mat-edge); box-shadow: var(--ds-shadow-3); }
+.fs-composer:focus-within { border-color: var(--ds-brand); }
+.fs-composer-input { min-width: 0; height: 2.75rem; background: transparent; border: 0; outline: none; color: var(--ds-ink); font-size: 1rem; }
+.fs-composer-input::placeholder { color: var(--ds-ink-3); }
+.fs-chips { grid-column: 1 / -1; grid-row: 2; display: flex; gap: var(--ds-s-1); overflow-x: auto; scrollbar-width: none; margin-left: -0.45rem; }
+.fs-chip { flex: none; padding: 0.45rem 0.8rem; border-radius: var(--ds-r-pill); background: var(--ds-pill-fill); color: var(--ds-ink-2); font-size: 0.8125rem; font-weight: 500; text-decoration: none; white-space: nowrap; }
+.fs-chip:hover { color: var(--ds-ink); background: var(--ds-hover); }
+.fs-chip:focus-visible, .fs-go:focus-visible { outline: 2px solid var(--ds-ring); outline-offset: 2px; }
+.fs-go { grid-column: 2; grid-row: 1; height: 2.75rem; padding: 0 1.3rem; border: 0; border-radius: var(--ds-r-pill); background: var(--ds-brand); color: var(--ds-on-brand); font-weight: 600; cursor: pointer; }
+.fs-composer-miss { pointer-events: auto; padding: 0.35rem 0.8rem; border-radius: var(--ds-r-pill); background: var(--ds-mat-thick); color: var(--ds-ink-2); font-size: 0.8125rem; }
+
+/* gallery: clips as tall tiles, the state on the picture */
+:root:has([data-ui]) .fs-root .fs-section-title, :root .fs-root .fs-section-title { font-family: var(--fs-poster), var(--ds-font-display); font-size: 1.75rem; line-height: 1; color: var(--ds-ink); }
+.fs-gallery { display: grid; gap: var(--ds-s-4); grid-template-columns: repeat(auto-fill, minmax(min(100%, 13.5rem), 1fr)); list-style: none; padding: 0; margin: 0; }
+.fs-item { display: grid; gap: var(--ds-s-3); align-content: start; }
+.fs-item-media { position: relative; overflow: hidden; border-radius: var(--ds-r-card); background: var(--ds-sunken); aspect-ratio: 9 / 16; }
+.fs-item-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.fs-item-chip { position: absolute; top: var(--ds-s-2); left: var(--ds-s-2); }
+.fs-item-body { display: grid; gap: var(--ds-s-2); }
+.fs-item-title { font-weight: 600; color: var(--ds-ink); }
+
+/* a template opened: a monitor, and the controls beside it */
+.fs-split { display: grid; gap: var(--ds-s-8); grid-template-columns: minmax(0, 24rem) minmax(0, 1fr); align-items: start; }
+.fs-panel { display: grid; gap: var(--ds-s-4); padding: var(--ds-s-5); border-radius: var(--ds-r-sheet); background: var(--ds-surface); border: 1px solid var(--ds-card-border); }
+.fs-fields { display: grid; gap: var(--ds-s-3); }
+.fs-monitor { position: relative; display: grid; gap: var(--ds-s-3); justify-items: center; padding: var(--ds-s-6); border-radius: var(--ds-r-sheet); background: radial-gradient(120% 80% at 50% 0%, color-mix(in oklab, var(--ds-brand) 14%, var(--ds-slate-950)) 0%, var(--ds-slate-950) 70%); min-height: 36rem; }
+.fs-monitor video, .fs-monitor .fs-reframe-canvas { width: auto; height: min(70vh, 40rem); max-width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: var(--ds-r-card); background: var(--ds-slate-950); box-shadow: var(--ds-shadow-3); }
+.fs-monitor-label { position: absolute; top: var(--ds-s-4); left: var(--ds-s-4); padding: 0.3rem 0.7rem; border-radius: var(--ds-r-pill); background: color-mix(in oklab, var(--ds-slate-950) 70%, transparent); color: var(--fs-light); font-size: 0.75rem; font-weight: 600; }
+.fs-rec { position: absolute; top: var(--ds-s-4); right: var(--ds-s-4); display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.3rem 0.7rem; border-radius: var(--ds-r-pill); background: var(--ds-scarlet); color: var(--fs-light); font-size: 0.75rem; font-weight: 700; }
+.fs-rec::before { content: ''; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: currentColor; animation: fs-blink 1.2s steps(2, start) infinite; }
+@keyframes fs-blink { to { visibility: hidden; } }
+.fs-reframe-source { width: 8rem; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--ds-r-xs); background: var(--ds-canvas); }
+.fs-sticky-cta { padding-top: var(--ds-s-1); }
+.fs-sticky-cta .ds-btn { width: 100%; }
+
+@media (max-width: 900px) {
+  .fs-explore, .fs-rest { gap: var(--ds-s-3); }
+  .fs-rest { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fs-card { aspect-ratio: 9 / 16; max-height: none; border-radius: var(--ds-r-card); }
+  .fs-card.fs-hero { aspect-ratio: 4 / 5; min-height: 0; }
+  .fs-card-text { padding: var(--ds-s-3); }
+  .fs-card-title { font-size: 1.6rem; }
+  .fs-card:not(.fs-hero) .fs-card-sub { display: none; }
+  .fs-split { grid-template-columns: minmax(0, 1fr); gap: var(--ds-s-4); }
+  .fs-split > .fs-monitor { order: -1; min-height: 0; padding: var(--ds-s-4); }
+  .fs-monitor video, .fs-monitor .fs-reframe-canvas { height: min(58vh, 32rem); }
+  .fs-dock { bottom: calc(var(--ds-tabbar-h, 0px) + var(--ds-banner-h, 0px) + var(--ds-s-2)); }
+  .fs-chips { display: none; }
+  .fs-composer { border-radius: var(--ds-r-pill); }
+  .fs-sticky-cta { position: sticky; bottom: calc(var(--ds-tabbar-h, 0px) + var(--ds-banner-h, 0px)); padding: var(--ds-s-3) 0; background: linear-gradient(to top, var(--ds-canvas) 70%, transparent); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fs-card-media, .fs-card:active { transition: none; transform: none; }
+  .fs-rec::before { animation: none; }
+}
+.fs-panel .fs-reframe-canvas { width: 100%; max-width: 15rem; aspect-ratio: 9 / 16; border-radius: var(--ds-r-card); background: var(--ds-slate-950); justify-self: center; }
+.fs-root-tpl { padding-bottom: var(--ds-s-8); }
+:root:has([data-ui]) .fs-root-tpl .ds-pagehead-title, :root:has([data-ui]) .fs-root-tpl .ds-pagehead h1 { font-family: var(--fs-poster), var(--ds-font-display); font-size: clamp(2.2rem, 4.5vw, 3.4rem); line-height: 0.95; font-weight: 400; letter-spacing: 0.01em; }
+.fs-card-tag { position: absolute; top: var(--ds-s-3); left: var(--ds-s-3); padding: 0.25rem 0.6rem; border-radius: var(--ds-r-pill); background: color-mix(in oklab, var(--ds-slate-950) 60%, transparent); color: color-mix(in oklab, var(--fs-light) 85%, transparent); font-size: 0.75rem; font-weight: 500; }
+@media (max-width: 900px) {
+  .fs-card.fs-hero { display: block; padding: 0; }
+  .fs-hero .fs-card-backdrop { display: none; }
+  .fs-hero .fs-card-media { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 0; box-shadow: none; }
+  .fs-hero .fs-card-shade { display: block; }
+  .fs-hero .fs-card-text { position: absolute; inset: auto 0 0 0; padding: var(--ds-s-4); }
+}
+.fs-note { padding: var(--ds-s-3) var(--ds-s-4); border-radius: var(--ds-r-card); background: var(--ds-brand-tint); color: var(--ds-ink); max-width: 60rem; }
+
+/* the Creație studio in a frame: as tall as the screen leaves, its own night canvas edge to edge */
+.fs-creatie-frame { display: block; width: 100%; height: calc(100dvh - 13rem); min-height: 36rem; border: 0; border-radius: var(--ds-r-sheet); background: var(--ds-canvas); box-shadow: var(--ds-shadow-2); }
+
+/* the Creație studio as the page itself: the page container lets go of its width and gutter, the frame fills what the console bar leaves */
+.ds-container:has(> .fs-app), .ds-container:has(> * > .fs-app) { max-width: none; padding: 0; }
+.fs-root.fs-app { display: flex; flex-direction: column; gap: 0; padding-bottom: 0; height: calc(100dvh - var(--ds-topbar-h) - 1.75rem); }
+.fs-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.fs-app > .ds-linktabs { flex: none; padding: 0.5rem var(--ds-gutter); border-bottom: 1px solid var(--ds-line); }
+.fs-app .fs-creatie-frame { flex: 1; height: auto; min-height: 0; border-radius: 0; box-shadow: none; }
