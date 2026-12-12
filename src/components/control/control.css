@@ -1,0 +1,378 @@
+/*
+ * Event Control: layout and the pieces that have no component of their own. Colours, radii, shadows and easings all come from
+ * src/styles/tokens.css; motion here is transform and opacity, and none of it blocks a click.
+ */
+
+/* On a wide and tall screen Event Control is exactly as tall as the window: the sidebar and the room share it, nothing scrolls the page.
+   On a short window (a laptop, a browser with toolbars) the page scrolls normally, or whatever does not fit could never be reached. */
+@media (min-width: 1024px) and (min-height: 860px) {
+  html[data-control-room] body { height: 100dvh; overflow: hidden; }
+  .control-zone { min-height: 0; }
+  /* every flex ancestor of the room may shrink below its content, or the tallest list pushes the page past the window */
+  html[data-control-room] body .ds-page { min-height: 0; }
+  html[data-control-room] body .control-zone > main { min-height: 0; overflow: hidden; }
+  html[data-control-room] body .control-zone > main { display: flex; min-height: 0; flex-direction: column; }
+  .control-room { min-height: 0; flex: 1 1 0%; }
+}
+
+/* the strip of the last events: one slim line under the map */
+.ticker { display: flex; align-items: center; height: 2.25rem; flex: none; overflow: hidden; }
+.ticker-track { display: flex; align-items: center; gap: 0.5rem; width: 100%; overflow-x: auto; scrollbar-width: none; mask-image: linear-gradient(90deg, black 94%, transparent); }
+.ticker-track::-webkit-scrollbar { display: none; }
+.ticker-item { display: flex; flex: none; align-items: center; gap: 0.45rem; max-width: 26rem; padding: 0.15rem 0.75rem; border: 1px solid var(--ds-card-border); border-radius: var(--ds-r-pill); background: var(--ds-surface); font-size: 0.75rem; white-space: nowrap; }
+
+/* the zoom pair over the map */
+.zoom-btn { display: inline-grid; place-items: center; width: 2.25rem; height: 2.25rem; font-size: 1.25rem; line-height: 1; color: var(--ds-ink); transition: transform var(--ds-dur-move) var(--ds-ease-smooth); }
+.zoom-btn:hover { background: color-mix(in srgb, var(--ds-ink) 6%, transparent); }
+.zoom-btn:active { transform: scale(0.97); transition-duration: var(--ds-dur-press); }
+@media (pointer: coarse) { .zoom-btn { width: var(--ds-touch); height: var(--ds-touch); } }
+
+/* the segmented choices over the map (Calitate) */
+.seg-btn { display: inline-grid; place-items: center; height: 2.25rem; padding: 0 0.65rem; font-size: var(--ds-fs-footnote, 0.8125rem); color: var(--ds-ink); transition: background-color var(--ds-dur-move) var(--ds-ease-smooth); }
+.seg-btn:hover { background: color-mix(in srgb, var(--ds-ink) 6%, transparent); }
+.seg-btn[aria-pressed='true'] { background: var(--ds-brand-tint); color: var(--ds-brand-ink); font-weight: 600; }
+@media (pointer: coarse) { .seg-btn { height: var(--ds-touch); } }
+
+/* the lists of the right column: sectors, gates, stocks. Each board is a card; each row three levels: name, bar and value, one line of detail. */
+.board { margin: 0 0.75rem 0.75rem; padding-bottom: 0.4rem; }
+.board-toggle { display: flex; align-items: baseline; gap: 0.5rem; width: 100%; padding: 0; text-align: left; border-radius: var(--ds-r-ctl); }
+.board-caret { display: inline-block; width: 0.8rem; color: var(--ds-ink-3); transition: transform var(--ds-dur-sheet) var(--ds-ease-smooth); }
+.board-caret[data-open='true'] { transform: rotate(90deg); }
+.board-head { display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; padding: 0.75rem 1rem 0.35rem; }
+.meter-row { display: grid; width: 100%; gap: 0.2rem; padding: 0.5rem 0.65rem; border-radius: var(--ds-r-ctl); text-align: left; transition: transform var(--ds-dur-move) var(--ds-ease-smooth); --tone: var(--ds-ok); --tone-ink: var(--ds-ok-ink); }
+.meter-row:hover { background: var(--ds-hover); }
+.meter-row:active { transform: scale(0.97); transition-duration: var(--ds-dur-press); }
+.meter-row[data-active='true'] { background: var(--ds-brand-tint); }
+.meter-row[data-tone='warn'] { --tone: var(--ds-warn); --tone-ink: var(--ds-warn-ink); }
+.meter-row[data-tone='bad'] { --tone: var(--ds-scarlet); --tone-ink: var(--ds-scarlet-ink); }
+.meter-value { color: var(--tone-ink, var(--ds-ink)); }
+/* a row as the board draws it: a dot in the colour of its state before the name, the value in that colour, and a thin grey track beside the line of detail */
+.meter-dot { align-self: center; flex: none; width: 0.5rem; height: 0.5rem; border-radius: 999px; background: var(--tone); }
+.meter-foot { display: flex; align-items: center; gap: 0.75rem; padding-left: 1rem; }
+.meter-foot > .ds-body { flex: 0 1 auto; min-width: 0; }
+.meter-track { display: block; flex: 1 1 4rem; min-width: 3rem; margin-left: auto; max-width: 9rem; height: 0.25rem; overflow: hidden; border-radius: 999px; background: color-mix(in srgb, var(--ds-ink-3) 38%, transparent); }
+.meter-fill { display: block; width: 100%; height: 100%; border-radius: 999px; background: var(--tone); transform-origin: left; transition: transform var(--ds-dur-move) var(--ds-ease-sheet); }
+
+/* what opens beneath its parent: the row grows by a grid track, its content fades */
+.reveal { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows var(--ds-dur-move) var(--ds-ease-smooth), opacity var(--ds-dur-base) var(--ds-ease-standard); }
+.reveal[data-open='true'] { grid-template-rows: 1fr; opacity: 1; }
+.reveal-inner { min-height: 0; overflow: hidden; }
+
+/* the explorer of the drawer: the people, departments and chains of a place */
+.org-explorer { font-size: 0.875rem; }
+.org-level { display: grid; gap: 0.35rem; padding-left: 0.7rem; border-left: 1px solid var(--ds-line); margin-left: 0.2rem; }
+.org-level[data-depth='0'] { padding-left: 0; border-left: 0; margin-left: 0; }
+.org-children, .org-people { display: grid; gap: 0.15rem; }
+.org-row { display: flex; align-items: center; gap: 0.5rem; width: 100%; padding: 0.45rem 0.55rem; border-radius: var(--ds-r-ctl); text-align: left;  }
+.org-row:hover { background: var(--ds-hover); }
+.org-row:active { background: var(--ds-sunken); }
+@media (pointer: coarse) { .org-row { min-height: var(--ds-touch); } }
+.org-caret { display: inline-block; width: 0.8rem; color: var(--ds-ink-3); transition: transform var(--ds-dur-sheet) var(--ds-ease-smooth); }
+.org-caret[data-open='true'] { transform: rotate(90deg); }
+.org-link { color: var(--ds-brand-ink); font-weight: 500; text-decoration: none; }
+.org-link:hover { text-decoration: underline; text-underline-offset: 2px; }
+.org-link[aria-expanded='true'] { font-weight: 600; }
+.org-lead { padding: 0.5rem 0.65rem; border-radius: var(--ds-r-ctl); background: var(--ds-canvas); border: 1px solid var(--ds-card-border); }
+.org-person { padding: 0.35rem 0.45rem; border-radius: var(--ds-r-ctl); }
+.org-person[data-on-shift='true'] { background: var(--ds-ok-tint); }
+.org-icon-btn { display: inline-flex; align-items: center; justify-content: center; width: 1.75rem; height: 1.75rem; border-radius: 999px; border: 1px solid var(--ds-card-border); color: var(--ds-ink-2); background: var(--ds-surface); transition: transform var(--ds-dur-move) var(--ds-ease-smooth); }
+.org-icon-btn:hover { background: var(--ds-hover); color: var(--ds-ink); }
+.org-icon-btn:active { transform: scale(0.97); transition-duration: var(--ds-dur-press); }
+.org-icon-btn[aria-expanded='true'] { color: var(--ds-on-strong); background: var(--ds-brand-strong); border-color: var(--ds-brand-strong); }
+.org-group-head { display: flex; align-items: baseline; gap: 0.5rem; margin-bottom: 0.25rem; padding: 0 0.4rem 0.25rem; border-bottom: 1px solid var(--ds-line); font-size: 0.75rem; font-weight: 600; color: var(--ds-ink-3); }
+.org-detail { padding: 0.35rem 0 0.1rem 1.2rem; font-size: 0.8125rem; }
+.org-chain { display: grid; gap: 0.2rem; padding: 0.4rem 0 0.1rem 1rem; font-size: 0.8125rem; border-left: 2px solid var(--ds-brand); margin-left: 0.3rem; }
+.org-chain li { opacity: 0; animation: ds-fade var(--ds-dur-base) var(--ds-ease-standard) forwards; }
+.org-skeleton { height: 3rem; border-radius: var(--ds-r-ctl); background: linear-gradient(90deg, var(--ds-sunken) 25%, color-mix(in srgb, var(--ds-sunken) 55%, var(--ds-surface)) 50%, var(--ds-sunken) 75%); background-size: 200% 100%; animation: ds-shimmer 1.3s linear infinite; }
+
+/* "on shift": a small green dot, still (a ring around it would be a slow endless loop in the chrome) */
+.live-dot { display: inline-block; width: 0.5rem; height: 0.5rem; margin-top: 0.35rem; border-radius: 999px; background: var(--ds-control-edge); flex: none; }
+.live-dot.on { background: var(--ds-ok); }
+
+/* the cards of „Ce cere atenție”: in and out along the same path, 18 px apart */
+.issue-card { transition: opacity var(--ds-dur-sheet) var(--ds-ease-standard), transform var(--ds-dur-move) var(--ds-ease-smooth); animation: card-in var(--ds-dur-move) var(--ds-ease-smooth) both; animation-delay: calc(var(--i, 0) * var(--ds-stagger)); }
+.issue-card[data-leaving='true'] { animation: card-out var(--ds-dur-move) var(--ds-ease-smooth) forwards; }
+@keyframes card-in { from { opacity: 0; transform: translateX(18px); } to { opacity: 1; transform: none; } }
+@keyframes card-out { from { opacity: 1; transform: none; } to { opacity: 0; transform: translateX(18px); } }
+.muted-line { animation: card-in var(--ds-dur-move) var(--ds-ease-smooth) both; }
+.timeline-item { animation: card-in var(--ds-dur-move) var(--ds-ease-smooth) both; }
+/* a scarlet ring on the flat map around an urgent place: a single soft pulse a few times, not a loop */
+.alert-ring { transform-box: fill-box; transform-origin: center; animation: alert-pulse 1.8s var(--ds-ease-standard) 3; }
+@keyframes alert-pulse { 0%, 100% { opacity: 0.35; transform: scale(0.92); } 50% { opacity: 1; transform: scale(1.08); } }
+.counter-value {  }
+.progress-bar { transform-origin: left; transition: transform var(--ds-dur-move) var(--ds-ease-sheet); }
+
+/* the right column: a quiet scroll area with a translucent sticky head */
+.attention { scrollbar-width: thin; scrollbar-color: var(--ds-line-strong) transparent; }
+.attention-head { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; padding: 0.7rem 1rem 0.6rem; background: var(--ds-mat-chrome); -webkit-backdrop-filter: var(--ds-mat-blur); backdrop-filter: var(--ds-mat-blur); }
+.attention-head::after { content: ''; position: absolute; left: 0; right: 0; top: 100%; height: 12px; pointer-events: none; background: linear-gradient(var(--ds-canvas), transparent); }
+
+/* the frame of the map: a rounded card with the scene inside */
+.map-frame { position: relative; overflow: hidden; border: 1px solid var(--ds-card-border); border-radius: var(--ds-r-card); background: var(--ds-sunken); box-shadow: var(--ds-shadow-1); }
+.map-frame [data-testid='ground-map'] { border: 0; border-radius: 0; }
+.map-chip { background: var(--ds-mat-regular); -webkit-backdrop-filter: var(--ds-mat-blur); backdrop-filter: var(--ds-mat-blur); border: 1px solid var(--ds-mat-edge); box-shadow: 0 0 0 0.5px var(--ds-mat-rim), var(--ds-shadow-1); color: var(--ds-ink); }
+
+/* reduced motion: movement becomes a 200 ms cross-fade */
+@media (prefers-reduced-motion: reduce) {
+  .reveal, .org-caret, .org-row, .progress-bar, .counter-value, .meter-fill, .meter-row, .org-icon-btn, .zoom-btn, .issue-card { transition-property: opacity, background-color !important; transition-duration: var(--ds-dur-reduced) !important; }
+  .meter-row:active, .org-icon-btn:active, .zoom-btn:active { transform: none; }
+  .issue-card, .muted-line, .timeline-item { animation: ds-fade var(--ds-dur-reduced) linear both; }
+  .org-chain li { animation: ds-fade var(--ds-dur-reduced) linear forwards; }
+  .issue-card[data-leaving='true'] { animation: ds-fade-out var(--ds-dur-reduced) linear forwards; }
+  .alert-ring, .org-skeleton { animation: none; }
+}
+
+/* a short screen (1280 x 720): smaller KPI tiles, tighter right column */
+@media (min-width: 64rem) and (max-height: 780px) {
+  [data-testid='kpi-row'] { padding-top: 0.5rem; gap: 0.5rem; }
+  [data-testid='kpi-row'] .ds-kpi { padding: 0.35rem 0.8rem; }
+  [data-testid='kpi-row'] .ds-kpi-value { font-size: 1.25rem; line-height: 1.5rem; }
+  [data-testid='kpi-row'] .ds-kpi-value[data-text='true'] { font-size: 0.9375rem; line-height: 1.125rem; }
+  .board { margin: 0 0.5rem 0.5rem; }
+  .board-head { padding-top: 0.5rem; }
+}
+
+/* the owner's small status indicator in the header of Event Control: quiet when all is well, amber or red when not */
+.ops-chip { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.15rem 0.6rem; border: 1px solid var(--ds-line); border-radius: 999px; font-size: 0.75rem; font-weight: 600; color: var(--ds-ink-3); text-decoration: none; }
+.ops-chip:hover { border-color: var(--ds-line-strong); }
+.ops-chip-dot { width: 0.5rem; height: 0.5rem; border-radius: 999px; background: var(--ds-ok); }
+.ops-chip[data-level='amber'] { background: var(--ds-warn-tint); border-color: var(--ds-warn); color: var(--ds-warn-ink); }
+.ops-chip[data-level='amber'] .ops-chip-dot { background: var(--ds-warn); }
+.ops-chip[data-level='red'] { background: var(--ds-scarlet-tint); border-color: var(--ds-scarlet); color: var(--ds-scarlet-ink); }
+.ops-chip[data-level='red'] .ops-chip-dot { background: var(--ds-scarlet); }
+
+/*
+ * The top bar of Event Control, one row (UX-004): the title and its scope, ONE control for the source and the moment shown, the technical
+ * state (how fresh the screen is, the owner's system chip), three actions and the menu. Whatever is context (gate hours, location) lives in
+ * the menu. On a phone it is not sticky and wraps: title and menu, then the time, then the actions.
+ */
+.room-head { row-gap: 0.4rem; }
+.room-id { display: grid; min-width: 0; }
+.room-scope { font-size: 0.8125rem; line-height: 1.125rem; color: var(--ds-ink-2); }
+.room-time { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.6rem; min-width: 0; }
+.room-clock { display: flex; align-items: baseline; gap: 0.45rem; margin: 0; white-space: nowrap; }
+.room-clock-time { font-size: 1.0625rem; line-height: 1.375rem; font-weight: 600; letter-spacing: -0.01em; color: var(--ds-ink); }
+.room-clock-day { font-size: 0.8125rem; color: var(--ds-ink-2); }
+.room-clock .ds-badge { align-self: center; }
+/* looking at another moment: the same place says which, in amber, with the way back beside it */
+.room-moment { display: inline-flex; flex-wrap: nowrap; align-items: center; gap: 0.4rem; padding: 0.2rem 0.25rem 0.2rem 0.75rem; border: 1px solid color-mix(in srgb, var(--ds-warn) 70%, transparent); border-radius: var(--ds-r-pill); background: var(--ds-warn-tint); }
+.room-moment-time { font-size: 0.875rem; font-weight: 600; color: var(--ds-warn-ink); white-space: nowrap; }
+.room-moment .ds-btn[data-variant] { --h: 1.75rem; padding-inline: 0.7rem; font-size: 0.8125rem; border-radius: var(--ds-r-pill); }
+/* the technical state: quiet grey text, never the colour of an issue; amber only when the connection dropped, and then it says so */
+.room-status { display: inline-flex; align-items: center; gap: 0.5rem; min-width: 0; }
+.room-fresh { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.75rem; color: var(--ds-ink-3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.room-fresh-dot { flex: none; width: 0.4rem; height: 0.4rem; border-radius: 999px; background: var(--ds-ink-3); }
+.room-fresh[data-online='false'] { color: var(--ds-warn-ink); }
+.room-fresh[data-online='false'] .room-fresh-dot { background: var(--ds-warn); }
+.room-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; min-width: 0; }
+.room-menu { width: min(17rem, calc(100vw - 2rem)); }
+.room-menu .ds-nav-item { min-height: 2.25rem; }
+.room-menu .room-menu-btn.ds-btn[data-variant] { justify-content: flex-start; --h: 2.25rem; padding: 0 0.65rem; border-color: transparent; background: transparent; box-shadow: none; font-size: 0.875rem; font-weight: 500; color: var(--ds-ink-2); }
+.room-menu .room-menu-btn.ds-btn[data-variant]:hover { background: color-mix(in srgb, var(--ds-ink) 5%, transparent); color: var(--ds-ink); }
+.room-menu-block { display: grid; gap: 0.4rem; margin-top: 0.25rem; padding: 0.6rem 0.65rem 0.35rem; border-top: 1px solid var(--ds-line); }
+.room-menu-lang { grid-template-columns: 1fr auto; align-items: center; }
+.room-menu .frozen { display: flex; }
+.room-menu .frozen > * { flex: 1; }
+@media (pointer: coarse) { .room-menu .ds-nav-item, .room-menu .room-menu-btn.ds-btn[data-variant] { min-height: var(--ds-touch); --h: var(--ds-touch); } }
+/* the middle of the bar: the time control, and under it, small, the technical state (the title and its scope make the same two lines on the left) */
+.room-mid { display: flex; flex-direction: column; align-items: flex-start; gap: 0.2rem; min-width: 0; }
+@media (min-width: 768px) {
+  .room-head { flex-wrap: nowrap; }
+  .room-id { flex: 0 1 auto; max-width: 16rem; }
+  .room-mid { flex: 0 1 auto; margin-right: auto; }
+  .room-time { flex-wrap: nowrap; }
+  /* looking at another moment the amber pill takes a line of its own under the switch, and the actions move to the next row rather than cover it */
+  .room-time[data-off='true'] { flex-wrap: wrap; }
+  .room-head:has(.room-time[data-off='true']) { flex-wrap: wrap; }
+  .room-head:has(.room-time[data-off='true']) .room-mid { flex: none; }
+  .room-actions { flex: none; flex-wrap: nowrap; }
+  /* on a wide screen the language switch is in the shell's top bar, which every session has: the menu offers it on a phone only */
+  .room-menu-lang[data-phone-only] { display: none; }
+}
+/* under the width of the design the day stays in the clock's tooltip, so the bar keeps one row at 1280 px */
+@media (min-width: 768px) and (max-width: 1439.98px) {
+  .room-id { max-width: 13rem; }
+  .room-clock-day { display: none; }
+}
+@media (max-width: 767.98px) {
+  .room-head { flex-wrap: wrap; }
+  /* the title and the menu share the first row: the menu stays in the corner whatever the rows below do */
+  .room-head > .fold-toggle { order: -3; }
+  .room-head > .room-id { order: -2; flex: 1 1 calc(100% - 4.5rem); }
+  .room-head > .room-more { order: -1; margin-left: auto; }
+  .room-mid { flex: 1 1 100%; }
+  .room-actions { flex: 1 1 100%; }
+  .control-room:not([data-full='true']) .room-head { position: static; }
+  .control-room:not([data-full='true']) .room-head::after { display: none; }
+  /* a post session has no brand row: its pill is a dot in the corner of this bar */
+  body:not(:has(.ds-sidebar)) .room-head { padding-right: 2.75rem; }
+  /* an odd last number takes the whole row instead of leaving a hole beside it */
+  .kpi-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+  /* the controls over the map wrap to a second row instead of running under the edge */
+  .map-controls { flex-wrap: wrap; row-gap: 0.4rem; }
+}
+
+/* the announce panel is a modal task: above its scrim, and it ends above the demo banner */
+.announce-panel { z-index: calc(var(--ds-z-popover) + 1); bottom: calc(var(--ds-banner-h) + 0.5rem); }
+@media (max-width: 767.98px) { .announce-panel { top: 4rem; bottom: calc(var(--ds-chrome-bottom, var(--ds-banner-h)) + 0.5rem); } }
+
+/*
+ * Titanium Dark (Figma node 8:390): the page header under the shell's top bar, the map in a card with its own header, the right column as
+ * one panel („Inteligență operațională”) that holds the boards, and the time cursor with its title. Only the frame changes: every control,
+ * panel and measure of the room is the one it was.
+ */
+.room-title { font-family: var(--ds-font-display); font-size: 1.25rem; line-height: 1.625rem; font-weight: 600; letter-spacing: -0.02em; color: var(--ds-ink); }
+.ds-btn[data-variant='destructive'][data-active='true'] { background: var(--ds-scarlet-strong); color: var(--ds-on-strong); border-color: transparent; }
+@media (min-width: 768px) {
+  /* the connection pill sits in the shell's top bar, so the header of the page is plain: not sticky, no reserved corner */
+  .control-room:not([data-full='true']) .room-head { position: static; z-index: auto; column-gap: 0.9rem; padding: 0.25rem 1.5rem 0.35rem; background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .control-room:not([data-full='true']) .room-head::after { display: none; }
+  .control-room:not([data-full='true']) .room-title { font-size: 1.9375rem; line-height: 2.375rem; }
+  .control-room:not([data-full='true']) .room-actions .ds-btn { --h: 2.5rem; gap: 0.5rem; padding: 0 1rem; font-size: 0.875rem; border-radius: var(--ds-r-ctl); }
+  .control-room:not([data-full='true']) .kpi-grid { gap: 0.75rem; padding: 0.4rem 1.5rem 0.2rem; }
+  .control-room:not([data-full='true']) .room-main { gap: 0.6rem; padding: 0.5rem 0.75rem 0.5rem 1.5rem; }
+}
+
+/* the map card: a header with the title and the switch between the two maps, and the map itself in an inset frame */
+.map-card { display: flex; flex: 1 1 auto; flex-direction: column; gap: 0.6rem; min-height: 0; padding: 0.8rem 0.9rem 0.9rem; border: 1px solid var(--ds-card-border); border-radius: var(--ds-r-card); background: var(--ds-sheen), var(--ds-surface); box-shadow: var(--ds-shadow-1); }
+.map-card-head { display: flex; flex: none; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1rem; padding: 0 0.35rem; }
+.map-card-tools { display: flex; flex: none; align-items: center; gap: 0.5rem; }
+.map-mode-seg { min-width: 12.5rem; }
+.map-mode-seg [aria-disabled='true'] { opacity: 0.5; cursor: default; }
+.map-card .map-frame { border-radius: var(--ds-r-ctl); box-shadow: none; }
+.control-room[data-full='true'] .map-card { display: contents; }
+.control-room[data-full='true'] .map-card-head { display: none; }
+.control-room[data-full='true'] .map-card .map-frame { border-radius: 0; }
+
+/* the right column is one panel, „Ce cere atenție”: the issues first, then the boards behind one row of tabs */
+.control-room:not([data-full='true']) .attention { margin: 0 0.75rem 0.75rem; border: 1px solid var(--ds-card-border); border-radius: var(--ds-r-card); background: var(--ds-sheen), var(--ds-surface); box-shadow: var(--ds-shadow-1); }
+.control-room:not([data-full='true']) .attention-head { background: var(--ds-surface); -webkit-backdrop-filter: none; backdrop-filter: none; }
+.control-room:not([data-full='true']) .attention-head::after { background: linear-gradient(var(--ds-surface), transparent); }
+.control-room:not([data-full='true']) .attention .board { background: color-mix(in srgb, var(--ds-raised) 42%, var(--ds-surface)); box-shadow: none; }
+.room-boards { display: grid; gap: 0.5rem; margin: 0.25rem 0.75rem 0.75rem; padding-top: 0.75rem; border-top: 1px solid var(--ds-line); }
+.room-boards-tabs { width: 100%; }
+.room-boards-tabs .ds-seg-item { min-width: 0; padding-inline: 0.35rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 0.75rem; }
+.room-boards-panel { min-height: 0; }
+/* the inspector on the left of the map: its tabs under the title, one panel at a time */
+.insp-tabs-row { padding: 0.6rem 0.9rem 0; }
+.insp-tabs { width: 100%; }
+.insp-tabs .ds-seg-item { min-width: 0; padding-inline: 0.3rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 0.75rem; }
+@media (min-width: 64rem) {
+  .control-room:not([data-full='true']) .attention { margin: 0.5rem 0.75rem 0.5rem 0; }
+}
+/* the roomy frame of the design is for the screen it was drawn for (1536 by 960) and larger */
+@media (min-width: 1440px) and (min-height: 860px) {
+  .control-room:not([data-full='true']) .attention { margin: 0.5rem 1.5rem 0.5rem 0; }
+  .control-room .room-grid:not([data-folded-right='true']) { --aside-w: clamp(19rem, 22vw, 23rem); }
+}
+/* a smaller or shorter screen keeps the map as large as it was: a slim header, the map card without its padding, the gutters of before */
+@media (min-width: 768px) and (max-width: 1439.98px), (min-width: 768px) and (max-height: 859.98px) {
+  html[data-control-room] body .ds-shellbar { min-height: 2.5rem; padding-block: 0.25rem; padding-left: 0.75rem; }
+  .control-room:not([data-full='true']) .room-head { padding: 0.1rem 0.75rem 0.2rem; row-gap: 0.15rem; }
+  .control-room:not([data-full='true']) .room-title { font-size: 1.5rem; line-height: 1.875rem; }
+  .control-room:not([data-full='true']) .room-actions .ds-btn { --h: 2rem; padding: 0 0.8rem; font-size: 0.8125rem; }
+  .control-room:not([data-full='true']) .kpi-grid { gap: 0.5rem; padding: 0.3rem 0.75rem 0.1rem; }
+  .control-room:not([data-full='true']) .room-main { gap: 0; padding: 0.4rem 0.75rem 0.5rem; }
+  .control-room:not([data-full='true']) .map-card { gap: 0.3rem; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+  .control-room:not([data-full='true']) .map-card-head { padding: 0 0.25rem; }
+  .control-room:not([data-full='true']) .map-card-head .ds-section-title { font-size: 0.9375rem; line-height: 1.25rem; }
+  .control-room:not([data-full='true']) .map-card-head .ds-body { display: none; }
+  .control-room:not([data-full='true']) .map-card .map-frame { border-radius: var(--ds-r-card); box-shadow: var(--ds-shadow-1); }
+  .map-mode-seg .ds-seg-item { min-height: 1.5rem; }
+}
+/* on a screen tall enough to lock the page the numbers are as large as the board asks (31 to 34 px); a short window keeps them compact */
+@media (min-width: 64rem) and (min-height: 860px) {
+  .control-room:not([data-full='true']) [data-testid='kpi-row'] .ds-kpi { gap: 0.1rem; padding: 0.7rem 1rem 0.75rem; }
+  .control-room:not([data-full='true']) [data-testid='kpi-row'] .ds-kpi-value { font-size: 2rem; line-height: 2.375rem; }
+  .control-room:not([data-full='true']) [data-testid='kpi-row'] .ds-kpi-value[data-text='true'] { font-size: 1.0625rem; line-height: 1.1875rem; }
+  .control-room:not([data-full='true']) .tl { padding: 0.5rem 1rem 0.55rem; }
+}
+
+/* the time cursor has its title on the wide screen */
+.tl-title { display: none; }
+@media (min-width: 64rem) {
+  .control-room:not([data-full='true']) .tl:not([data-folded='true']) .tl-title { display: block; flex: none; margin-right: 0.5rem; }
+  /* with the title on the left, the time and its controls stand on the right, in the order of the board: the time, play, the speeds */
+  .control-room:not([data-full='true']) .tl:not([data-folded='true']) .tl-time { margin-left: auto; font-size: 1.1875rem; letter-spacing: -0.012em; }
+  .control-room:not([data-full='true']) .tl:not([data-folded='true']) .tl-end { margin-left: 0; }
+  .control-room:not([data-full='true']) .tl:not([data-folded='true']) .tl-end:empty { display: none; }
+}
+
+/* on the screen of the design the title block may take a little more room */
+@media (min-width: 1536px) {
+  .control-room:not([data-full='true']) .room-id { max-width: 20rem; }
+}
+
+/* a tablet beside the sidebar: five figures on one row cut their numbers, so they stand three to a row */
+@media (min-width: 768px) and (max-width: 1099.98px) {
+  .control-room:not([data-full='true']) .kpi-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* Event Control under a finger: the small controls of the header, of the map trail and of the panels are 44 px tall */
+@media (pointer: coarse) {
+  .ops-chip, .org-link { display: inline-flex; align-items: center; min-height: var(--ds-touch); }
+  .ops-chip { padding-inline: 0.85rem; }
+  .board-toggle { align-items: center; min-height: var(--ds-touch); }
+}
+
+/* Keep the timeline within the laptop viewport. Long issue lists scroll inside their own panel. */
+@media (min-width: 64rem) and (max-height: 859.98px) {
+  .control-room:not([data-full='true']) { height: calc(100dvh - 3rem); min-height: 35rem; flex: none; }
+  .control-room:not([data-full='true']) .room-grid { min-height: 26rem; }
+}
+
+/* ---- third calm pass ---- */
+/* an issue card says the place and its condition on one line, the time under it; the whole sentence is in the detail */
+.issue-title { display: block; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.issue-title[data-long='true'] { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; white-space: normal; }
+.issue-cond { font-weight: 600; color: var(--ds-ink); }
+/* the note of the person who reported it: one line until the card is opened */
+.issue-note[data-open='false'] { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* a window open on the right of the map: the crumb keeps to the part that is free, without its hint */
+.map-crumb[data-tight='true'] .crumb-hint { display: none; }
+.issue-when { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* the state of a person sent somewhere stays on one line, with its „simulat” */
+[data-testid='dispatch-chip'] { white-space: nowrap; }
+/* the people on the way, over the map: kept between the left panel and QM, never under either; too narrow to read, it steps aside (the cards on the right have the same rows) */
+.map-dispatch-wrap { bottom: calc(var(--ov-bottom, 0px) + 3.75rem); display: flex; min-width: 0; container-type: inline-size; }
+.map-dispatch { grid-template-columns: minmax(0, 1fr); width: max-content; max-width: min(24rem, 100%); min-width: 0; }
+.map-dispatch [data-testid='dispatch-chip'] { flex: none; }
+@container (max-width: 12rem) { .map-dispatch { visibility: hidden; } }
+.map-dispatch-wrap[data-aside='true'] { visibility: hidden; }
+/* a ticker line shows its place on the map */
+.ticker-place { display: inline-grid; place-items: center; flex: none; width: 1.25rem; height: 1.25rem; border-radius: var(--ds-r-pill); color: var(--ds-ink-3); }
+.ticker-place:hover, .ticker-place:focus-visible { color: var(--ds-brand-ink); background: var(--ds-hover); }
+/* the settings of the map */
+.map-settings { z-index: 30; text-align: left; }
+.map-settings .ds-btn { justify-content: center; width: 100%; }
+.map-set-row { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; min-height: 2rem; font-size: var(--ds-fs-footnote, 0.8125rem); font-weight: 600; color: var(--ds-ink); }
+.map-set-seg { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; overflow: hidden; border: 1px solid var(--ds-card-border); border-radius: var(--ds-r-ctl); }
+.map-set-seg .seg-btn + .seg-btn { border-left: 1px solid var(--ds-line); }
+.map-legend { z-index: 25; }
+.map-legend-close { position: absolute; top: 0.5rem; right: 0.5rem; display: inline-grid; place-items: center; width: 1.75rem; height: 1.75rem; border-radius: var(--ds-r-pill); color: var(--ds-ink-2); }
+.map-legend-close:hover { background: var(--ds-hover); color: var(--ds-ink); }
+/* a phone: the header is three calm rows (the title with the state of the system and the menu, the source with the clock, the three actions) */
+@media (max-width: 767.98px) {
+  .room-mid { display: contents; }
+  .room-head > .room-id { flex: 1 1 0; }
+  .room-status { order: -1; flex: none; }
+  /* the brand row above already says how fresh the screen is; a lost connection is still said here */
+  body:has(.ds-sidebar) .room-status > .room-fresh[data-online='true'] { display: none; }
+  .room-time { flex: 1 1 100%; flex-wrap: nowrap; }
+  .room-clock-day { display: none; }
+  .room-actions { flex-wrap: nowrap; gap: 0.4rem; }
+  .room-actions > * { flex: 1 1 auto; min-width: 0; }
+  .room-actions .ds-btn { width: 100%; justify-content: center; padding-inline: 0.5rem; white-space: nowrap; }
+  .room-actions .ds-btn > svg { display: none; }
+  /* the orb stands above the two rows the map controls wrap to */
+  .control-room .qm { bottom: 6.4rem; }
+}
+
+/* over the map while the camera goes with the people just sent */
+.follow-chip { position: absolute; top: calc(var(--ov-top, 0px) + 3.5rem); z-index: 6; display: flex; align-items: center; gap: 0.6rem; max-width: min(16rem, calc(100% - 2rem)); flex-wrap: wrap; padding: 0.45rem 0.5rem 0.45rem 0.85rem; border-radius: var(--ds-r-pill); background: var(--ds-mat-thick); -webkit-backdrop-filter: var(--ds-mat-blur); backdrop-filter: var(--ds-mat-blur); border: 1px solid var(--ds-mat-edge); box-shadow: var(--ds-shadow-2); color: var(--ds-ink); font-size: 0.875rem; font-weight: 500; animation: follow-in var(--ds-dur-base) var(--ds-ease-out) both; }
+.follow-chip-dot { flex: none; width: 0.55rem; height: 0.55rem; border-radius: 50%; background: var(--ds-brand); box-shadow: 0 0 0 0.25rem color-mix(in oklab, var(--ds-brand) 25%, transparent); }
+.follow-chip-sim { color: var(--ds-ink-3); }
+.follow-chip-stop { flex: none; min-height: 2rem; padding: 0 0.75rem; border-radius: var(--ds-r-pill); border: 1px solid var(--ds-line-strong); background: none; color: var(--ds-ink); font-size: 0.8125rem; font-weight: 600; }
+.follow-chip-stop:focus-visible { outline: 2px solid var(--ds-ring); outline-offset: 2px; }
+@keyframes follow-in { from { opacity: 0; transform: translateY(-0.4rem); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .follow-chip { animation: none; } }

@@ -1,0 +1,35 @@
+.ec-help { display:inline-flex; align-items:center; gap:5px; border:1px solid #ffbc524d; color:#ffc261; background:#ffb13b12; border-radius:20px; font-size:12px; font-weight:600; padding:2px 9px; line-height:19px; cursor:pointer }
+.ec-help:hover { background:#ffb13b26 }
+dialog.ec-guide { position:fixed; inset:0; width:100%; height:100%; max-width:none; max-height:none; margin:0; padding:0; border:0; background:transparent; color:var(--ds-ink); overflow:hidden; text-align:left }
+dialog.ec-guide::backdrop { background:transparent; backdrop-filter:none }
+.ec-card { position:absolute; width:min(334px,calc(100% - 24px)); padding:17px; background:#1b1a21; border:1px solid #ffbd5866; border-radius:var(--ds-r-card); box-shadow:0 6px 24px #0004 }
+.ec-card::before { content:""; position:absolute; width:12px; height:12px; background:inherit; border:solid #ffbd5866; border-width:1px 0 0 1px }
+.ec-card[data-edge=inside]::before { display:none }
+.ec-card[data-edge=top]::before { top:-7px; left:var(--tip-x); transform:translateX(-50%) rotate(45deg) }
+.ec-card[data-edge=bottom]::before { bottom:-7px; left:var(--tip-x); transform:translateX(-50%) rotate(225deg) }
+.ec-card[data-edge=right]::before { right:-7px; top:var(--tip-y); transform:translateY(-50%) rotate(135deg) }
+.ec-card[data-edge=left]::before { left:-7px; top:var(--tip-y); transform:translateY(-50%) rotate(-45deg) }
+.ec-copy { max-height:calc(100dvh - 128px); overflow:auto }
+.ec-copy h2 { font-size:17px; font-weight:600; line-height:1.25; letter-spacing:-.02em; padding-right:19px }
+.ec-copy span { display:block; font-size:11px; letter-spacing:.08em; color:var(--ds-brand); font-variant-numeric:tabular-nums; margin-bottom:12px }
+.ec-copy p { margin:7px 0 0; color:var(--ds-ink-2); font-size:14px; line-height:1.45; text-wrap:pretty }
+.ec-controls { display:flex; justify-content:space-between; align-items:center; margin-top:14px }
+.ec-close { position:absolute; right:8px; top:6px }
+.ec-controls button { cursor:pointer; white-space:nowrap }
+.ec-controls button:not(.ec-next) { font-size:13px; color:var(--ds-ink-2); min-height:32px }
+.ec-controls button:hover { filter:brightness(1.15) }
+.ec-controls button.ec-close { width:32px; font-size:21px }
+.ec-progress { position:absolute; inset:23px 49px auto 62px; height:2px; background:var(--ds-line) }
+.ec-progress i { display:block; height:100%; background:var(--ds-brand); transform-origin:left }
+.control-room .ec-current { outline:2px solid var(--ds-brand); outline-offset:3px; border-radius:var(--ds-r-ctl) }
+.control-room :is(.map-frame,.attention-head,.kpi-grid).ec-current { outline-offset:-2px }
+.control-room .qm-orb.ec-current { border-radius:50% }
+@media (prefers-reduced-motion:no-preference) {
+ .ec-progress i { transition:transform .24s ease-out }
+}
+@media (min-width:768px) and (max-width:1100px) {
+  .control-room .room-head:has(.ec-help) { flex-wrap:wrap }
+  .room-head:has(.ec-help) .room-time { flex-wrap:wrap }
+  .room-head:has(.ec-help) .room-mid { flex-shrink:0 }
+  .room-head:has(.ec-help) .room-id { min-width:10rem }
+}

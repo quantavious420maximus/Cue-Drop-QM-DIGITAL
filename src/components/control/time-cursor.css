@@ -1,0 +1,107 @@
+/*
+ * The time cursor under the map: one slim track for the festival day. Colours, radii, shadows, durations and easings come from the tokens; the
+ * playhead moves with transform and opacity only. At prefers-reduced-motion the playhead jumps and the changes of state cross-fade.
+ */
+.tl { flex: none; padding: 0.4rem 0.75rem 0.5rem; }
+.tl-row { display: flex; align-items: center; gap: 0.6rem; min-height: 2rem; }
+/* play is a square control of the raised surface, as the board draws it; while it plays it takes the cyan tint of a chosen segment */
+.tl-play { display: inline-grid; place-items: center; flex: none; width: 2rem; height: 2rem; border: 1px solid var(--ds-card-border); border-radius: var(--ds-r-ctl); background: var(--ds-raised); color: var(--ds-ink); transition: transform var(--ds-dur-move) var(--ds-ease-smooth), background-color var(--ds-dur-move) var(--ds-ease-smooth); }
+.tl-play:hover:not(:disabled) { border-color: color-mix(in srgb, var(--ds-brand) 60%, transparent); color: var(--ds-brand-ink); }
+.tl-play[aria-pressed='true'] { background: var(--ds-brand-tint-2); border-color: color-mix(in srgb, var(--ds-brand) 62%, transparent); color: var(--ds-brand-ink); }
+.tl-end { margin-left: auto; }
+/* a set of the programme as a chip with the name of who plays (a wide and tall window) */
+.tl-set[data-chip] { fill: color-mix(in srgb, var(--ds-brand) 26%, var(--ds-raised)); stroke: color-mix(in srgb, var(--ds-brand) 55%, transparent); stroke-width: 1; }
+g[data-lane='1'] .tl-set[data-chip] { fill: color-mix(in srgb, var(--ds-ok) 22%, var(--ds-raised)); stroke: color-mix(in srgb, var(--ds-ok) 50%, transparent); }
+g[data-lane='2'] .tl-set[data-chip] { fill: color-mix(in srgb, var(--ds-warn) 22%, var(--ds-raised)); stroke: color-mix(in srgb, var(--ds-warn) 50%, transparent); }
+.tl-set-name { fill: var(--ds-ink); font-size: 9.5px; font-weight: 500; pointer-events: none; }
+.tl-play:active { transform: scale(0.97); transition-duration: var(--ds-dur-press); }
+.tl-play:disabled { background: var(--ds-sunken); color: var(--ds-ink-3); cursor: default; }
+.tl-speed { flex: none; }
+.tl-time { display: inline-flex; align-items: baseline; gap: 0.4rem; font-size: var(--ds-fs-callout, 1rem); font-weight: 600; letter-spacing: -0.01em; }
+.tl-time-note { font-size: var(--ds-fs-footnote, 0.8125rem); font-weight: 500; color: var(--ds-ink-3); }
+.tl[data-off='true'] .tl-time { color: var(--ds-warn-ink); }
+.tl[data-off='true'] .tl-time-note { color: var(--ds-warn-ink); }
+.tl-dot { width: 0.4rem; height: 0.4rem; border-radius: var(--ds-r-pill); background: var(--ds-brand); animation: tl-pulse var(--ds-dur-sheet) var(--ds-ease-smooth) infinite alternate; }
+@keyframes tl-pulse { from { opacity: 0.25; } to { opacity: 1; } }
+.tl-legend { display: none; align-items: center; gap: 0.35rem; font-size: var(--ds-fs-caption, 0.75rem); color: var(--ds-ink-3); }
+@media (min-width: 1100px) { .tl-legend { display: inline-flex; } }
+.tl-legend i { display: inline-block; width: 0.7rem; height: 0.28rem; border-radius: var(--ds-r-pill); margin-left: 0.35rem; }
+.tl-legend i[data-k='set'] { background: color-mix(in srgb, var(--ds-brand) 45%, transparent); }
+.tl-legend i[data-k='issue'] { background: var(--ds-warn); }
+.tl-legend i[data-k='fc'] { background: color-mix(in srgb, var(--ds-brand) 20%, transparent); outline: 1px dashed color-mix(in srgb, var(--ds-brand) 55%, transparent); }
+.tl-replay-chip { display: inline-flex; align-items: center; height: 1.75rem; padding: 0 0.7rem; border-radius: var(--ds-r-pill); background: var(--ds-brand-tint); color: var(--ds-brand-ink); font-size: var(--ds-fs-footnote, 0.8125rem); font-weight: 600; }
+
+.tl-track { position: relative; padding-top: 1.2rem; cursor: ew-resize; touch-action: none; user-select: none; }
+.tl-track svg { display: block; width: 100%; }
+.tl-bed { fill: color-mix(in srgb, var(--ds-ink) 4%, transparent); }
+.tl-nodata { fill: color-mix(in srgb, var(--ds-ink) 5%, transparent); }
+.tl-tick { stroke: var(--ds-line-strong, var(--ds-line)); stroke-width: 1; }
+.tl-hour { fill: var(--ds-ink-3); font-size: 9px; font-variant-numeric: tabular-nums; }
+.tl-area { fill: color-mix(in srgb, var(--ds-brand) 14%, transparent); }
+.tl-line { fill: none; stroke: color-mix(in srgb, var(--ds-brand) 55%, transparent); stroke-width: 1.25; stroke-linejoin: round; }
+.tl-set { fill: color-mix(in srgb, var(--ds-brand) 42%, transparent); }
+g[data-lane='1'] .tl-set { fill: color-mix(in srgb, var(--ds-ok) 40%, transparent); }
+g[data-lane='2'] .tl-set { fill: color-mix(in srgb, var(--ds-warn) 40%, transparent); }
+.tl-band { fill: color-mix(in srgb, var(--ds-brand) 15%, transparent); }
+.tl-band-line { fill: none; stroke: color-mix(in srgb, var(--ds-brand) 60%, transparent); stroke-width: 1.25; stroke-dasharray: 3 3; }
+.tl-issue { cursor: pointer; opacity: 0.9; }
+.tl-issue[data-resolved='true'] { opacity: 0.42; }
+.tl-issue:hover { opacity: 1; }
+.tl-marker { fill: var(--ds-surface); stroke: var(--ds-brand); stroke-width: 1.5; }
+.tl-marker[data-kind='decision'] { fill: var(--ds-brand); }
+.tl-marker[data-kind='resolved'] { stroke: var(--ds-ok); fill: var(--ds-ok); }
+.tl-now { stroke: var(--ds-ink-3); stroke-width: 1; stroke-dasharray: 2 2; }
+.tl-now-label { fill: var(--ds-ink-3); font-size: 9px; font-weight: 600; }
+.tl-playhead { stroke: var(--ds-brand-strong); stroke-width: 2; stroke-linecap: round; }
+.tl-knob { fill: var(--ds-surface); stroke: var(--ds-brand-strong); stroke-width: 2; }
+.tl[data-off='true'] .tl-playhead, .tl[data-off='true'] .tl-knob { stroke: var(--ds-warn); }
+.tl-head { }
+.tl-bubble { position: absolute; top: 0; transform: translateX(-50%); padding: 0.1rem 0.45rem; border-radius: var(--ds-r-pill); background: var(--ds-ink); color: var(--ds-surface); font-size: var(--ds-fs-caption, 0.75rem); font-weight: 600; pointer-events: none; box-shadow: var(--ds-shadow-1); }
+.tl[data-off='true'] .tl-bubble { background: var(--ds-warn-ink); }
+.tl-bubble[data-smooth='true'] { transition: left var(--ds-dur-base) linear; }
+.tl-range { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; pointer-events: none; }
+.tl-track:has(.tl-range:focus-visible) { outline: 2px solid var(--ds-brand); outline-offset: 2px; border-radius: var(--ds-r-ctl); }
+.tl-caption { margin-top: 0.15rem; font-size: var(--ds-fs-footnote, 0.8125rem); color: var(--ds-brand-ink); }
+
+@media (prefers-reduced-motion: reduce) {
+  .tl-bubble[data-smooth='true'] { transition: none; }
+  .tl-dot { animation: none; }
+}
+
+/* the strip under the top bar while the cursor is off „acum”: warning, never scarlet */
+.cursor-banner { display: flex; align-items: center; gap: 0.75rem; margin: 0.5rem 0.75rem 0; padding: 0.45rem 0.9rem; border: 1px solid color-mix(in srgb, var(--ds-warn) 45%, transparent); border-radius: var(--ds-r-ctl); background: var(--ds-warn-tint); color: var(--ds-warn-ink); font-size: var(--ds-fs-callout, 0.9375rem); animation: banner-in var(--ds-dur-move) var(--ds-ease-smooth); }
+@keyframes banner-in { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .cursor-banner { animation: banner-fade var(--ds-dur-reduced) linear; } @keyframes banner-fade { from { opacity: 0; } to { opacity: 1; } } }
+
+/* what cannot be done while looking at another moment */
+.frozen { display: inline-flex; opacity: 0.5; filter: saturate(0.4); }
+
+/* „Urmează”: what the forecast expects, calm and sky blue, apart from the real issues */
+.upcoming { background: var(--ds-brand-tint); border-color: color-mix(in srgb, var(--ds-brand) 28%, transparent); }
+.upcoming-row { padding: 0.6rem 0.75rem; border: 1px solid color-mix(in srgb, var(--ds-brand) 22%, transparent); border-radius: var(--ds-r-ctl); background: var(--ds-surface); }
+.upcoming-confirm { margin-top: 0.5rem; padding: 0.6rem 0.75rem; border-radius: var(--ds-r-ctl); background: var(--ds-brand-tint); }
+
+/* a short screen (a 1280 x 720 laptop): the map keeps its room. The note beside the time says what the banner already says, and the ticker steps aside while the cursor is off „acum”. */
+.tl-time { white-space: nowrap; }
+@media (max-width: 1500px) { .tl[data-off='true'] .tl-time-note { display: none; } .cursor-banner .banner-long { display: none; } }
+@media (max-height: 780px) {
+  .tl { padding-block: 0.25rem 0.3rem; }
+  .tl-row { min-height: 1.75rem; }
+  .tl-play { width: 1.75rem; height: 1.75rem; }
+  .tl-track { padding-top: 1rem; }
+  .cursor-banner { padding-block: 0.25rem; margin-top: 0.35rem; font-size: var(--ds-fs-footnote, 0.8125rem); }
+  .control-room[data-off='true'] .ticker { display: none; }
+}
+
+/* a phone: the row of the time cursor and the banner wrap instead of pushing the page wider than the screen */
+@media (max-width: 767.98px) {
+  .tl-row { flex-wrap: wrap; row-gap: 0.4rem; }
+  .tl-row > * { min-width: 0; }
+  .tl-row .tl-speed { flex: 0 1 auto; }
+  .tl-time { white-space: normal; flex-wrap: wrap; }
+  .cursor-banner { flex-wrap: wrap; row-gap: 0.4rem; }
+  .cursor-banner > * { min-width: 0; }
+  .cursor-banner > .ml-auto { flex: 1 1 100%; margin-left: 0; flex-wrap: wrap; }
+  .cursor-banner > .ml-auto > .ds-btn { flex: 1 1 auto; }
+}
+@media (pointer: coarse) { .tl-play { width: var(--ds-touch); height: var(--ds-touch); } }

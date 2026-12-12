@@ -1,0 +1,122 @@
+/*
+ * The map's room: how it is laid out in the normal view (the right panel and the time band fold, the map keeps the height), and in full
+ * screen, where the map fills the window and the numbers, the commands, „Ce cere atenție” and the time band float over it as glass panels
+ * that fold into their title. Colours, radii, shadows and materials come from the tokens; motion is transform and opacity. Nothing here
+ * blocks a click on the map outside a panel's own area: the containers let pointer events through, only the panels take them.
+ */
+
+/* the wrappers add no box of their own in the normal view: the room keeps the structure it always had */
+.room-top, .room-kpi, .room-bottom { display: contents; }
+.fold-toggle.full-only { display: none; }
+
+/* the right column: a width that follows the window, and a rail when it is folded */
+.room-grid { --aside-w: clamp(18rem, 19vw, 23rem); }
+.room-grid[data-folded-right='true'] { --aside-w: 3rem; }
+@media (min-width: 64rem) { .room-grid { grid-template-columns: minmax(0, 1fr) var(--aside-w); } }
+
+.fold-toggle { display: inline-grid; place-items: center; flex: none; width: 1.75rem; height: 1.75rem; border-radius: var(--ds-r-pill); color: var(--ds-ink-2); transition: transform var(--ds-dur-move) var(--ds-ease-smooth), background-color var(--ds-dur-move) var(--ds-ease-smooth); }
+.fold-toggle:hover { background: var(--ds-hover); color: var(--ds-ink); }
+.fold-toggle:active { transform: scale(0.97); transition-duration: var(--ds-dur-press); }
+.fold-toggle svg { transition: transform var(--ds-dur-sheet) var(--ds-ease-smooth); }
+.fold-toggle[aria-expanded='false'] svg { transform: rotate(-90deg); }
+@media (pointer: coarse) { .fold-toggle { width: var(--ds-touch); height: var(--ds-touch); } }
+
+.attention-fold { display: inline-grid; place-items: center; flex: none; width: 1.75rem; height: 1.75rem; margin-left: -0.4rem; border-radius: var(--ds-r-pill); color: var(--ds-ink-2); transition: background-color var(--ds-dur-move) var(--ds-ease-smooth); }
+.attention-fold:hover { background: var(--ds-hover); color: var(--ds-ink); }
+.attention-fold svg { transition: transform var(--ds-dur-sheet) var(--ds-ease-smooth); }
+@media (pointer: coarse) { .attention-fold { width: var(--ds-touch); height: var(--ds-touch); } }
+
+/* the folded right column: a thin rail in the normal view, a small glass pill in full screen */
+.attention[data-folded='true'] { overflow: visible; }
+.attention-rail { display: flex; flex-direction: column; align-items: center; gap: 0.6rem; width: 100%; padding: 0.7rem 0; color: var(--ds-ink-2); }
+.attention-rail:hover { color: var(--ds-ink); }
+.attention-rail-label { writing-mode: vertical-rl; font-size: var(--ds-fs-footnote, 0.8125rem); font-weight: 600; letter-spacing: 0.01em; }
+
+/* normal view: the numbers take less height, so the map keeps its share of the window */
+@media (min-width: 64rem) {
+  [data-testid='kpi-row'] { padding-top: 0.5rem; gap: 0.5rem; }
+  [data-testid='kpi-row'] .ds-kpi { gap: 0; padding: 0.3rem 0.8rem; }
+  [data-testid='kpi-row'] .ds-kpi-value { font-size: 1.25rem; line-height: 1.5rem; }
+  [data-testid='kpi-row'] .ds-kpi-value[data-text='true'] { font-size: 0.9375rem; line-height: 1.125rem; }
+  .control-room .tl { padding-block: 0.25rem 0.3rem; }
+  .control-room .tl-track { padding-top: 0.75rem; }
+  .control-room .ticker { height: 1.75rem; }
+  .control-room .room-main { padding-block: 0.5rem; gap: 0.375rem; }
+}
+/* Fill the available space above the expanded timeline. */
+@media (min-width: 64rem) and (max-height: 859px) {
+  .control-room:not([data-full='true']) .map-frame { flex: 1 1 auto; min-height: 0; height: auto; }
+}
+.tl[data-folded='true'] { padding-bottom: 0.4rem; }
+
+/* the map is the focus target of the keyboard: a ring only for keyboard focus */
+.map-surface { outline: none; }
+.map-surface:focus-visible { outline: 2px solid var(--ds-brand); outline-offset: -2px; border-radius: inherit; }
+
+/* the overlays of the map keep clear of the panels that float over it in full screen (the insets are measured; out of full screen they are 0) */
+.control-room .map-controls { bottom: calc(var(--ov-bottom, 0px) + 0.75rem); right: calc(var(--ov-right, 0px) + 0.75rem); }
+.control-room .map-crumb { top: calc(var(--ov-top, 0px) + 0.75rem); }
+.control-room .map-compass { top: calc(var(--ov-top, 0px) + 0.75rem); right: calc(var(--ov-right, 0px) + 0.75rem); }
+/* why the map is flat: under the row of the crumb, so a long crumb (Festival, zone, place) never runs into it; on a phone it takes the width of the map */
+.control-room .map-notice { top: calc(var(--ov-top, 0px) + 3.5rem); right: calc(var(--ov-right, 0px) + 0.75rem); }
+@media (max-width: 767.98px) { .control-room .map-notice { left: 0.75rem; max-width: none; } }
+/* the report from the ground: on the left, under the crumb and the label of the simulation, where the drawer of a place stands */
+.control-room .map-incident { top: calc(var(--ov-top, 0px) + 3.5rem); max-height: calc(100% - var(--ov-top, 0px) - var(--ov-bottom, 0px) - 4.25rem); overflow-y: auto; }
+.evening-label .ds-dot[data-tone='warn'] { background: var(--ds-warn); }
+.control-room .map-camera-tag { top: calc(var(--ov-top, 0px) + 3.5rem); }
+.control-room .map-legend { top: calc(var(--ov-top, 0px) + 4rem); }
+/* above the row of map controls, never over it: the zoom and the arrows stay clickable while people are on the way */
+.control-room .map-dispatch { bottom: calc(var(--ov-bottom, 0px) + 3.75rem); }
+.control-room .room-left-sheet { top: calc(var(--ov-top, 0px) + max(3.5rem, var(--crumb-h, 0px) + 1.25rem)); bottom: calc(var(--ov-bottom, 0px) + 0.75rem); }
+
+/* ---- full screen ---- */
+html[data-control-room] body:has(.control-room[data-full='true']) { overflow: hidden; }
+.control-room[data-full='true'] { position: fixed; inset: 0 0 var(--ds-banner-h) 0; z-index: var(--ds-z-popover); display: block; min-height: 0; height: auto; overflow: hidden; background: var(--ds-canvas); }
+/* the browser's own full screen covers the demo strip too: nothing is left under the room */
+.control-room[data-full='true']:fullscreen { inset: 0; }
+.control-room[data-full='true'] .room-grid, .control-room[data-full='true'] .room-main { display: contents; }
+.control-room[data-full='true'] .map-frame { position: absolute; inset: 0; height: auto; min-height: 0; border: 0; border-radius: 0; box-shadow: none; }
+
+.control-room[data-full='true'] .fold-toggle.full-only { display: inline-grid; }
+.control-room[data-full='true'] .room-top, .control-room[data-full='true'] .room-bottom { position: absolute; left: 0; right: 0; z-index: var(--ds-z-sheet); display: flex; flex-direction: column; gap: 0.5rem; padding: 0.5rem 0.75rem; pointer-events: none; }
+.control-room[data-full='true'] .room-top { top: 0; padding-bottom: 0; }
+.control-room[data-full='true'] .room-bottom { bottom: 0; padding-top: 0; }
+.control-room[data-full='true'] .room-top > *, .control-room[data-full='true'] .room-bottom > * { pointer-events: auto; }
+.control-room[data-full='true'] .room-top > .ds-topbar { align-self: flex-start; }
+
+/* the glass: the same materials as the chips over the map */
+.control-room[data-full='true'] .ds-topbar,
+.control-room[data-full='true'] .room-kpi,
+.control-room[data-full='true'] .tl,
+.control-room[data-full='true'] .ticker,
+.control-room[data-full='true'] .attention { background: var(--ds-mat-regular); -webkit-backdrop-filter: var(--ds-mat-blur); backdrop-filter: var(--ds-mat-blur); border: 1px solid var(--ds-mat-edge); box-shadow: 0 0 0 0.5px var(--ds-mat-rim), var(--ds-shadow-1); }
+.control-room[data-full='true'] .ds-topbar { position: relative; top: auto; width: 100%; border-radius: var(--ds-r-card); }
+.control-room[data-full='true'] .ds-topbar::after { display: none; }
+.control-room[data-full='true'] .room-kpi { position: relative; display: block; border-radius: var(--ds-r-card); }
+.control-room[data-full='true'] .room-kpi > .fold-toggle { position: absolute; top: 0.3rem; right: 0.3rem; z-index: 2; }
+.control-room[data-full='true'] .room-kpi .ds-kpi { background: transparent; border-color: var(--ds-line); box-shadow: none; }
+.control-room[data-full='true'] .room-kpi [data-testid='kpi-row'] { padding: 0.5rem 2.25rem 0.5rem 0.5rem; }
+.control-room[data-full='true'] .tl, .control-room[data-full='true'] .ticker { border-radius: var(--ds-r-card); }
+.control-room[data-full='true'] .ticker { padding-inline: 0.75rem; }
+
+/* a folded header keeps its title and the button that opens it; folded numbers keep the button alone */
+.control-room[data-full='true'] .ds-topbar[data-folded='true'] { width: fit-content; padding-right: 1rem; }
+.control-room[data-full='true'] .ds-topbar[data-folded='true'] > :not(.fold-toggle, :nth-child(2)) { display: none; }
+.control-room[data-full='true'] .ds-topbar[data-folded='true'] > :nth-child(2) > p { display: none; }
+.control-room[data-full='true'] .room-kpi[data-folded='true'] { width: fit-content; padding: 0.3rem; }
+.control-room[data-full='true'] .room-kpi[data-folded='true'] > section { display: none; }
+.control-room[data-full='true'] .room-kpi[data-folded='true'] > .fold-toggle { position: static; }
+
+/* the right panel floats between the stacks; folded it is a pill */
+.control-room[data-full='true'] .attention { position: absolute; z-index: 15; top: calc(var(--ov-top, 0px) + 0.5rem); right: 0.75rem; bottom: calc(var(--ov-bottom, 0px) + 0.5rem); width: min(23rem, 92vw); overflow-y: auto; border-radius: var(--ds-r-card); }
+.control-room[data-full='true'] .attention[data-folded='true'] { bottom: auto; width: auto; overflow: visible; border-radius: var(--ds-r-pill); }
+.control-room[data-full='true'] .attention-rail { flex-direction: row; width: auto; padding: 0.4rem 0.9rem 0.4rem 0.7rem; }
+.control-room[data-full='true'] .attention-rail-label { writing-mode: horizontal-tb; }
+.control-room[data-full='true'] .attention-head::after { display: none; }
+.control-room[data-full='true'] .attention-head { background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
+
+/* the panels that open over the map (the details of a zone, messages, QM) stay as they are: they are inside the map */
+@media (prefers-reduced-motion: reduce) {
+  .fold-toggle, .attention-fold, .fold-toggle svg, .attention-fold svg { transition-property: opacity, background-color !important; transition-duration: var(--ds-dur-reduced) !important; }
+  .fold-toggle:active { transform: none; }
+}

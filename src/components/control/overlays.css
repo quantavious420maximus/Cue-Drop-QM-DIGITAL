@@ -1,0 +1,51 @@
+/*
+ * The panels of Event Control in the Titanium Dark language (Figma overlays 14:11779 evacuation, 14:11807 announcement, 14:11865 QM,
+ * 14:12022 sector): a head with the title at the section level, one quiet line under it and a square close control; labels of fields small
+ * and strong; what must be read before acting in an amber box; the actions on one row, the way back on the left and the action on the right.
+ * Only the look: every panel opens, closes, traps the focus and sends exactly as before. Everything comes from src/styles/tokens.css.
+ */
+.ov-sheet { background: var(--ds-sheen), color-mix(in srgb, var(--ds-raised) 55%, var(--ds-surface)); border-radius: var(--ds-r-card); }
+/* the head of a sheet is its first child (`SheetHead`, or the same three pieces written by hand in the room) */
+.ov-sheet > div:first-child { align-items: flex-start; gap: 0.75rem; padding: 1rem 1.25rem 0.85rem; border-bottom-color: var(--ds-card-border); }
+.ov-sheet > div:first-child h2 { font-family: var(--ds-font-display); font-size: 1.1875rem; line-height: 1.5rem; font-weight: 600; letter-spacing: -0.012em; overflow-wrap: anywhere; }
+.ov-sheet > div:first-child .ds-subtitle { margin-top: 0.15rem; font-size: 0.75rem; line-height: 1.0625rem; color: var(--ds-ink-3); }
+.ov-sheet > div:first-child .ds-icon-btn { flex: none; border: 1px solid var(--ds-card-border); border-radius: 8px; background: var(--ds-raised); color: var(--ds-ink-2); }
+.ov-sheet > div:first-child .ds-icon-btn:hover { color: var(--ds-ink); border-color: var(--ds-line-strong); }
+.ov-body { display: grid; flex: 1 1 auto; align-content: start; gap: 0.9rem; min-height: 0; overflow-y: auto; padding: 1rem 1.25rem 1.1rem; }
+.ov-sheet label > .ds-subtitle, .ov-label { font-size: 0.75rem; line-height: 1rem; font-weight: 600; color: var(--ds-ink-2); }
+.ov-sheet .ds-field { min-height: 2.5rem; background: color-mix(in srgb, var(--ds-canvas) 70%, var(--ds-surface)); border-color: var(--ds-card-border); }
+.ov-sheet .ds-field:hover { border-color: var(--ds-line-strong); }
+.ov-sheet .ds-field:focus-visible { border-color: var(--ds-brand); }
+
+/* what must be read before acting */
+.ov-note { display: grid; gap: 0.2rem; padding: 0.7rem 0.9rem; border: 1px solid color-mix(in srgb, var(--ds-warn) 45%, transparent); border-radius: var(--ds-r-ctl); background: var(--ds-warn-tint); color: var(--ds-ink-2); font-size: 0.75rem; line-height: 1.125rem; }
+.ov-note > strong { color: var(--ds-warn-ink); font-size: 0.8125rem; line-height: 1.125rem; font-weight: 600; }
+.ov-note .ds-body, .ov-note .safety-note { color: var(--ds-ink-2); font-size: 0.75rem; }
+
+/* the actions: the quiet one on the left, the one that acts on the right */
+.ov-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem; padding-top: 0.9rem; border-top: 1px solid var(--ds-card-border); }
+.ov-foot .ds-btn { --h: 2.375rem; padding-inline: 1rem; }
+@media (pointer: coarse) { .ov-foot .ds-btn { --h: var(--ds-touch); } }
+@media (max-width: 479.98px) { .ov-foot > .ds-btn { flex: 1 1 100%; } }
+
+/* a card inside a panel: a record, a sector, a figure */
+.ov-card { display: grid; gap: 0.4rem; padding: 0.85rem 1rem; border: 1px solid var(--ds-card-border); border-radius: 12px; background: var(--ds-sheen), color-mix(in srgb, var(--ds-canvas) 45%, var(--ds-surface)); }
+.ov-card-title { font-size: 1rem; line-height: 1.375rem; font-weight: 600; letter-spacing: -0.01em; color: var(--ds-ink); }
+.ov-card-figure { font-size: 0.8125rem; line-height: 1.125rem; font-variant-numeric: tabular-nums; color: var(--ds-ok-ink); }
+.ov-card[data-tone='warn'] .ov-card-figure { color: var(--ds-warn-ink); }
+.ov-card[data-tone='bad'] .ov-card-figure { color: var(--ds-scarlet-ink); }
+.ov-card-track { display: block; height: 0.3rem; overflow: hidden; border-radius: 999px; background: color-mix(in srgb, var(--ds-ink-3) 38%, transparent); }
+.ov-card-track > i { display: block; width: 100%; height: 100%; border-radius: 999px; background: var(--ds-ok); transform-origin: left; transition: transform var(--ds-dur-move) var(--ds-ease-sheet); }
+.ov-card[data-tone='warn'] .ov-card-track > i { background: var(--ds-warn); }
+.ov-card[data-tone='bad'] .ov-card-track > i { background: var(--ds-scarlet); }
+.ov-card .ds-body { font-size: 0.75rem; }
+
+.ov-two { display: grid; gap: 0.9rem; }
+/* the announcement is a task of its own with a scrim: on a wide screen it stands in the middle, as the board draws it; on a phone it stays the sheet it was */
+@media (min-width: 768px) {
+  .announce-panel.ov-dialog { top: 50%; right: auto; bottom: auto; left: 50%; width: min(40rem, calc(100vw - 2rem)); max-height: min(46rem, calc(100dvh - var(--ds-banner-h) - 3rem)); translate: -50% -50%; --from: 0px; --from-y: 18px; }
+  .ov-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.ov-sent { display: grid; gap: 0.5rem; padding-top: 0.9rem; border-top: 1px solid var(--ds-card-border); }
+
+@media (prefers-reduced-motion: reduce) { .ov-card-track > i { transition: none; } }

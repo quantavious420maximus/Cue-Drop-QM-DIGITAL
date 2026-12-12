@@ -1,0 +1,35 @@
+/* The shift brief: a calm reading page, and the same page on paper. */
+.brief { display: grid; gap: 1rem; padding-block: 1.5rem; max-width: 52rem; }
+.brief-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 0.75rem; }
+.brief-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
+.brief-note { padding: 0.5rem 0.8rem; border-radius: var(--ds-r-ctl); background: var(--ds-brand-tint); color: var(--ds-brand-ink); font-size: var(--ds-fs-footnote, 0.8125rem); }
+.brief-text { display: grid; gap: 0.6rem; padding: 1.1rem 1.25rem; font-size: 0.9375rem; line-height: 1.375rem; color: var(--ds-ink-2); }
+.brief-text > p:first-child { color: var(--ds-ink); }
+.brief-text[data-source='claude'] { border-color: color-mix(in srgb, var(--ds-brand) 40%, transparent); }
+.brief-foot { font-size: var(--ds-fs-footnote, 0.8125rem); color: var(--ds-ink-3); }
+.brief-facts { display: grid; gap: 0.6rem; }
+.brief-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+@media (min-width: 40.0625rem) { .brief-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.brief-grid > div { padding: 0.55rem 0.75rem; border: 1px solid var(--ds-card-border); border-radius: var(--ds-r-ctl); background: var(--ds-surface); }
+.brief-grid dt { font-size: var(--ds-fs-caption, 0.75rem); color: var(--ds-ink-3); }
+.brief-grid dd { font-size: 1.25rem; font-weight: 600; letter-spacing: -0.01em; }
+.brief-list { display: grid; gap: 0.25rem; padding-left: 1rem; list-style: disc; font-size: 0.9375rem; }
+
+/* Titanium Dark: the page of the brief reads like the screen it comes from: the title at the page level on the left, its actions on the right, the figures as tiles */
+.brief-head h1 { font-family: var(--ds-font-display); font-size: 1.5rem; line-height: 1.875rem; }
+.brief-head { align-items: center; }
+.brief-grid > div { padding: 0.7rem 0.95rem; border-radius: 12px; background: var(--ds-sheen), var(--ds-surface); }
+.brief-grid dt { font-size: 0.8125rem; color: var(--ds-ink-2); }
+.brief-grid dd { font-size: 1.625rem; line-height: 2rem; letter-spacing: -0.02em; }
+@media (min-width: 48rem) {
+  .brief { max-width: 62rem; margin-inline: 0; padding-inline: 1.5rem; }
+  .brief-head h1 { font-size: 1.9375rem; line-height: 2.375rem; }
+  .brief-actions .ds-btn { --h: 2.5rem; padding-inline: 1rem; font-size: 0.875rem; }
+}
+
+@media print {
+  nav, [data-hide-in-pane], .no-print { display: none !important; }
+  body { background: var(--ds-surface); }
+  .brief { max-width: none; padding: 0; }
+  .brief-text { border: 0; box-shadow: none; padding: 0; }
+}
