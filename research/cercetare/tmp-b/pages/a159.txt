@@ -1,0 +1,38 @@
+TEXT	Articolul 159
+TEXT	(1)
+TEXT	În cazul gestiunii colective obligatorii, dacă un autor sau un titular de drepturi de autor nu este asociat la niciun organism de gestiune colectivă, competența revine organismului din domeniu cu cel mai mare număr de membri, desemnat ca atare de către Oficiul Român pentru Drepturile de Autor, prin decizia directorului general.
+TEXT	(2)
+TEXT	În cazul în care sumele datorate autorilor sau titularilor de drepturi nu pot fi repartizate, deoarece nu au putut fi identificați sau localizați, iar excepția de la acest termen nu se aplică, aceste sume se înscriu separat în conturile organismului de gestiune colectivă.
+TEXT	(3)
+TEXT	Revendicarea sumelor prevăzute la
+TEXT	alin. (2)
+TEXT	de către autori sau titularii de drepturi se poate face în termen de 3 ani de la data notificării.
+TEXT	(4)
+TEXT	Notificarea sumelor nerepartizate sau nerevendicate se face în scris și electronic, inclusiv pe pagina proprie de internet a organismului de gestiune colectivă, în termen de 3 luni de la încheierea exercițiului financiar în care au fost colectate, și va conține următoarele informații, dacă sunt cunoscute:
+TEXT	a)
+TEXT	titlul operei sau al obiectului protejat;
+TEXT	...
+TEXT	b)
+TEXT	elementele de identificare a artiștilor interpreți și executanți, a fonogramelor sau a videogramelor;
+TEXT	...
+TEXT	c)
+TEXT	numele editorului sau al producătorului respectiv;
+TEXT	...
+TEXT	d)
+TEXT	orice alte informații care ar putea facilita identificarea titularului de drepturi.
+TEXT	...
+TEXT	(5)
+TEXT	Pentru identificarea și localizarea autorilor sau titularilor de drepturi, în termen de 3 luni de la data efectuării repartiției, organismul de gestiune colectivă pune informații privind operele și alte obiecte protejate la dispoziția:
+TEXT	a)
+TEXT	membrilor pe care îi reprezintă sau a entităților care reprezintă titulari de drepturi;
+TEXT	...
+TEXT	b)
+TEXT	organismelor de gestiune colectivă din domeniul respectiv, precum și celor cu care a încheiat acorduri de reprezentare, după caz;
+TEXT	...
+TEXT	c)
+TEXT	publicului, pe pagina proprie de internet.
+TEXT	...
+TEXT	(6)
+TEXT	Pentru identificarea și localizarea autorilor sau titularilor de drepturi, organismul de gestiune colectivă are obligația să verifice toate evidențele la care are acces.
+TEXT	+
+TEXT	Articolul 160

@@ -1,0 +1,5606 @@
+Neidentificate 2026-140
+ID
+Distributie
+Titlu piesa
+Autor
+Interpret
+Textier
+Producator
+Emisiune
+Spatiu emisie
+Orchestra
+Minute
+Secunde
+Executii
+Post
+159194890
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+2 Vulcani
+Cornel Ilie
+Vunk
+Vunk
+Turneu
+2
+42
+12
+B425 Sublime
+Events
+159194891
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Ce Ai Facut Cu
+Dragostea
+Alex Velea
+Smiley
+Smiley
+24022026
+3
+0
+1
+B426 Sublime
+Events
+159194892
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Cai Nazale
+Petre Stefan
+Petre Stefan
+B2 Hype
+13 Februarie 2026
+2
+3
+1
+B433 Cruceru
+Enterprise
+159194893
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Deus
+Prny
+Prny
+B2 Hype
+13 Februarie 2026
+4
+11
+1
+B433 Cruceru
+Enterprise
+159194894
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Colentina Tei
+Petre Stefan
+Petre Stefan
+B2 Hype
+13 Februarie 2026
+3
+18
+1
+B433 Cruceru
+Enterprise
+159194895
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+La Lume
+Ada Petcu
+Ada Petcu
+B2 Hype
+13 Februarie 2026
+3
+0
+1
+B433 Cruceru
+Enterprise
+159194896
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Wifi
+Aerozen
+Aerozen
+B2 Hype
+13 Februarie 2026
+2
+48
+1
+B433 Cruceru
+Enterprise
+159194897
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Fetele Pe Instagram
+Ada Petcu
+Ada Petcu
+B2 Hype
+13 Februarie 2026
+2
+0
+1
+B433 Cruceru
+Enterprise
+159194898
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Suita Orchestrala
+Folclor
+Doina Argesului
+Dragobete Iubeste
+Romaneste
+24 Februarie 2026
+3
+0
+1
+B434 Centrul Doina
+Argesului
+159194899
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+M A Facut Mama
+Istet
+Oncioiu Bogdan
+Bogdan Oncioiu
+Dragobete Iubeste
+Romaneste
+24 Februarie 2026
+3
+0
+1
+B434 Centrul Doina
+Argesului
+159194900
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Are Neica Ochi
+Caprui
+Cristinel Sandu
+Creola Si Cristi
+Sandu
+Dragobete Iubeste
+Romaneste
+24 Februarie 2026
+3
+20
+1
+B434 Centrul Doina
+Argesului
+159194901
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Spune Neiculita
+Cristinel Sandu
+Creola Si Cristi
+Sandu
+Dragobete Iubeste
+Romaneste
+24 Februarie 2026
+3
+10
+1
+B434 Centrul Doina
+Argesului
+159194902
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Spune Mi Neica Al
+Cui Esti
+Diana Titiriga
+Diana Titiriga
+Dragobete Iubeste
+Romaneste
+24 Februarie 2026
+3
+0
+1
+B434 Centrul Doina
+Argesului
+159194903
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Buchetel Cu
+Floricele
+George Nedelea
+George Nedelea
+Dragobete Iubeste
+Romaneste
+24 Februarie 2026
+3
+0
+1
+B434 Centrul Doina
+Argesului
+159194904
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Doina
+Folclor
+Madalina Lupu
+Dragobete Iubeste
+Romaneste
+24 Februarie 2026
+2
+0
+1
+B434 Centrul Doina
+Argesului
+159194905
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Hora Ca La Caval
+Folclor
+Madalina Lupu
+Dragobete Iubeste
+Romaneste
+24 Februarie 2026
+3
+0
+1
+B434 Centrul Doina
+Argesului
+2026-140
+159194906
+Spectacole_1 -
+Q12026 (Live
+shows)
+Inflorira Pomii Iara
+Alin Gabriel Matei
+Alin Gabriel Matei
+Dragobete Iubeste
+Romaneste
+24 Februarie 2026
+3
+0
+1
+B434 Centrul Doina
+Argesului
+159194907
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Omule Prin Viata
+Treci
+Ana Maria Ion
+Ana Maria Ion
+Dragobete Iubeste
+Romaneste
+24 Februarie 2026
+4
+0
+1
+B434 Centrul Doina
+Argesului
+159194908
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Hora De 
+La Corabia
+Georgeta Chitoran
+Georgeta Chitoran
+Dragobete Iubeste
+Romaneste
+24 Februarie 2026
+3
+0
+1
+B434 Centrul Doina
+Argesului
+159194909
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+De Ce Mandra Te
+Usuci
+Folclor
+Mihaela Jugaru
+Dragobete Iubeste
+Romaneste
+24 Februarie 2026
+4
+0
+1
+B434 Centrul Doina
+Argesului
+159194910
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Esti Dragostea Vieti
+Mele
+Mihaela Fugaru
+Mihaela Jugaru
+Dragobete Iubeste
+Romaneste
+24 Februarie 2026
+3
+0
+1
+B434 Centrul Doina
+Argesului
+159194911
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Ce S Ar Face Inima
+Silvia Timis
+Silvia Timis
+Dragobete Iubeste
+Romaneste
+24 Februarie 2026
+3
+0
+1
+B434 Centrul Doina
+Argesului
+159194912
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Rau S Aude Bine Ar
+Fi
+Silvia Timis
+Silvia Timis
+Dragobete Iubeste
+Romaneste
+24 Februarie 2026
+3
+0
+1
+B434 Centrul Doina
+Argesului
+159194913
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Colaj Tambal
+Colaj Folclor
+Catalin Iancu
+Dragobete Iubeste
+Romaneste
+24 Februarie 2026
+3
+0
+1
+B434 Centrul Doina
+Argesului
+159194914
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Cantec Pentru
+Bunica
+Lilia Baiura Narghiz
+Spectacol De 1
+Martie Simfonii De
+Primavara Cu Snur
+De Martisor
+01 Martie 2026
+4
+0
+1
+B435 C Creatie
+Calarasi
+159194915
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Povestea Mea
+Evelina Stan
+Spectacol De 1
+Martie Simfonii De
+Primavara Cu Snur
+De Martisor
+01 Martie 2026
+3
+47
+1
+B435 C Creatie
+Calarasi
+159194916
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Cat De Frumoasa
+Cristian Hartie
+Bianca Maxim
+Spectacol De 1
+Martie Simfonii De
+Primavara Cu Snur
+De Martisor
+01 Martie 2026
+4
+13
+1
+B435 C Creatie
+Calarasi
+159194917
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Vina Pe Bratele
+Mele
+Daniela Stefan
+Folclor De Martisor
+04 Martie 2026
+4
+0
+1
+B438 Casa De
+Cultura Timisoara
+159194918
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Pe Badita Meu
+Frumos
+Efta Botoca
+Folclor De Martisor
+04 Martie 2026
+4
+0
+1
+B438 Casa De
+Cultura Timisoara
+159194919
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Mandruta Mireasa
+Ana M Moldovan
+Folclor De Martisor
+04 Martie 2026
+4
+0
+1
+B438 Casa De
+Cultura Timisoara
+159194920
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Cum Suiera Neica
+N Vale
+Maria Sapteban
+Folclor De Martisor
+04 Martie 2026
+4
+0
+1
+B438 Casa De
+Cultura Timisoara
+159194921
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Bratele De Mama
+Bianca Opariuc
+Folclor De Martisor
+04 Martie 2026
+4
+0
+1
+B438 Casa De
+Cultura Timisoara
+159194922
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Suita De Orchestra
+Baniciu Nicolae
+Folclor De Martisor
+04 Martie 2026
+12
+0
+1
+B438 Casa De
+Cultura Timisoara
+159194923
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Sarut Femeie Mana
+Ta
+Paul Surugiu
+Fuego
+Iubirea Infloreste
+Primavara Fuego
+16 17 Martie 2026
+4
+0
+2
+B449 Prestige Art
+Production
+159194924
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Taci
+Adrian Tanase
+Tapinarii
+Tapinarii
+11 Februarie 2026
+2
+37
+1
+B450 Wow Stage
+Production
+159194925
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Noroc
+Cosmin Covei
+Tapinarii
+Tapinarii
+11 Februarie 2026
+3
+1
+1
+B450 Wow Stage
+Production
+159194926
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Pui De Drac
+Cosmin Covei
+Tapinarii
+Tapinarii
+11 Februarie 2026
+5
+16
+1
+B450 Wow Stage
+Production
+159194927
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Criza De 40
+Cosmin Covei
+Tapinarii
+Tapinarii
+11 Februarie 2026
+2
+59
+1
+B450 Wow Stage
+Production
+159194928
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Banii Nu Sunt O
+Problema
+Cosmin Covei
+Tapinarii
+Tapinarii
+11 Februarie 2026
+3
+5
+1
+B450 Wow Stage
+Production
+159194929
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Copilarie
+Adrian Tanase
+Tapinarii
+Tapinarii
+11 Februarie 2026
+3
+35
+1
+B450 Wow Stage
+Production
+159194930
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Can I Get Your
+Number
+Moonlight Break
+Fast
+Moonlight Break
+Fast
+Moonlight Break
+Fast
+26 Februarie 2026
+3
+0
+1
+B453 Wow Stage
+Production
+159194931
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Electric (souldrio
+Dnb Rework)
+Moonlight Break
+Fast
+Moonlight Break
+Fast
+Moonlight Break
+Fast
+26 Februarie 2026
+3
+29
+1
+B453 Wow Stage
+Production
+159194932
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+I Can Explain
+Moonlight Break
+Fast
+Moonlight Break
+Fast
+Moonlight Break
+Fast
+26 Februarie 2026
+2
+51
+1
+B453 Wow Stage
+Production
+159194933
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Crystal Clear
+Moonlight Break
+Fast
+Moonlight Break
+Fast
+Moonlight Break
+Fast
+26 Februarie 2026
+2
+57
+1
+B453 Wow Stage
+Production
+159194934
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Rain Drops
+Moonlight Break
+Fast
+Moonlight Break
+Fast
+Moonlight Break
+Fast
+26 Februarie 2026
+2
+57
+1
+B453 Wow Stage
+Production
+159194935
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Suita Coregrafica
+Trandafirul
+Florica Maria
+Corpul De Balet Al
+Ans Folc Doina
+Oltului
+Dragobetele Saruta
+Fetele
+26 Februarie 2026
+8
+20
+1
+B457 Centrul Olt
+159194936
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Suita Orchestra Din
+Ardeal
+Dumitru Cristian
+Orch Ans Folc
+Doina Oltului
+Dragobetele Saruta
+Fetele
+26 Februarie 2026
+6
+10
+1
+B457 Centrul Olt
+159194937
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Mindra Neichii De
+La Olt
+Rep Personal
+Deaconu Ana Maria
+Dragobetele Saruta
+Fetele
+26 Februarie 2026
+3
+2
+1
+B457 Centrul Olt
+159194938
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Prieteni Pastrati
+Omenia
+Rep Personal
+Dan Rosoga
+Dragobetele Saruta
+Fetele
+26 Februarie 2026
+3
+20
+1
+B457 Centrul Olt
+159194939
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Mindra Mea De
+Peste Olt
+Rep Personal
+Dan Rosoga
+Dragobetele Saruta
+Fetele
+26 Februarie 2026
+3
+10
+1
+B457 Centrul Olt
+159194940
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Stau Si Numar Ani
+In Par
+Rep Personal
+Carmen Budulan
+Dragobetele Saruta
+Fetele
+26 Februarie 2026
+3
+8
+1
+B457 Centrul Olt
+159194941
+2026-140
+Spectacole_1 -
+Traiesc Viata Cum
+Rep Personal
+Carmen Budulan
+Dragobetele Saruta
+26 Februarie 2026
+3
+15
+1
+B457 Centrul Olt
+Q12026 (Live
+shows)
+Imi Place
+Fetele
+159194942
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Joaca Ma Neicuta
+Rep Personal
+Maria Dinu
+Dragobetele Saruta
+Fetele
+26 Februarie 2026
+3
+10
+1
+B457 Centrul Olt
+159194943
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Jumatatea Vietii
+Rep Personal
+Constantin Stefan
+Dragobetele Saruta
+Fetele
+26 Februarie 2026
+3
+30
+1
+B457 Centrul Olt
+159194944
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Ti Am Mai Spus
+Lele Odata
+Rep Personal
+Constantin Stefan
+Dragobetele Saruta
+Fetele
+26 Februarie 2026
+3
+5
+1
+B457 Centrul Olt
+159194945
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Viata Asta O
+Poveste
+Rep Personal
+Stefania Strejescu
+Dragobetele Saruta
+Fetele
+26 Februarie 2026
+3
+40
+1
+B457 Centrul Olt
+159194946
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Hora Olteneasca
+Rep Personal
+Stefania Strejescu
+Dragobetele Saruta
+Fetele
+26 Februarie 2026
+3
+30
+1
+B457 Centrul Olt
+159194947
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Nu E Sarac Cine N
+Are
+Rep Personal
+Catalin Barbulescu
+Dragobetele Saruta
+Fetele
+26 Februarie 2026
+3
+18
+1
+B457 Centrul Olt
+159194948
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Light
+Anita Petrescu
+Sorin Zlat Quartet
+Feat Anita
+Petruescu Changing
+Times
+20 Martie 2026
+11
+36
+1
+B458 Asociatia Cris
+2011
+159194949
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Chancing Times
+Sorin Zlat
+Sorin Zlat Quartet
+Feat Anita
+Petruescu Changing
+Times
+20 Martie 2026
+10
+55
+1
+B458 Asociatia Cris
+2011
+159194950
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Some Better Days
+Sorin Zlat
+Sorin Zlat Quartet
+Feat Anita
+Petruescu Changing
+Times
+20 Martie 2026
+8
+36
+1
+B458 Asociatia Cris
+2011
+159194951
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Horizante
+Mint Field
+Mint Field
+Mint Field
+14 Februarie 2026
+2
+12
+1
+B462 Asociatia Cult
+Control
+159194952
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Recuerdo De Los
+Dias
+Mint Field
+Mint Field
+Mint Field
+14 Februarie 2026
+4
+0
+1
+B462 Asociatia Cult
+Control
+159194953
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+5 Dias
+Mint Field
+Mint Field
+Mint Field
+14 Februarie 2026
+3
+30
+1
+B462 Asociatia Cult
+Control
+159194954
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Infinito
+Mint Field
+Mint Field
+Mint Field
+14 Februarie 2026
+5
+10
+1
+B462 Asociatia Cult
+Control
+159194955
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Va Hacia La
+Ventana
+Mint Field
+Mint Field
+Mint Field
+14 Februarie 2026
+4
+0
+1
+B462 Asociatia Cult
+Control
+159194956
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Sueno Despierdo
+Mint Field
+Mint Field
+Mint Field
+14 Februarie 2026
+7
+0
+1
+B462 Asociatia Cult
+Control
+159194957
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Una Flor Din
+Interior
+Mint Field
+Mint Field
+Mint Field
+14 Februarie 2026
+3
+40
+1
+B462 Asociatia Cult
+Control
+159194958
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Infarm
+Kempes
+Kempes
+05 Februarie 2026
+4
+19
+1
+B464 Hh
+Operations
+159194959
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Cantaretii De Rap
+Kempes
+Kempes
+05 Februarie 2026
+3
+52
+1
+B464 Hh
+Operations
+159194960
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Ziduri
+Kempes
+Kempes
+05 Februarie 2026
+4
+13
+1
+B464 Hh
+Operations
+159194961
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Sunt Acasa
+Kempes
+Kempes
+05 Februarie 2026
+4
+20
+1
+B464 Hh
+Operations
+159194962
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Ultimii Oameni
+Rit
+Rit
+09 Februarie 2026
+4
+53
+1
+B465 Hh
+Operations
+159194963
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Cocosii Negri
+Rit
+Rit
+09 Februarie 2026
+5
+28
+1
+B465 Hh
+Operations
+159194964
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Pentru Cel Ce Vede
+Rit
+Rit
+09 Februarie 2026
+4
+21
+1
+B465 Hh
+Operations
+159194965
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Barbu Lautaru
+Rit
+Rit
+09 Februarie 2026
+3
+12
+1
+B465 Hh
+Operations
+159194966
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Chihlimbar
+Luna Amara
+Luna Amara
+28 Februarie 2026
+3
+22
+1
+B466 Hh
+Operations
+159194967
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Ciocolata
+Tzanca Uraganu
+Tzanca Uraganu
+15 Februarie 2026
+2
+49
+1
+B469 Beraria H
+159194968
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Imi Vine Uneori Sa
+Mi Fac O Casa In
+Pamant
+Tzanca Uraganu
+Tzanca Uraganu
+15 Februarie 2026
+3
+55
+1
+B469 Beraria H
+159194969
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Profesori De Iubire
+Luis Gabriel Si Orch
+Diamantelor
+Luis Gabriel
+27 Februarie 2026
+4
+4
+1
+B470 Beraria H
+159194970
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Orice Pana La Ea
+Luis Gabriel Si Orch
+Diamantelor
+Luis Gabriel
+27 Februarie 2026
+3
+59
+1
+B470 Beraria H
+159194971
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Imi Arde Inima
+Luis Gabriel Si Orch
+Diamantelor
+Luis Gabriel
+27 Februarie 2026
+3
+30
+1
+B470 Beraria H
+159194972
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Ex
+Luis Gabriel Si Orch
+Diamantelor
+Luis Gabriel
+27 Februarie 2026
+3
+4
+1
+B470 Beraria H
+159194973
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Stiu Deja
+Luis Gabriel Si Orch
+Diamantelor
+Luis Gabriel
+27 Februarie 2026
+2
+57
+1
+B470 Beraria H
+159194974
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Hora Martisorului
+Aranjament Ion
+Oloieru
+Orch Rapsozii
+Botosanilor Ioan
+Cobala
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+4
+5
+1
+B476 Orch Pop
+Botosanilor
+159194975
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Variatiuni Pe Tema
+Carnaval Venetian
+Jean Baptiste Arban
+Ionut Scripcariu
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+4
+0
+1
+B476 Orch Pop
+Botosanilor
+159194976
+2026-140
+Spectacole_1 -
+Q12026 (Live
+Viata Asta I Scurta
+Tare
+Mihai Volontir
+Dan Dobos
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+3
+30
+1
+B476 Orch Pop
+Botosanilor
+shows)
+159194977
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Draga Mea
+Alexandru Havriliuc
+Dan Dobos
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+3
+28
+1
+B476 Orch Pop
+Botosanilor
+159194978
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Astept Sa Rasara
+Luna
+Aranjament Ion
+Oloieru
+Dan Dobos
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+3
+0
+1
+B476 Orch Pop
+Botosanilor
+159194979
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Hora Furtuna
+Aranjament Ion
+Oloieru
+Orch Rapsozii
+Botosanilor Ioan
+Cobala
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+1
+30
+1
+B476 Orch Pop
+Botosanilor
+159194980
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Mama
+Ioana Sulac
+Natalia Barbu
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+5
+35
+1
+B476 Orch Pop
+Botosanilor
+159194981
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Hora Din Muscel
+Aranjament Ion
+Oloieru
+Orch Rapsozii
+Botosanilor Ioan
+Cobala
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+2
+32
+1
+B476 Orch Pop
+Botosanilor
+159194982
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Marioara Viata
+Amara
+Aranjament Ion
+Oloieru
+Natalia Barbu
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+3
+52
+1
+B476 Orch Pop
+Botosanilor
+159194983
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Azi La Noi In Sat E
+Joc
+Aranjament Ion
+Oloieru
+Natalia Barbu
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+2
+0
+1
+B476 Orch Pop
+Botosanilor
+159194984
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Draga Mama Draga
+Tata
+Ancuta Corlatan
+Ancuta Corlatan
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+3
+10
+1
+B476 Orch Pop
+Botosanilor
+159194985
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Lume Draga Lume
+Ancuta Corlatan
+Ancuta Corlatan
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+3
+0
+1
+B476 Orch Pop
+Botosanilor
+159194986
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Of Pahar Pahar
+Ancuta Corlatan
+Ancuta Corlatan
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+3
+9
+1
+B476 Orch Pop
+Botosanilor
+159194987
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Bine Faci Bine
+Gasesti
+Viorica Macovei
+Viorica Macovei
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+2
+35
+1
+B476 Orch Pop
+Botosanilor
+159194988
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Sarba
+Viorica Macovei
+Viorica Macovei
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+3
+15
+1
+B476 Orch Pop
+Botosanilor
+159194989
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Trandafir De La
+Moldova
+Aranjament Ion
+Oloieru
+Viorica Macovei
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+3
+25
+1
+B476 Orch Pop
+Botosanilor
+159194990
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Fantezie
+Lautareasca
+Aranjament Costel
+Pandelescu
+Petru Oloieru
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+5
+0
+1
+B476 Orch Pop
+Botosanilor
+159194991
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Asta S Lume Vreti
+Nu Vreti
+Adriana Ochisanu
+Adriana Ochisanu
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+3
+10
+1
+B476 Orch Pop
+Botosanilor
+159194992
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Sarba
+Adriana Ochisanu
+Adriana Ochisanu
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+6
+0
+1
+B476 Orch Pop
+Botosanilor
+159194993
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Sant Muiere Cu
+Ardei
+Adriana Ochisanu
+Adriana Ochisanu
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+3
+5
+1
+B476 Orch Pop
+Botosanilor
+2026-140
+159194994
+Spectacole_1 -
+Q12026 (Live
+shows)
+Lume Asta S Eu
+Adriana Ochisanu
+Adriana Ochisanu
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+2
+50
+1
+B476 Orch Pop
+Botosanilor
+159194995
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Cand Aud Ca N Sat
+E Joc
+Adriana Ochisanu
+Adriana Ochisanu
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+3
+15
+1
+B476 Orch Pop
+Botosanilor
+159194996
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Ista I Moldoveanul
+Adriana Ochisanu
+Adriana Ochisanu
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+2
+50
+1
+B476 Orch Pop
+Botosanilor
+159194997
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Hora Sapte Scari
+Aranjament Ion
+Oloieru
+Orch Rapsozii
+Botosanilor Ioan
+Cobala
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+2
+10
+1
+B476 Orch Pop
+Botosanilor
+159194998
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Chindia
+Aranjament Ion
+Oloieru
+Orch Rapsozii
+Botosanilor Ioan
+Cobala
+Femeia Suflet De
+Sarbatoare
+07 Martie 2026
+1
+40
+1
+B476 Orch Pop
+Botosanilor
+159194999
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Nu Am Bani De Bolt
+Da Te N Sange
+Da Te N Sange
+Punk Pocaliypse
+06 Februarie 2026
+2
+44
+1
+B477 Backstage
+Babes
+159195000
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Wrong
+Adrian Bunea
+Pinkpool
+Punk Pocaliypse
+06 Februarie 2026
+3
+8
+1
+B477 Backstage
+Babes
+159195001
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Death Rock N Roll
+Slicer
+Slicer
+Punk Pocaliypse
+06 Februarie 2026
+3
+18
+1
+B477 Backstage
+Babes
+159195002
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Ancient Ones
+Slicer
+Slicer
+Punk Pocaliypse
+06 Februarie 2026
+2
+20
+1
+B477 Backstage
+Babes
+159195003
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Chapel Of Bones
+Slicer
+Slicer
+Punk Pocaliypse
+06 Februarie 2026
+3
+11
+1
+B477 Backstage
+Babes
+159195004
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Spectre Of Death
+Slicer
+Slicer
+Punk Pocaliypse
+06 Februarie 2026
+3
+35
+1
+B477 Backstage
+Babes
+159195005
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+From Hell She
+Came
+Slicer
+Slicer
+Punk Pocaliypse
+06 Februarie 2026
+2
+30
+1
+B477 Backstage
+Babes
+159195006
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Night Of The Slicer
+Slicer
+Slicer
+Punk Pocaliypse
+06 Februarie 2026
+3
+35
+1
+B477 Backstage
+Babes
+159195007
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+My Heart Is Black
+Slicer
+Slicer
+Punk Pocaliypse
+06 Februarie 2026
+2
+55
+1
+B477 Backstage
+Babes
+159195008
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Blakfire
+Slicer
+Slicer
+Punk Pocaliypse
+06 Februarie 2026
+2
+47
+1
+B477 Backstage
+Babes
+159195009
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+One Way Ticket
+Slicer
+Slicer
+Punk Pocaliypse
+06 Februarie 2026
+2
+42
+1
+B477 Backstage
+Babes
+159195010
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Cine Te A Intrebat
+Radu Filipescu
+Martalogii
+Punk Pocaliypse
+06 Februarie 2026
+2
+52
+1
+B477 Backstage
+Babes
+159195011
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Nfs
+Radu Filipescu
+Martalogii
+Punk Pocaliypse
+06 Februarie 2026
+2
+33
+1
+B477 Backstage
+Babes
+159195012
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Bautura Si Scandal
+Radu Filipescu
+Martalogii
+Punk Pocaliypse
+06 Februarie 2026
+2
+6
+1
+B477 Backstage
+Babes
+159195013
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Tiriac Du Ma Pe
+Marte
+Radu Filipescu
+Martalogii
+Punk Pocaliypse
+06 Februarie 2026
+2
+32
+1
+B477 Backstage
+Babes
+159195014
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Thank You I Love
+You Very Much
+Radu Filipescu
+Martalogii
+Punk Pocaliypse
+06 Februarie 2026
+2
+51
+1
+B477 Backstage
+Babes
+159195015
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Revolta
+Radu Filipescu
+Martalogii
+Punk Pocaliypse
+06 Februarie 2026
+2
+55
+1
+B477 Backstage
+Babes
+159195016
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Fura De Mega
+Image
+Radu Filipescu
+Martalogii
+Punk Pocaliypse
+06 Februarie 2026
+2
+31
+1
+B477 Backstage
+Babes
+159195017
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Mamaia Punk Rok
+Beack
+Radu Filipescu
+Martalogii
+Punk Pocaliypse
+06 Februarie 2026
+2
+35
+1
+B477 Backstage
+Babes
+159195018
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Porcilor
+Radu Filipescu
+Martalogii
+Punk Pocaliypse
+06 Februarie 2026
+2
+22
+1
+B477 Backstage
+Babes
+159195019
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Toti Ciudatii
+Radu Filipescu
+Martalogii
+Punk Pocaliypse
+06 Februarie 2026
+2
+22
+1
+B477 Backstage
+Babes
+159195020
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Al Treilea Razboi
+Bucur Razvan
+Parnaie
+Punk Pocaliypse
+06 Februarie 2026
+3
+50
+1
+B477 Backstage
+Babes
+159195021
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Nimic Gresit
+Bucur Razvan
+Parnaie
+Punk Pocaliypse
+06 Februarie 2026
+2
+46
+1
+B477 Backstage
+Babes
+159195022
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Microplastic
+Bucur Razvan
+Parnaie
+Punk Pocaliypse
+06 Februarie 2026
+2
+33
+1
+B477 Backstage
+Babes
+159195023
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Bucuresti Oras
+Rece
+Bucur Razvan
+Parnaie
+Punk Pocaliypse
+06 Februarie 2026
+2
+33
+1
+B477 Backstage
+Babes
+159195024
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Fascist Muist
+Bucur Razvan
+Parnaie
+Punk Pocaliypse
+06 Februarie 2026
+2
+25
+1
+B477 Backstage
+Babes
+159195025
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Nimeni Nu Scapa
+Bucur Razvan
+Parnaie
+Punk Pocaliypse
+06 Februarie 2026
+2
+43
+1
+B477 Backstage
+Babes
+159195026
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Turboaurolac
+Bucur Razvan
+Parnaie
+Punk Pocaliypse
+06 Februarie 2026
+2
+36
+1
+B477 Backstage
+Babes
+159195027
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Armaghedonu
+Bucur Razvan
+Parnaie
+Punk Pocaliypse
+06 Februarie 2026
+2
+42
+1
+B477 Backstage
+Babes
+159195028
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Mihaela
+Bucur Razvan
+Parnaie
+Punk Pocaliypse
+06 Februarie 2026
+2
+36
+1
+B477 Backstage
+Babes
+159195029
+2026-140
+Spectacole_1 -
+Q12026 (Live
+Asta Este O Papusa
+Andrei Banuta
+Andrei Banuta
+03 Februarie 2026
+2
+52
+1
+B479 Tech Tribe
+shows)
+Software
+159195030
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+De La Cer La
+Pamant
+Andrei Banuta
+Andrei Banuta
+03 Februarie 2026
+3
+1
+1
+B479 Tech Tribe
+Software
+159195031
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Suflet De Bagabont
+Andrei Banuta
+Andrei Banuta
+03 Februarie 2026
+2
+47
+1
+B479 Tech Tribe
+Software
+159195032
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Cine Cine
+Andrei Banuta
+Andrei Banuta
+03 Februarie 2026
+2
+55
+1
+B479 Tech Tribe
+Software
+159195033
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Lasa Ma
+Andrei Banuta
+Andrei Banuta
+03 Februarie 2026
+2
+37
+1
+B479 Tech Tribe
+Software
+159195034
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Inima Mea E Locul
+Tau
+Andrei Banuta
+Andrei Banuta
+03 Februarie 2026
+2
+40
+1
+B479 Tech Tribe
+Software
+159195035
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Am Sa Vin
+Mihail
+Nunate Acoustic
+Tour
+26 Februarie 2026
+2
+29
+1
+B481 Emagic Live
+159195036
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Din Dor
+Mihail
+Nunate Acoustic
+Tour
+26 Februarie 2026
+4
+34
+1
+B481 Emagic Live
+159195037
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Prima Dragoste
+Mihail
+Nunate Acoustic
+Tour
+26 Februarie 2026
+3
+11
+1
+B481 Emagic Live
+159195038
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Ca Prima Oara
+Mihail
+Nunate Acoustic
+Tour
+26 Februarie 2026
+2
+28
+1
+B481 Emagic Live
+159195039
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Mare Golan
+Petrosel George
+Jurjak
+Jurjak
+05 Februarie 2026
+3
+0
+1
+B482 Emagic Live
+159195040
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Trandafirii
+Petrosel George
+Jurjak
+Jurjak
+05 Februarie 2026
+3
+15
+1
+B482 Emagic Live
+159195041
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Intro
+Cojo
+Cojo
+19 Februarie 2026
+2
+0
+1
+B483 Emagic Live
+159195042
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Lacul Sf Ana
+Cojo
+Cojo
+19 Februarie 2026
+3
+37
+1
+B483 Emagic Live
+159195043
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Daca Stiam
+Cojo
+Cojo
+19 Februarie 2026
+3
+13
+1
+B483 Emagic Live
+159195044
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Trebuie Sa Vorbim
+Cojo
+Cojo
+19 Februarie 2026
+3
+36
+1
+B483 Emagic Live
+159195045
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Nu I Despre Tine
+(nelansata)
+Cojo
+Cojo
+19 Februarie 2026
+2
+0
+1
+B483 Emagic Live
+159195046
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Erupt
+Cojo
+Cojo
+19 Februarie 2026
+2
+7
+1
+B483 Emagic Live
+159195047
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Din Mine Pentru
+Toti
+Cojo
+Cojo
+19 Februarie 2026
+5
+0
+1
+B483 Emagic Live
+159195048
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Latent
+Cojo
+Cojo
+19 Februarie 2026
+3
+37
+1
+B483 Emagic Live
+159195049
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Mai E Un Pic
+Cojo
+Cojo
+19 Februarie 2026
+4
+0
+1
+B483 Emagic Live
+159195050
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Ars Moriendi
+Cojo
+Cojo
+19 Februarie 2026
+3
+38
+1
+B483 Emagic Live
+159195051
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Paparuda Ruda
+Mihai Toma
+Mihai Toma
+Zilele Orasului
+Ardud
+16 August 2025
+3
+32
+1
+B484 Oras Ardud
+159195052
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Sirba Si Batuta Ca
+La Larguta
+Folclor
+Ansamblul Plaiesii
+Zilele Orasului
+Ardud
+15 August 2025
+3
+20
+1
+B484 Oras Ardud
+159195053
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Hai Leli Si Iar Leli
+Nicolae Gribincea
+Ansamblul Plaiesii
+Zilele Orasului
+Ardud
+15 August 2025
+3
+52
+1
+B484 Oras Ardud
+159195054
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+De Ar Veni Luna Lui
+Mai
+Folclor
+Ansamblul Plaiesii
+Zilele Orasului
+Ardud
+15 August 2025
+3
+33
+1
+B484 Oras Ardud
+159195055
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Sus Pe Malul
+Nistrului
+Folclor
+Ansamblul Plaiesii
+Zilele Orasului
+Ardud
+15 August 2025
+4
+19
+1
+B484 Oras Ardud
+159195056
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Ia Ia Mine
+Nicolae Gribincea
+Ansamblul Plaiesii
+Zilele Orasului
+Ardud
+15 August 2025
+1
+27
+1
+B484 Oras Ardud
+159195057
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Hangul
+Nicolae Gribincea
+Ansamblul Plaiesii
+Zilele Orasului
+Ardud
+15 August 2025
+2
+19
+1
+B484 Oras Ardud
+159195058
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Sarba Lalaita
+Nicolae Gribincea
+Ansamblul Plaiesii
+Zilele Orasului
+Ardud
+15 August 2025
+1
+13
+1
+B484 Oras Ardud
+159195059
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Hanul Marioarei
+Folclor
+Ansamblul Plaiesii
+Zilele Orasului
+Ardud
+15 August 2025
+3
+36
+1
+B484 Oras Ardud
+159195060
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Sarba De La Nord
+Folclor
+Lupii Lui Calancea
+Zilele Orasului
+Ardud
+17 August 2025
+3
+56
+1
+B484 Oras Ardud
+159195061
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Valera Punk
+Mihai Gincu
+Zdob Si Zdub
+Zilele Orasului
+Ardud
+17 August 2025
+3
+0
+1
+B484 Oras Ardud
+159195062
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+S A Rupt Lantul De
+Iubire
+Dan Ciotoi
+Dan Ciotoi
+6
+9
+1
+B485 Euphoria Pub
+159195063
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Banii N Aduc
+Fericira
+Dan Ciotoi
+Dan Ciotoi
+6
+5
+1
+B485 Euphoria Pub
+159195064
+2026-140
+Spectacole_1 -
+Trenul Vietii
+Dan Ciotoi
+Dan Ciotoi
+6
+3
+1
+B485 Euphoria Pub
+Q12026 (Live
+shows)
+159195065
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Noapte De Vis
+Dan Ciotoi
+Dan Ciotoi
+5
+7
+1
+B485 Euphoria Pub
+159195066
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Elena
+Dan Ciotoi
+Dan Ciotoi
+6
+11
+1
+B485 Euphoria Pub
+159195067
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Prietenia
+Dan Ciotoi
+Dan Ciotoi
+6
+0
+1
+B485 Euphoria Pub
+159195068
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Soferilor
+Dan Ciotoi
+Dan Ciotoi
+5
+9
+1
+B485 Euphoria Pub
+159195069
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Of Ce Joc
+Georgiana Lobont
+Georgiana Lobont
+24102025
+6
+1
+1
+B489 Euphoria 
+Pub
+159195070
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Mandra Mea
+Subcarpati
+Subcarpati
+15112025
+5
+7
+1
+B492 Euphoria Pub
+159195071
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Tu Esti Fata De
+Oras
+Carmen De La
+Saciua
+Carmen De La
+Saciua
+14112025
+6
+1
+1
+B493 Euphoria Pub
+159195072
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Toata America
+Carmen De La
+Saciua
+Carmen De La
+Saciua
+14112025
+5
+9
+1
+B493 Euphoria Pub
+159195073
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Cerul Are Multe
+Stele
+Carmen De La
+Saciua
+Carmen De La
+Saciua
+14112025
+6
+7
+1
+B493 Euphoria Pub
+159195074
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Din Ce Rai
+Feli
+Carmen De La
+Saciua
+14112025
+6
+5
+1
+B493 Euphoria Pub
+159195075
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+M Am Intors De Tot
+What S Up
+Wat S Up
+27022026
+3
+59
+1
+B495 Mun
+Campulung
+159195076
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+O Iubire Nu Pleca
+What S Up
+Wat S Up
+27022026
+3
+9
+1
+B495 Mun
+Campulung
+159195077
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Oglinda Timpului
+Anton
+Ride The Vibe
+05072025
+3
+0
+1
+B496 Ride The Vibe
+159195078
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Du Ma Calule
+Anton
+Ride The Vibe
+05072025
+3
+0
+1
+B496 Ride The Vibe
+159195079
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+La Umbra Crucii
+Tale
+Paula Hriscu
+Traian Dorz
+Concert Paula
+Hriscu
+05042025
+3
+0
+1
+B497 Primaria Siret
+159195080
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+A Batut La Usa
+Cineva
+Paula Hriscu
+Costache Ioanid
+Concert Paula
+Hriscu
+05042025
+3
+0
+1
+B497 Primaria Siret
+159195081
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+O Maica Dulce A
+Vietii Mele
+Paula Hriscu
+Concert Paula
+Hriscu
+05042025
+3
+0
+1
+B497 Primaria Siret
+159195082
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Iisuse Al Meu
+Prieten Drag
+Paula Hriscu
+Traian Dorz
+Concert Paula
+Hriscu
+05042025
+3
+0
+1
+B497 Primaria Siret
+159195083
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+O Maicuta Sfanta
+Paula Hriscu
+Concert Paula
+Hriscu
+05042025
+3
+0
+1
+B497 Primaria Siret
+159195084
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Ielele
+Surorile Osoianu
+Surorile Osoianu
+23 Inuarie 2026
+5
+44
+1
+B498 Music And
+Cocktail
+159195085
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Spala Ma In Raul
+Dragostei
+Surorile Osoianu
+Surorile Osoianu
+23 Inuarie 2026
+3
+58
+1
+B498 Music And
+Cocktail
+159195086
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Dragmi I In Sat La
+Joc
+Surorile Osoianu
+Surorile Osoianu
+23 Inuarie 2026
+3
+2
+1
+B498 Music And
+Cocktail
+159195087
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Iubeste Gheorghe
+Iubeste
+Surorile Osoianu
+Surorile Osoianu
+23 Inuarie 2026
+3
+3
+1
+B498 Music And
+Cocktail
+159195088
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Bucuresti
+Paula Alexandra
+Ginju
+Paulina
+Paulina Lve
+27 Noiembrie 2025
+2
+37
+1
+B499 Million Baby
+Music
+159195089
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+In Camera Ta
+Paula Alexandra
+Ginju
+Paulina
+Paulina Lve
+27 Noiembrie 2025
+2
+15
+1
+B499 Million Baby
+Music
+159195090
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Mereu E Vina Mea
+Paula Alexandra
+Ginju
+Paulina
+Paulina Lve
+27 Noiembrie 2025
+3
+10
+1
+B499 Million Baby
+Music
+159195091
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Metamorfoza
+Paula Alexandra
+Ginju
+Paulina
+Paulina Lve
+27 Noiembrie 2025
+2
+26
+1
+B499 Million Baby
+Music
+159195092
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Nu Te Mai Sun
+Paula Alexandra
+Ginju
+Paulina
+Paulina Lve
+27 Noiembrie 2025
+3
+17
+1
+B499 Million Baby
+Music
+159195093
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Te Iubesc Te Urasc
+Paula Alexandra
+Ginju
+Paulina
+Paulina Lve
+27 Noiembrie 2025
+4
+4
+1
+B499 Million Baby
+Music
+159195094
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Mare Golan
+Petrosel George
+Jurjak
+Concert Jurjak
+13 Decembrie 2025
+3
+0
+1
+B500 Fantesia
+Untold
+159195095
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Trandafirii
+Petrosel George
+Jurjak
+Concert Jurjak
+13 Decembrie 2025
+3
+15
+1
+B500 Fantesia
+Untold
+159195096
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Who S Foolin Who
+Risk It
+Risk It
+Terror
+27 28112025
+1
+31
+2
+B501 Asociatia Ref
+159195097
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Distorted Thoughts
+Risk It
+Risk It
+Terror
+27 28112025
+1
+4
+2
+B501 Asociatia Ref
+159195098
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Cross To Bear
+Risk It
+Risk It
+Terror
+27 28112025
+1
+57
+2
+B501 Asociatia Ref
+159195099
+2026-140
+Spectacole_1 -
+Set On Fire
+Risk It
+Risk It
+Terror
+27 28112025
+1
+33
+2
+B501 Asociatia Ref
+Q12026 (Live
+shows)
+159195100
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Ejected
+Risk It
+Risk It
+Terror
+27 28112025
+2
+18
+2
+B501 Asociatia Ref
+159195101
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Inherit The Oain
+Death Before
+Dishonor
+Death Before
+Dishonor
+Terror
+27 28112025
+2
+10
+2
+B501 Asociatia Ref
+159195102
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Born From Misery
+Death Before
+Dishonor
+Death Before
+Dishonor
+Terror
+27 28112025
+1
+47
+2
+B501 Asociatia Ref
+159195103
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Peace And Quiet
+Death Before
+Dishonor
+Death Before
+Dishonor
+Terror
+27 28112025
+1
+30
+2
+B501 Asociatia Ref
+159195104
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Curl Un And Die
+Death Before
+Dishonor
+Death Before
+Dishonor
+Terror
+27 28112025
+2
+20
+2
+B501 Asociatia Ref
+159195105
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Count Me In
+Death Before
+Dishonor
+Death Before
+Dishonor
+Terror
+27 28112025
+2
+23
+2
+B501 Asociatia Ref
+159195106
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+G F Y
+Last Hope
+Last Hope
+Terror
+27 28112025
+2
+22
+2
+B501 Asociatia Ref
+159195107
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Chain Reaction
+Last Hope
+Last Hope
+Terror
+27 28112025
+2
+15
+2
+B501 Asociatia Ref
+159195108
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+One Uf Us
+Last Hope
+Last Hope
+Terror
+27 28112025
+2
+29
+2
+B501 Asociatia Ref
+159195109
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Peacemaker
+Last Hope
+Last Hope
+Terror
+27 28112025
+2
+51
+2
+B501 Asociatia Ref
+159195110
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+F P
+Last Hope
+Last Hope
+Terror
+27 28112025
+3
+22
+2
+B501 Asociatia Ref
+159195111
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Lowest Of The Low
+Terror
+Terror
+Terror
+27 28112025
+1
+59
+2
+B501 Asociatia Ref
+159195112
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Santa Monica
+Luis Gabriel
+Seara Manelelor
+21022026
+3
+40
+2
+B503 Travel Project
+159195113
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Afacere
+Bogdan De La
+Ploiesti
+Seara Manelelor
+21022026
+3
+40
+2
+B503 Travel Project
+159195114
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Cu Capul Sus
+Nicolae Guta
+Seara Manelelor
+21022026
+3
+18
+2
+B503 Travel Project
+159195115
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Dragostea Mea Nu
+O Meritai
+Nicolae Guta
+Seara Manelelor
+21022026
+4
+2
+2
+B503 Travel Project
+159195116
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+E Scris Undeva
+Nicolae Guta
+Seara Manelelor
+21022026
+4
+26
+2
+B503 Travel Project
+159195117
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Ce Ti Am Spus Eu
+Florin Cercel
+Seara Manelelor
+21022026
+5
+46
+2
+B503 Travel Project
+159195118
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Tinerete Nu Fugi
+De Mine
+Leo De La Rosiori
+Seara Manelelor
+21022026
+3
+0
+2
+B503 Travel Project
+159195119
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+O Zi Buna Una Rea
+Leo De La Rosiori
+Seara Manelelor
+21022026
+4
+22
+2
+B503 Travel Project
+159195120
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Cheeky
+Babasha
+Seara Manelelor
+21022026
+2
+2
+2
+B503 Travel Project
+159195121
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Baga Melodia Ei
+Miraj Tzunami
+Seara Manelelor
+21022026
+3
+22
+2
+B503 Travel Project
+159195122
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Fetele De La Birou
+Florin Salam
+Seara Manelelor
+21022026
+2
+24
+2
+B503 Travel Project
+159195123
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Cat Ii Tara Mea
+Moseasca
+Mirela Manescu
+Mirela Manescu
+1 Decembrie 2025
+1 Decembrie 2025
+3
+0
+1
+B504 Go Tickets
+159195124
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Din Campeni Pana
+N Bihor
+Mirela Manescu
+Mirela Manescu
+1 Decembrie 2025
+1 Decembrie 2025
+3
+0
+1
+B504 Go Tickets
+159195125
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Rugaciune Pentru
+Romania
+Paul Morar
+Mirela Manescu
+1 Decembrie 2025
+1 Decembrie 2025
+3
+0
+1
+B504 Go Tickets
+159195126
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Venim Romani Din
+Lumea Ntreaga
+Mirela Manescu
+Mirela Manescu
+1 Decembrie 2025
+1 Decembrie 2025
+3
+0
+1
+B504 Go Tickets
+159195127
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Naframuta Cu Tri
+Pui
+Ion Sotelecan
+Sebastian Emanuel
+Stan
+1 Decembrie 2025
+1 Decembrie 2025
+2
+0
+1
+B504 Go Tickets
+159195128
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Frati Romani
+Mariana Deac
+Vlad Mirita
+1 Decembrie 2025
+1 Decembrie 2025
+3
+0
+1
+B504 Go Tickets
+159195129
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Mai Ardeal
+Dragan Muntean
+Vlad Mirita
+1 Decembrie 2025
+1 Decembrie 2025
+3
+0
+1
+B504 Go Tickets
+159195130
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Transilvania
+Mareata
+Sava Negrean
+Vlad Mirita
+1 Decembrie 2025
+1 Decembrie 2025
+3
+0
+1
+B504 Go Tickets
+159195131
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Lumea Ma Intreaba
+Gabi Nistor
+Festivalul Berii
+2025
+13 Iunie 2025
+6
+13
+1
+B505 As Com
+Constantin
+159195132
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Stau In Loc Si Ma
+Gandesc
+Gabi Nistor
+Festivalul Berii
+2025
+13 Iunie 2025
+4
+3
+1
+B505 As Com
+Constantin
+159195133
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Noaptea Cand
+Doarme Tot Omu
+Gabi Nistor
+Festivalul Berii
+2025
+13 Iunie 2025
+3
+7
+1
+B505 As Com
+Constantin
+159195134
+2026-140
+Spectacole_1 -
+Q12026 (Live
+Cine Ti Face Viata
+Buna
+Marcela Fota
+Festivalul Berii
+2025
+13 Iunie 2025
+3
+40
+1
+B505 As Com
+Constantin
+shows)
+159195135
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Nu Te Uita N
+Stanga N Dreapta
+Mariana Botoaca
+Festivalul Berii
+2025
+13 Iunie 2025
+3
+11
+1
+B505 As Com
+Constantin
+159195136
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Ma Certai Cu
+Stelele
+Alina Lacatusu
+Festivalul Berii
+2025
+12 Iunie 2025
+2
+49
+1
+B505 As Com
+Constantin
+159195137
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Au Viata Viata
+Tomoni Cristian
+Festivalul Berii
+2025
+12 Iunie 2025
+3
+10
+1
+B505 As Com
+Constantin
+159195138
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Stiu Mandra Ca Nu
+Se Cade
+Tomoni Cristian
+Festivalul Berii
+2025
+12 Iunie 2025
+5
+8
+1
+B505 As Com
+Constantin
+159195139
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+De Umblat Eu M Oi
+Lasa
+Tomoni Cristian
+Festivalul Berii
+2025
+12 Iunie 2025
+2
+52
+1
+B505 As Com
+Constantin
+159195140
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Dragoste Mi Ai Fost
+Lasata
+Sanda Argint
+Festivalul Berii
+2025
+12 Iunie 2025
+3
+53
+1
+B505 As Com
+Constantin
+159195141
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Dantu I Cu Noroc
+Malina Sarcina
+Festivalul Berii
+2025
+11 Iunie 2025
+2
+38
+1
+B505 As Com
+Constantin
+159195142
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Nu Stii Neica Ce
+Dor Greu
+Malina Sarcina
+Festivalul Berii
+2025
+11 Iunie 2025
+3
+14
+1
+B505 As Com
+Constantin
+159195143
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Dragoste De Un An
+Si O Vara
+Larisa Sarcina
+Festivalul Berii
+2025
+11 Iunie 2025
+3
+48
+1
+B505 As Com
+Constantin
+159195144
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Grea E Viata Intre
+Straini
+Larisa Sarcina
+Festivalul Berii
+2025
+11 Iunie 2025
+3
+10
+1
+B505 As Com
+Constantin
+159195145
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Am Avut Mereu
+Putere
+Roberta Crintea
+Festivalul Berii
+2025
+11 Iunie 2025
+3
+38
+1
+B505 As Com
+Constantin
+159195146
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+O Grea Boala Ma
+Doboara
+Roberta Crintea
+Festivalul Berii
+2025
+11 Iunie 2025
+3
+45
+1
+B505 As Com
+Constantin
+159195147
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Ce Frumoasa I
+Dragostea
+Roberta Crintea
+Festivalul Berii
+2025
+11 Iunie 2025
+5
+40
+1
+B505 As Com
+Constantin
+159195148
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Pe Cine Tin Eu In
+Brate
+Roberta Crintea
+Festivalul Berii
+2025
+11 Iunie 2025
+4
+29
+1
+B505 As Com
+Constantin
+159195149
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Tu Iti Ceri Nana
+Buze Dulci
+Cristina Croincu
+Festivalul Berii
+2025
+11 Iunie 2025
+4
+3
+1
+B505 As Com
+Constantin
+159195150
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Port O Dragoste
+Frumoasa
+Cristina Croincu
+Festivalul Berii
+2025
+11 Iunie 2025
+2
+43
+1
+B505 As Com
+Constantin
+159195151
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Fata De La Munte
+Oana Bozga
+Oana Bozga
+Spectacol
+24 Ianuarie 2026
+3
+0
+1
+B506 Mun Targu
+Mures
+2026-140
+159195152
+Spectacole_1 -
+Q12026 (Live
+shows)
+Tinerete
+Oana Bozga
+Oana Bozga
+Spectacol
+24 Ianuarie 2026
+3
+0
+1
+B506 Mun Targu
+Mures
+159195153
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Rugaciune Pentru
+Romania
+Mirela Manescu
+Mirela Manescu
+Spectacol
+24 Ianuarie 2026
+3
+25
+1
+B506 Mun Targu
+Mures
+159195154
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Veniti Romani
+Mirela Manescu
+Mirela Manescu
+Spectacol
+24 Ianuarie 2026
+2
+43
+1
+B506 Mun Targu
+Mures
+159195155
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Mai Ardeal Pamant
+Cu Dor
+Mariana Anghel
+Mariana Anghel
+Spectacol
+24 Ianuarie 2026
+2
+35
+1
+B506 Mun Targu
+Mures
+159195156
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Din Ceruri Rasuna
+Mariana Anghel
+Mariana Anghel
+Spectacol
+24 Ianuarie 2026
+2
+45
+1
+B506 Mun Targu
+Mures
+159195157
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Tara Mea Si
+Mandra Mea
+Aurel Tamas
+Aurel Tamas
+Spectacol
+24 Ianuarie 2026
+3
+50
+1
+B506 Mun Targu
+Mures
+159195158
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Cand Eram Mai Mic
+Aurel Tamas
+Aurel Tamas
+Spectacol
+24 Ianuarie 2026
+4
+0
+1
+B506 Mun Targu
+Mures
+159195159
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Din Ardeal Pana N
+Banat
+Aurel Tamas
+Aurel Tamas
+Spectacol
+24 Ianuarie 2026
+3
+2
+1
+B506 Mun Targu
+Mures
+159195160
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Floare De Malin
+Aurel Tamas
+Aurel Tamas
+Spectacol
+24 Ianuarie 2026
+2
+50
+1
+B506 Mun Targu
+Mures
+159195161
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Floare Rosie A
+Macului
+Maria Santean
+Mariana Anghel
+Spectacol
+24 Ianuarie 2026
+2
+35
+1
+B506 Mun Targu
+Mures
+159195162
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Omenie Dac A I Fi
+Maria Santean
+Mariana Anghel
+Spectacol
+24 Ianuarie 2026
+3
+0
+1
+B506 Mun Targu
+Mures
+159195163
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+De Ce Trece Viata
+N Graba
+Maria Neag
+Maria Neag
+Spectacol
+24 Ianuarie 2026
+2
+50
+1
+B506 Mun Targu
+Mures
+159195164
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Doamne Cat Era De
+Bine
+Maria Neag
+Maria Neag
+Spectacol
+24 Ianuarie 2026
+3
+15
+1
+B506 Mun Targu
+Mures
+159195165
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Hora Unirii
+Alexandru V
+Istrate Ciprian
+Spectacol
+24 Ianuarie 2026
+4
+0
+1
+B506 Mun Targu
+Mures
+159195166
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Jocu
+Tomi Marfa Ashu
+Tomi Marfa X Ashu
+Lansare Album
+Nexus
+05 Februarie 2026
+2
+49
+1
+B507 Expirat Club
+159195167
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Dat Bwoy
+Tomi Marfa Ashu
+Tomi Marfa X Ashu
+Lansare Album
+Nexus
+05 Februarie 2026
+2
+45
+1
+B507 Expirat Club
+159195168
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Antarctica
+Tomi Marfa Ashu
+Tomi Marfa X Ashu
+Lansare Album
+Nexus
+05 Februarie 2026
+2
+42
+1
+B507 Expirat Club
+159195169
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+X2
+Tomi Marfa Ashu
+Tomi Marfa X Ashu
+Lansare Album
+Nexus
+05 Februarie 2026
+2
+43
+1
+B507 Expirat Club
+159195170
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+S I T B
+Tomi Marfa Ashu
+Tomi Marfa X Ashu
+Lansare Album
+Nexus
+05 Februarie 2026
+2
+28
+1
+B507 Expirat Club
+159195171
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Meticulos
+Tomi Marfa Ashu
+Tomi Marfa X Ashu
+Lansare Album
+Nexus
+05 Februarie 2026
+2
+26
+1
+B507 Expirat Club
+159195172
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Benzo
+Tomi Marfa Ashu
+Tomi Marfa X Ashu
+Lansare Album
+Nexus
+05 Februarie 2026
+3
+40
+1
+B507 Expirat Club
+159195173
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Confetti
+Tomi Marfa Ashu
+Tomi Marfa X Ashu
+Lansare Album
+Nexus
+05 Februarie 2026
+3
+19
+1
+B507 Expirat Club
+159195174
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Demoni Vechi
+Tomi Marfa Ashu
+Tomi Marfa X Ashu
+Lansare Album
+Nexus
+05 Februarie 2026
+2
+51
+1
+B507 Expirat Club
+159195175
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Tarfeaux
+Tomi Marfa Ashu
+Tomi Marfa X Ashu
+Lansare Album
+Nexus
+05 Februarie 2026
+3
+11
+1
+B507 Expirat Club
+159195176
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Altfel
+Tomi Marfa Ashu
+Tomi Marfa X Ashu
+Lansare Album
+Nexus
+05 Februarie 2026
+3
+27
+1
+B507 Expirat Club
+159195177
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+27 Club
+Tomi Marfa Ashu
+Tomi Marfa X Ashu
+Lansare Album
+Nexus
+05 Februarie 2026
+4
+4
+1
+B507 Expirat Club
+159195178
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Martini
+Tomi Marfa Ashu
+Tomi Marfa X Ashu
+Lansare Album
+Nexus
+05 Februarie 2026
+3
+9
+1
+B507 Expirat Club
+159195179
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Meticulos
+Tomi Marfa Ashu
+Tomi Marfa X Ashu
+Lansare Album
+Nexus
+05 Februarie 2026
+2
+26
+1
+B507 Expirat Club
+159195180
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Sfaturi Pentru Mai
+Demult
+Eyedrops
+Eyedrops
+19 Februarie 2026
+4
+0
+1
+B508 Expirat Club
+159195181
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Nu Te Mai Sun
+Paula Alexandra
+Ginju
+Paulina
+Paulina
+18 Februarie 2026
+3
+17
+1
+B511 Expirat Club
+159195182
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Mereu E Vina Mea
+Paula Alexandra
+Ginju
+Paulina
+Paulina
+18 Februarie 2026
+3
+10
+1
+B511 Expirat Club
+159195183
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+In Camera Ta
+Paula Alexandra
+Ginju
+Paulina
+Paulina
+18 Februarie 2026
+2
+15
+1
+B511 Expirat Club
+159195184
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Bucuresti
+Paula Alexandra
+Ginju
+Paulina
+Paulina
+18 Februarie 2026
+2
+37
+1
+B511 Expirat Club
+159195185
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Te Iubesc Te Urasc
+Paula Alexandra
+Ginju
+Paulina
+Paulina
+18 Februarie 2026
+4
+4
+1
+B511 Expirat Club
+159195186
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Metamorfoza
+Paula Alexandra
+Ginju
+Paulina
+Paulina
+18 Februarie 2026
+2
+26
+1
+B511 Expirat Club
+159195187
+2026-140
+Spectacole_1 -
+Q12026 (Live
+Aripi
+Nuante
+Nuante
+11 Februarie 2026
+4
+17
+1
+B512 Expirat Club
+shows)
+159195188
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Prometeu
+Vlad Corb
+Vlad Corb
+25 Februarie 2026
+3
+23
+1
+B513 Expirat Club
+159195189
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Eros
+Vlad Corb
+Vlad Corb
+25 Februarie 2026
+3
+9
+1
+B513 Expirat Club
+159195190
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Psiheea
+Vlad Corb
+Vlad Corb
+25 Februarie 2026
+4
+24
+1
+B513 Expirat Club
+159195191
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Ishtar
+Andrei Oltean
+E An Na
+E An Na Turneu
+Aniversar 10 Ani
+12 Februarie 2026
+3
+24
+1
+B514 Expirat Club
+159195192
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Nesfarsit
+Andrei Oltean
+E An Na
+E An Na Turneu
+Aniversar 10 Ani
+12 Februarie 2026
+3
+34
+1
+B514 Expirat Club
+159195193
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Mantra
+Andrei Oltean
+E An Na
+E An Na Turneu
+Aniversar 10 Ani
+12 Februarie 2026
+2
+15
+1
+B514 Expirat Club
+159195194
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Miraj
+Andrei Oltean
+E An Na
+E An Na Turneu
+Aniversar 10 Ani
+12 Februarie 2026
+2
+42
+1
+B514 Expirat Club
+159195195
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Autoportret
+Andrei Oltean
+E An Na
+E An Na Turneu
+Aniversar 10 Ani
+12 Februarie 2026
+4
+14
+1
+B514 Expirat Club
+159195196
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Haida Buna Seara
+(polka Bihor)
+Sava Negrean
+Brudascu
+Uniti In Cuget Si N
+Simtiri
+22 Ianuarie 2026
+2
+45
+1
+B515 C J C P C T
+Braila
+159195197
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Catu I Ardealu De
+Mare
+Sava Negrean
+Brudascu
+Uniti In Cuget Si N
+Simtiri
+22 Ianuarie 2026
+3
+39
+1
+B515 C J C P C T
+Braila
+159195198
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Multe Mandre Ar
+Vre Sa Mor
+Sava Negrean
+Brudascu
+Uniti In Cuget Si N
+Simtiri
+22 Ianuarie 2026
+4
+13
+1
+B515 C J C P C T
+Braila
+159195199
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Dantu Craciunului
+Sava Negrean
+Brudascu
+Uniti In Cuget Si N
+Simtiri
+22 Ianuarie 2026
+4
+10
+1
+B515 C J C P C T
+Braila
+159195200
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Multi Ani Traiasca
+Sava Negrean
+Brudascu
+Uniti In Cuget Si N
+Simtiri
+22 Ianuarie 2026
+2
+35
+1
+B515 C J C P C T
+Braila
+159195201
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Consuma
+Radu Filipescu
+Martalogii
+Martalogii
+Brainwasher
+Damage Case
+12 Martie 2026
+2
+13
+1
+B516 Backstage
+Babes
+159195202
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Tiriac Du Ma Pe
+Marte
+Radu Filipescu
+Martalogii
+Martalogii
+Brainwasher
+Damage Case
+12 Martie 2026
+2
+34
+1
+B516 Backstage
+Babes
+159195203
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+10 Ani De Puscurie
+Radu Filipescu
+Martalogii
+Martalogii
+Brainwasher
+Damage Case
+12 Martie 2026
+2
+29
+1
+B516 Backstage
+Babes
+159195204
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Mamaia Punk Rok
+Beack
+Radu Filipescu
+Martalogii
+Martalogii
+Brainwasher
+Damage Case
+12 Martie 2026
+3
+36
+1
+B516 Backstage
+Babes
+2026-140
+Martalogii
+159195205
+Spectacole_1 -
+Q12026 (Live
+shows)
+Revolta
+Radu Filipescu
+Martalogii
+Brainwasher
+Damage Case
+12 Martie 2026
+2
+57
+1
+B516 Backstage
+Babes
+159195206
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Lasa Trece
+Radu Filipescu
+Martalogii
+Martalogii
+Brainwasher
+Damage Case
+12 Martie 2026
+2
+24
+1
+B516 Backstage
+Babes
+159195207
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Loc Blestemat
+Radu Filipescu
+Martalogii
+Martalogii
+Brainwasher
+Damage Case
+12 Martie 2026
+2
+51
+1
+B516 Backstage
+Babes
+159195208
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Visul Romanesc
+Radu Filipescu
+Martalogii
+Martalogii
+Brainwasher
+Damage Case
+12 Martie 2026
+3
+13
+1
+B516 Backstage
+Babes
+159195209
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Succes La Bucuresti
+Radu Filipescu
+Martalogii
+Martalogii
+Brainwasher
+Damage Case
+12 Martie 2026
+3
+6
+1
+B516 Backstage
+Babes
+159195210
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Aia E
+Radu Filipescu
+Martalogii
+Martalogii
+Brainwasher
+Damage Case
+12 Martie 2026
+2
+19
+1
+B516 Backstage
+Babes
+159195211
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Porcilor
+Radu Filipescu
+Martalogii
+Martalogii
+Brainwasher
+Damage Case
+12 Martie 2026
+3
+2
+1
+B516 Backstage
+Babes
+159195212
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Thank You I Love
+You Very Much
+Radu Filipescu
+Martalogii
+Martalogii
+Brainwasher
+Damage Case
+12 Martie 2026
+2
+53
+1
+B516 Backstage
+Babes
+159195213
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Nfs
+Radu Filipescu
+Martalogii
+Martalogii
+Brainwasher
+Damage Case
+12 Martie 2026
+2
+29
+1
+B516 Backstage
+Babes
+159195214
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Fura Din Mega
+Image
+Radu Filipescu
+Martalogii
+Martalogii
+Brainwasher
+Damage Case
+12 Martie 2026
+2
+32
+1
+B516 Backstage
+Babes
+159195215
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Lele Dorule
+Steaua Di Vreari
+Steaua Di Vreari
+06 Februarie 2026
+3
+12
+1
+B517 Positive
+159195216
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Un Trandafir Creste
+La Firida Mea
+Steaua Di Vreari
+Steaua Di Vreari
+06 Februarie 2026
+7
+26
+1
+B517 Positive
+159195217
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Treambura
+Pamporea
+Steaua Di Vreari
+Steaua Di Vreari
+06 Februarie 2026
+4
+4
+1
+B517 Positive
+159195218
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Io Va Sinu Vruta La
+Tini
+Steaua Di Vreari
+Steaua Di Vreari
+06 Februarie 2026
+5
+18
+1
+B517 Positive
+159195219
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Opa Opa
+Steaua Di Vreari
+Steaua Di Vreari
+06 Februarie 2026
+2
+27
+1
+B517 Positive
+159195220
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+V Alas Cu Ghini
+Steaua Di Vreari
+Steaua Di Vreari
+06 Februarie 2026
+3
+20
+1
+B517 Positive
+159195221
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Cu Perlu Adnat
+Steaua Di Vreari
+Steaua Di Vreari
+06 Februarie 2026
+3
+7
+1
+B517 Positive
+159195222
+2026-140
+Spectacole_1 -
+Q12026 (Live
+Chiro Di Vreari
+Steaua Di Vreari
+Steaua Di Vreari
+06 Februarie 2026
+3
+45
+1
+B517 Positive
+shows)
+159195223
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Arasi Di Lunina
+Steaua Di Vreari
+Steaua Di Vreari
+06 Februarie 2026
+4
+28
+1
+B517 Positive
+159195224
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Piturnichi Dit
+Paduri
+Steaua Di Vreari
+Steaua Di Vreari
+06 Februarie 2026
+3
+27
+1
+B517 Positive
+159195225
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Nici Pentru Miami
+Bici
+Iuly Neamtu
+Iuly Neamtu
+13 Martie 2026
+2
+24
+1
+B518 Positive
+159195226
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Ma Jur
+Diana Matei &
+Taraful Cleante
+Diana Matei &
+Taraful Cleante
+21 Februarie 2026
+3
+38
+1
+B519 Positive
+159195227
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Tu Numai Tu
+Diana Matei &
+Taraful Cleante
+Diana Matei &
+Taraful Cleante
+21 Februarie 2026
+3
+20
+1
+B519 Positive
+159195228
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Te Iubesc Oricum
+Diana Matei &
+Taraful Cleante
+Diana Matei &
+Taraful Cleante
+21 Februarie 2026
+3
+34
+1
+B519 Positive
+159195229
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Of Ce Dor Ce Chin
+Ce Jale
+Diana Matei &
+Taraful Cleante
+Diana Matei &
+Taraful Cleante
+21 Februarie 2026
+3
+27
+1
+B519 Positive
+159195230
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Dragoste Batute Ar
+Focul
+Diana Matei &
+Taraful Cleante
+Diana Matei &
+Taraful Cleante
+21 Februarie 2026
+3
+41
+1
+B519 Positive
+159195231
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+De Cand M A Aflat
+Multimea
+Diana Matei &
+Taraful Cleante
+Diana Matei &
+Taraful Cleante
+21 Februarie 2026
+3
+33
+1
+B519 Positive
+159195232
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+In Cautarea
+Cuibului Pierdut
+Florin Pana
+Florin Pana
+05 Februarie 2026
+3
+38
+1
+B520 Positive
+159195233
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Diamant Colosal
+Florin Pana
+Florin Pana
+05 Februarie 2026
+3
+20
+1
+B520 Positive
+159195234
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Sa Mori De
+Dragoste Ranit
+Florin Pana
+Florin Pana
+05 Februarie 2026
+3
+27
+1
+B520 Positive
+159195235
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Fata Din Vis
+Florin Pana
+Florin Pana
+05 Februarie 2026
+4
+5
+1
+B520 Positive
+159195236
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Baby
+Florin Pana
+Florin Pana
+05 Februarie 2026
+3
+33
+1
+B520 Positive
+159195237
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+N Am Doua Vieti Pe
+Pamant
+Damian Draghici &
+Brothers
+Damian Draghici
+14 Februarie 2026
+3
+0
+1
+B521 Positive
+159195238
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Sa Faci
+Damian Draghici &
+Brothers
+Damian Draghici
+14 Februarie 2026
+3
+0
+1
+B521 Positive
+159195239
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Doina De Jale
+Damian Draghici &
+Brothers
+Damian Draghici
+14 Februarie 2026
+3
+0
+1
+B521 Positive
+159195240
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Opa Opa Opa Opa
+Damian Draghici &
+Brothers
+Damian Draghici
+14 Februarie 2026
+3
+0
+1
+B521 Positive
+159195241
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Sunt Sarac Dar
+Relaxat
+Gheorghe
+Gheorghiu
+Gheorghe
+Gheorghiu
+12022026
+3
+12
+1
+B522 Positive
+159195242
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Thunderstruck
+Moldovenesc
+Gheorghe
+Gheorghiu
+Gheorghe
+Gheorghiu
+12022026
+3
+34
+1
+B522 Positive
+159195243
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Iubire Si Vara
+Gheorghe
+Gheorghiu
+Gheorghe
+Gheorghiu
+12022026
+4
+3
+1
+B522 Positive
+159195244
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Iubire Ca A Noastra
+Gheorghe
+Gheorghiu
+Gheorghe
+Gheorghiu
+12022026
+3
+43
+1
+B522 Positive
+159195245
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Cu Tine Sa Zbor
+Gheorghe
+Gheorghiu
+Gheorghe
+Gheorghiu
+12022026
+3
+22
+1
+B522 Positive
+159195246
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+N Ai Talent De Nici
+Un Fel
+Florin Salam
+Florin Salam
+21 Februarie 2026
+3
+16
+1
+B526 Positive
+159195247
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Turbulence
+Florin Salam
+Florin Salam
+21 Februarie 2026
+3
+59
+1
+B526 Positive
+159195248
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+De Ce Imi Faci
+Amare Zilele
+Florin Salam
+Florin Salam
+21 Februarie 2026
+3
+1
+1
+B526 Positive
+159195249
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Persoana Ieftina
+Florin Salam
+Florin Salam
+21 Februarie 2026
+4
+57
+1
+B526 Positive
+159195250
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Hai Sa Mearga
+Spritul
+Fane Dumitrache
+Fane Dumitrache
+06 Februarie 2026
+3
+30
+1
+B527 Positive
+159195251
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Hora
+Fane Dumitrache
+Fane Dumitrache
+06 Februarie 2026
+4
+31
+1
+B527 Positive
+159195252
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Mi A Dat Dumnezeu
+Baiat
+Fane Dumitrache
+Fane Dumitrache
+06 Februarie 2026
+4
+5
+1
+B527 Positive
+159195253
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Tanto Caii Mei Sa
+Moara
+Fane Dumitrache
+Fane Dumitrache
+06 Februarie 2026
+6
+29
+1
+B527 Positive
+159195254
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Adu Caii Simioane
+Fane Dumitrache
+Fane Dumitrache
+06 Februarie 2026
+3
+17
+1
+B527 Positive
+159195255
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+De Esti Nasa
+Democrata
+Fane Dumitrache
+Fane Dumitrache
+06 Februarie 2026
+4
+52
+1
+B527 Positive
+159195256
+2026-140
+Spectacole_1 -
+Q12026 (Live
+shows)
+Mosule Te As
+Intreba
+Ionel Tudorche &
+Taraful Sau
+Ionel Tudorche &
+Taraful Sau
+25 Februarie 2026
+9
+17
+1
+B528 Positive
+159195257
+2026-140
+Spectacole_1 -
+Q12026 (Live
+Trei Lamai Si Trei
+Gutui
+Ionel Tudorche &
+Taraful Sau
+Ionel Tudorche &
+Taraful Sau
+25 Februarie 2026
+7
+16
+1
+B528 Positive
+shows)

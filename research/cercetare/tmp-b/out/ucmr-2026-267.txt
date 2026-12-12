@@ -1,0 +1,5489 @@
+Neidentificate 2026-267
+ID
+Distributie
+Titlu piesa
+Autor
+Interpret
+Textier
+Producator
+Emisiune
+Spatiu emisie
+Orchestra
+Minute
+Secunde
+Executii
+Post
+161647206
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+2025 Rock & Roll
+Hall Of Fame
+Induction Ceremony
+Star
+Unknown
+2025 Rock & Roll
+Hall Of Fame
+Induction Ceremony
+M12-2025
+2025|us|movie|99d3b853-
+025d-4ec1-9f7d-
+e85e3cff4098|3dcd-
+5841-2936-373f-
+caa0-u|null|null
+0
+0
+169
+Disney Plus
+161647207
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+A Holiday Short:
+Best Christmas
+Ever
+Disney
+Unknown
+A Holiday Short:
+Best Christmas
+Ever
+M11-2025
+2025|us|short-
+form|af91a2dc-5ef4-
+4aff-9552-
+b7a74f78b9a7|8f1b-
+dddd-ff0d-b1a1-
+3d89-1|null|null
+0
+0
+2162
+Disney Plus
+161647208
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+A Holiday Short:
+Best Christmas
+Ever
+Disney
+Unknown
+A Holiday Short:
+Best Christmas
+Ever
+M12-2025
+2025|us|short-
+form|af91a2dc-5ef4-
+4aff-9552-
+b7a74f78b9a7|8f1b-
+dddd-ff0d-b1a1-
+3d89-1|null|null
+0
+0
+3672
+Disney Plus
+161647209
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Alternative Therapy
+Sez 01 Ep 10
+Loving What You
+Desire
+Star
+Unknown
+Alternative Therapy
+Sez 01 Ep 10
+Loving What You
+Desire
+M10-2025
+2021|ar|series|69393ad8-
+df4c-42c2-9481-
+5638534371cf|8146-
+54b2-c690-33fb-
+5e20-x|dc15-8e3e-
+1df9-f0ca-9b28-
+q|a50f-6fb5-a9d5-
+4ff4-7a61-1
+0
+0
+158
+Disney Plus
+161647210
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Are You Sure?! Sez
+01 Ep 01 Episode 1
+Disney
+Unknown
+Are You Sure?! Sez
+01 Ep 01 Episode 1
+M11-2025
+2024|kr|series|a943bfd1-
+34b6-4205-84e7-
+6ac3cd8efcce|1445-
+9eee-20ce-7959-
+41b7-2|3657-6f66-
+e651-31f2-fe6e-
+g|0628-08be-bb01-
+4ca9-602d-3
+0
+0
+787
+Disney Plus
+161647211
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Are You Sure?! Sez
+01 Ep 01 Episode 1
+Disney
+Unknown
+Are You Sure?! Sez
+01 Ep 01 Episode 1
+M12-2025
+2024|kr|series|a943bfd1-
+34b6-4205-84e7-
+6ac3cd8efcce|1445-
+9eee-20ce-7959-
+41b7-2|3657-6f66-
+e651-31f2-fe6e-
+g|0628-08be-bb01-
+4ca9-602d-3
+0
+0
+2375
+Disney Plus
+161647212
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Are You Sure?! Sez
+01 Ep 02 Episode 2
+Disney
+Unknown
+Are You Sure?! Sez
+01 Ep 02 Episode 2
+M12-2025
+2024|kr|series|15cc1f62-
+faae-46c5-9d21-
+b957f45f83ad|bea6-
+3538-164e-2e8a-
+df82-3|3657-6f66-
+e651-31f2-fe6e-
+g|0628-08be-bb01-
+4ca9-602d-3
+0
+0
+1071
+Disney Plus
+161647213
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Are You Sure?! Sez
+02 Ep 01 Episode 1:
+Is This Even A
+Trip?!
+Disney
+Unknown
+Are You Sure?! Sez
+02 Ep 01 Episode 1:
+Is This Even A
+Trip?!
+M12-2025
+2025|kr|series|a93219ce-
+8dc3-4b2f-859e-
+c5c57227fb48|6813-
+a1e4-a363-adf0-
+4643-v|8fba-b9b1-
+8b0e-10ec-13fa-
+w|0628-08be-bb01-
+4ca9-602d-3
+0
+0
+5899
+Disney Plus
+161647214
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Are You Sure?! Sez
+02 Ep 02 Episode 2:
+Unpredictable
+Adventures In The
+Alps
+Disney
+Unknown
+Are You Sure?! Sez
+02 Ep 02 Episode 2:
+Unpredictable
+Adventures In The
+Alps
+M12-2025
+2025|kr|series|914e9aae-
+661d-403f-a2c1-
+6b3aa6de4367|8513-
+cf58-ad69-e183-
+bfa0-2|8fba-b9b1-
+8b0e-10ec-13fa-
+w|0628-08be-bb01-
+4ca9-602d-3
+0
+0
+5102
+Disney Plus
+161647215
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Are You Sure?! Sez
+02 Ep 03 Episode 3:
+A Legendary Day
+Beneath The
+Disney
+Unknown
+Are You Sure?! Sez
+02 Ep 03 Episode 3:
+A Legendary Day
+Beneath The
+M12-2025
+2025|kr|series|3e6a5a47-
+abd1-47e1-bc9a-
+8d5e141633b3|d6f6-
+72b4-df4b-6696-
+0740-j|8fba-b9b1-
+0
+0
+3791
+Disney Plus
+Matterhorn
+Matterhorn
+8b0e-10ec-13fa-
+w|0628-08be-bb01-
+4ca9-602d-3
+161647216
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Are You Sure?! Sez
+02 Ep 04 Episode 4:
+Laughter And
+Chaos In Zermatt
+Disney
+Unknown
+Are You Sure?! Sez
+02 Ep 04 Episode 4:
+Laughter And
+Chaos In Zermatt
+M12-2025
+2025|kr|series|899c79b4-
+9820-4343-8dd6-
+8d6bfdb633c8|4ee6-
+189a-1596-ec89-
+3002-v|8fba-b9b1-
+8b0e-10ec-13fa-
+w|0628-08be-bb01-
+4ca9-602d-3
+0
+0
+3536
+Disney Plus
+161647217
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Are You Sure?! Sez
+02 Ep 05 Episode 5:
+Thrilling Freedom
+On The Lake
+Disney
+Unknown
+Are You Sure?! Sez
+02 Ep 05 Episode 5:
+Thrilling Freedom
+On The Lake
+M12-2025
+2025|kr|series|8212d433-
+61c7-4cfe-8b6a-
+98c69fcd1045|a407-
+92df-73f6-291c-
+aabb-3|8fba-b9b1-
+8b0e-10ec-13fa-
+w|0628-08be-bb01-
+4ca9-602d-3
+0
+0
+3071
+Disney Plus
+161647218
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Are You Sure?! Sez
+02 Ep 06 Episode 6:
+Unforgettable
+Punishment And
+Magical Evening
+Disney
+Unknown
+Are You Sure?! Sez
+02 Ep 06 Episode 6:
+Unforgettable
+Punishment And
+Magical Evening
+M12-2025
+2025|kr|series|34d15a1c-
+1bdf-472f-88bd-
+19304a77fd1c|81c3-
+5141-5658-6dc8-
+8e9f-j|8fba-b9b1-
+8b0e-10ec-13fa-
+w|0628-08be-bb01-
+4ca9-602d-3
+0
+0
+3105
+Disney Plus
+161647219
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Are You Sure?! Sez
+02 Ep 07 Episode 7:
+A Chaotic Journey
+From Switzerland
+To Vietnam
+Disney
+Unknown
+Are You Sure?! Sez
+02 Ep 07 Episode 7:
+A Chaotic Journey
+From Switzerland
+To Vietnam
+M12-2025
+2025|kr|series|b86b2a0f-
+fade-4722-8875-
+1d17825a1c3b|c0d1-
+a2cf-b1bc-439b-
+ffc1-u|8fba-b9b1-
+8b0e-10ec-13fa-
+w|0628-08be-bb01-
+4ca9-602d-3
+0
+0
+2569
+Disney Plus
+161647220
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Are You Sure?! Sez
+02 Ep 08 Episode 8:
+The Final
+Adventure In Da
+Nang
+Disney
+Unknown
+Are You Sure?! Sez
+02 Ep 08 Episode 8:
+The Final
+Adventure In Da
+Nang
+M12-2025
+2025|kr|series|bc6beae8-
+b858-4c27-bbaa-
+f6a567bad1d0|4cc2-
+0fcc-4c8d-baa0-
+c113-o|8fba-b9b1-
+8b0e-10ec-13fa-
+w|0628-08be-bb01-
+4ca9-602d-3
+0
+0
+1926
+Disney Plus
+161647221
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Arendelle Castle
+Yule Log
+Disney
+Walt Disney
+Animation Studios
+Arendelle Castle
+Yule Log
+M11-2025
+2020|us|movie|f088bafb-
+12a7-4987-83dc-
+07dadbb0362a|a116-
+21d6-303d-711b-
+f94c-9|null|null
+0
+0
+821
+Disney Plus
+161647222
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Arendelle Castle
+Yule Log
+Disney
+Walt Disney
+Animation Studios
+Arendelle Castle
+Yule Log
+M12-2025
+2020|us|movie|f088bafb-
+12a7-4987-83dc-
+07dadbb0362a|a116-
+21d6-303d-711b-
+f94c-9|null|null
+0
+0
+1395
+Disney Plus
+161647223
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Arpo: Christmas
+Special
+Star
+Unknown
+Arpo: Christmas
+Special
+M12-2025
+2023|gb|movie|6e5e178f-
+f8d0-4852-8782-
+ff1381734557|ef6d-
+6a9c-0f8e-f3a2-
+a4eb-s|null|null
+0
+0
+1524
+Disney Plus
+161647224
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Avatar: The Deep
+Dive â€” A Special
+Edition Of 20/20
+Star
+Unknown
+Avatar: The Deep
+Dive â€” A Special
+Edition Of 20/20
+M10-2025
+2022|us|movie|6c9fcb0b-
+bb38-4c54-906e-
+2c964f7ef007|65af-
+502e-03cf-c0e1-
+d248-y|null|null
+0
+0
+1005
+Disney Plus
+161647225
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Avatar: The Deep
+Dive â€” A Special
+Edition Of 20/20
+Star
+Unknown
+Avatar: The Deep
+Dive â€” A Special
+Edition Of 20/20
+M11-2025
+2022|us|movie|6c9fcb0b-
+bb38-4c54-906e-
+2c964f7ef007|65af-
+502e-03cf-c0e1-
+d248-y|null|null
+0
+0
+1059
+Disney Plus
+161647226
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Avatar: The Deep
+Dive â€” A Special
+Edition Of 20/20
+Star
+Unknown
+Avatar: The Deep
+Dive â€” A Special
+Edition Of 20/20
+M12-2025
+2022|us|movie|6c9fcb0b-
+bb38-4c54-906e-
+2c964f7ef007|65af-
+502e-03cf-c0e1-
+d248-y|null|null
+0
+0
+2869
+Disney Plus
+2026-267 Internet
+Building The World
+Of Pandora | Inside
+Building The World
+Of Pandora | Inside
+2022|us|movie|869d34d6-
+6d1d-45c6-afab-
+161647227
+DisneyPlus_1 - Q4
+2025
+Pandora S Box |
+Avatar: The Way Of
+Water
+Star
+Unknown
+Pandora S Box |
+Avatar: The Way Of
+Water
+M12-2025
+cc5449735c30|0d83-
+0437-7696-f5e8-
+eebe-b|null|null
+0
+0
+1291
+Disney Plus
+161647228
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Buster Saves
+Christmas
+Star
+Unknown
+Buster Saves
+Christmas
+M11-2025
+2021|gb|movie|b639a418-
+c797-4966-ba72-
+e61385fab89c|1ce4-
+646d-37e6-ab97-
+83d5-a|null|null
+0
+0
+1265
+Disney Plus
+161647229
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Buster Saves
+Christmas
+Star
+Unknown
+Buster Saves
+Christmas
+M12-2025
+2021|gb|movie|b639a418-
+c797-4966-ba72-
+e61385fab89c|1ce4-
+646d-37e6-ab97-
+83d5-a|null|null
+0
+0
+1748
+Disney Plus
+161647230
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Buster S Big
+Halloween
+Adventure
+Star
+Unknown
+Buster S Big
+Halloween
+Adventure
+M10-2025
+2022|gb|movie|a8048967-
+aefd-4ed2-8336-
+bed60823b9d5|9492-
+cb93-b9ed-afa0-
+3951-d|null|null
+0
+0
+1812
+Disney Plus
+161647231
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Buster S Big
+Halloween
+Adventure
+Star
+Unknown
+Buster S Big
+Halloween
+Adventure
+M11-2025
+2022|gb|movie|a8048967-
+aefd-4ed2-8336-
+bed60823b9d5|9492-
+cb93-b9ed-afa0-
+3951-d|null|null
+0
+0
+1634
+Disney Plus
+161647232
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Buster S Big
+Halloween
+Adventure
+Star
+Unknown
+Buster S Big
+Halloween
+Adventure
+M12-2025
+2022|gb|movie|a8048967-
+aefd-4ed2-8336-
+bed60823b9d5|9492-
+cb93-b9ed-afa0-
+3951-d|null|null
+0
+0
+866
+Disney Plus
+161647233
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Call It Love Sez 01
+Ep 01 Episode 1
+Star
+Unknown
+Call It Love Sez 01
+Ep 01 Episode 1
+M10-2025
+2023|kr|series|9bdd8ddc-
+96e7-46e8-8e20-
+73637bb83b83|f04c-
+c72a-a14b-2ee1-
+3458-q|f322-7db6-
+5c00-d4af-08a4-
+h|2dfa-76a6-143f-
+d96b-5e37-s
+0
+0
+1422
+Disney Plus
+161647234
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Call It Love Sez 01
+Ep 01 Episode 1
+Star
+Unknown
+Call It Love Sez 01
+Ep 01 Episode 1
+M11-2025
+2023|kr|series|9bdd8ddc-
+96e7-46e8-8e20-
+73637bb83b83|f04c-
+c72a-a14b-2ee1-
+3458-q|f322-7db6-
+5c00-d4af-08a4-
+h|2dfa-76a6-143f-
+d96b-5e37-s
+0
+0
+1386
+Disney Plus
+161647235
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Call It Love Sez 01
+Ep 01 Episode 1
+Star
+Unknown
+Call It Love Sez 01
+Ep 01 Episode 1
+M12-2025
+2023|kr|series|9bdd8ddc-
+96e7-46e8-8e20-
+73637bb83b83|f04c-
+c72a-a14b-2ee1-
+3458-q|f322-7db6-
+5c00-d4af-08a4-
+h|2dfa-76a6-143f-
+d96b-5e37-s
+0
+0
+436
+Disney Plus
+161647236
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Call It Love Sez 01
+Ep 02 Episode 2
+Star
+Unknown
+Call It Love Sez 01
+Ep 02 Episode 2
+M10-2025
+2023|kr|series|b7376312-
+d645-4435-b317-
+866725a60209|40f0-
+76b7-a083-3145-
+9e81-b|f322-7db6-
+5c00-d4af-08a4-
+h|2dfa-76a6-143f-
+d96b-5e37-s
+0
+0
+794
+Disney Plus
+161647237
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Capturing Pandora |
+Inside Pandora S
+Box | Avatar: The
+Way Of Water
+Star
+Unknown
+Capturing Pandora |
+Inside Pandora S
+Box | Avatar: The
+Way Of Water
+M11-2025
+2022|us|movie|2291429a-
+1d3d-4e40-9a03-
+188769d18d89|f31a-
+3751-3af8-d407-
+09d6-t|null|null
+0
+0
+838
+Disney Plus
+161647238
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Capturing Pandora |
+Inside Pandora S
+Box | Avatar: The
+Way Of Water
+Star
+Unknown
+Capturing Pandora |
+Inside Pandora S
+Box | Avatar: The
+Way Of Water
+M12-2025
+2022|us|movie|2291429a-
+1d3d-4e40-9a03-
+188769d18d89|f31a-
+3751-3af8-d407-
+09d6-t|null|null
+0
+0
+2435
+Disney Plus
+161647239
+2026-267 Internet
+DisneyPlus_1 - Q4
+Caroline Flack:
+Search For The
+Truth Sez 01 Ep 01
+Star
+Unknown
+Caroline Flack:
+Search For The
+Truth Sez 01 Ep 01
+M11-2025
+2025|gb|series|301d11e5-
+47b6-4d6c-87fb-
+7f9f62d45454|b2fa-
+339e-6c17-0f9c-
+f785-u|6d0a-cb28-
+0
+0
+809
+Disney Plus
+2025
+Episode 1
+Episode 1
+b0df-7c02-eabb-
+9|aecf-9209-9cd2-
+31ab-6d02-q
+161647240
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Caroline Flack:
+Search For The
+Truth Sez 01 Ep 01
+Episode 1
+Star
+Unknown
+Caroline Flack:
+Search For The
+Truth Sez 01 Ep 01
+Episode 1
+M12-2025
+2025|gb|series|301d11e5-
+47b6-4d6c-87fb-
+7f9f62d45454|b2fa-
+339e-6c17-0f9c-
+f785-u|6d0a-cb28-
+b0df-7c02-eabb-
+9|aecf-9209-9cd2-
+31ab-6d02-q
+0
+0
+1643
+Disney Plus
+161647241
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Cars Toon: Hiccups
+Pixar
+Pixar
+Cars Toon: Hiccups
+M10-2025
+2013|us|short-
+form|e7eaada2-
+751b-42b4-9ab9-
+dbe2feb580bc|49c6-
+a774-8ea0-3c55-
+2835-w|null|null
+0
+0
+2760
+Disney Plus
+161647242
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Cars Toon: Hiccups
+Pixar
+Pixar
+Cars Toon: Hiccups
+M11-2025
+2013|us|short-
+form|e7eaada2-
+751b-42b4-9ab9-
+dbe2feb580bc|49c6-
+a774-8ea0-3c55-
+2835-w|null|null
+0
+0
+2588
+Disney Plus
+161647243
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Cars Toon: Hiccups
+Pixar
+Pixar
+Cars Toon: Hiccups
+M12-2025
+2013|us|short-
+form|e7eaada2-
+751b-42b4-9ab9-
+dbe2feb580bc|49c6-
+a774-8ea0-3c55-
+2835-w|null|null
+0
+0
+2186
+Disney Plus
+161647244
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Cars Toons: Bugged
+Pixar
+Pixar
+Cars Toons: Bugged
+M10-2025
+2013|us|short-
+form|aeb756bd-
+4221-4a4c-ab84-
+fee456c1f9db|cb66-
+29f1-2730-c7b5-
+2c00-d|null|null
+0
+0
+1151
+Disney Plus
+161647245
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Cars Toons: Bugged
+Pixar
+Pixar
+Cars Toons: Bugged
+M11-2025
+2013|us|short-
+form|aeb756bd-
+4221-4a4c-ab84-
+fee456c1f9db|cb66-
+29f1-2730-c7b5-
+2c00-d|null|null
+0
+0
+982
+Disney Plus
+161647246
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Cars Toons: Bugged
+Pixar
+Pixar
+Cars Toons: Bugged
+M12-2025
+2013|us|short-
+form|aeb756bd-
+4221-4a4c-ab84-
+fee456c1f9db|cb66-
+29f1-2730-c7b5-
+2c00-d|null|null
+0
+0
+914
+Disney Plus
+161647247
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Cat S Eye Sez 01
+Ep 02 Memory Of
+Dad
+Star
+Unknown
+Cat S Eye Sez 01
+Ep 02 Memory Of
+Dad
+M10-2025
+2025|jp|series|99b40d2d-
+f65e-4a33-a17b-
+c12941258d4c|dadc-
+6ebf-63d9-3342-
+8bdf-e|4c71-7f0b-
+721f-cca9-f188-
+9|6bbe-e4a4-b131-
+78f2-5838-h
+0
+0
+177
+Disney Plus
+161647248
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Cat S Eye Sez 01
+Ep 02 Memory Of
+Dad
+Star
+Unknown
+Cat S Eye Sez 01
+Ep 02 Memory Of
+Dad
+M11-2025
+2025|jp|series|99b40d2d-
+f65e-4a33-a17b-
+c12941258d4c|dadc-
+6ebf-63d9-3342-
+8bdf-e|4c71-7f0b-
+721f-cca9-f188-
+9|6bbe-e4a4-b131-
+78f2-5838-h
+0
+0
+131
+Disney Plus
+161647249
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Cat S Eye Sez 01
+Ep 02 Memory Of
+Dad
+Star
+Unknown
+Cat S Eye Sez 01
+Ep 02 Memory Of
+Dad
+M12-2025
+2025|jp|series|99b40d2d-
+f65e-4a33-a17b-
+c12941258d4c|dadc-
+6ebf-63d9-3342-
+8bdf-e|4c71-7f0b-
+721f-cca9-f188-
+9|6bbe-e4a4-b131-
+78f2-5838-h
+0
+0
+121
+Disney Plus
+161647250
+2026-267 Internet
+DisneyPlus_1 - Q4
+Cat S Eye Sez 01
+Ep 03 Difficult Love
+Star
+Unknown
+Cat S Eye Sez 01
+Ep 03 Difficult Love
+M10-2025
+2025|jp|series|9bcdf356-
+4373-449f-b07b-
+915028d54d52|ea83-
+1420-61b8-9349-
+26fd-r|4c71-7f0b-
+0
+0
+98
+Disney Plus
+2025
+721f-cca9-f188-
+9|6bbe-e4a4-b131-
+78f2-5838-h
+161647251
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Cat S Eye Sez 01
+Ep 03 Difficult Love
+Star
+Unknown
+Cat S Eye Sez 01
+Ep 03 Difficult Love
+M11-2025
+2025|jp|series|9bcdf356-
+4373-449f-b07b-
+915028d54d52|ea83-
+1420-61b8-9349-
+26fd-r|4c71-7f0b-
+721f-cca9-f188-
+9|6bbe-e4a4-b131-
+78f2-5838-h
+0
+0
+102
+Disney Plus
+161647252
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Cat S Eye Sez 01
+Ep 03 Difficult Love
+Star
+Unknown
+Cat S Eye Sez 01
+Ep 03 Difficult Love
+M12-2025
+2025|jp|series|9bcdf356-
+4373-449f-b07b-
+915028d54d52|ea83-
+1420-61b8-9349-
+26fd-r|4c71-7f0b-
+721f-cca9-f188-
+9|6bbe-e4a4-b131-
+78f2-5838-h
+0
+0
+88
+Disney Plus
+161647253
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Cat S Eye Sez 01
+Ep 04 Night Flight
+Is A Dangerous
+Scent
+Star
+Unknown
+Cat S Eye Sez 01
+Ep 04 Night Flight
+Is A Dangerous
+Scent
+M10-2025
+2025|jp|series|273b01ab-
+ef9b-4731-9b80-
+f988fd320b0b|1120-
+326c-72b4-2e7c-
+e982-k|4c71-7f0b-
+721f-cca9-f188-
+9|6bbe-e4a4-b131-
+78f2-5838-h
+0
+0
+81
+Disney Plus
+161647254
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Cat S Eye Sez 01
+Ep 06 I Wish We
+Could Stay As We
+Are
+Star
+Unknown
+Cat S Eye Sez 01
+Ep 06 I Wish We
+Could Stay As We
+Are
+M11-2025
+2025|jp|series|18b61985-
+42e6-46ad-88c1-
+3f94d6533c1c|e75e-
+cdbb-fa60-f24a-
+89e1-h|4c71-7f0b-
+721f-cca9-f188-
+9|6bbe-e4a4-b131-
+78f2-5838-h
+0
+0
+102
+Disney Plus
+161647255
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Disney Twisted
+Wonderland: The
+Animation Sez 01
+Ep 01 Stranger
+Waking
+Disney
+Unknown
+Disney Twisted-
+wonderland: The
+Animation Sez 01
+Ep 01 Stranger
+Waking
+M10-2025
+2025|jp|series|adcae33a-
+c90b-4263-83ec-
+5d139a494d66|4d39-
+da50-14e6-8cbf-
+b98e-t|a008-4714-
+e63d-204f-eb23-
+9|ae9e-2233-8719-
+bcf1-8dc9-j
+0
+0
+865
+Disney Plus
+161647256
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Disney Twisted
+Wonderland: The
+Animation Sez 01
+Ep 01 Stranger
+Waking
+Disney
+Unknown
+Disney Twisted-
+wonderland: The
+Animation Sez 01
+Ep 01 Stranger
+Waking
+M11-2025
+2025|jp|series|adcae33a-
+c90b-4263-83ec-
+5d139a494d66|4d39-
+da50-14e6-8cbf-
+b98e-t|a008-4714-
+e63d-204f-eb23-
+9|ae9e-2233-8719-
+bcf1-8dc9-j
+0
+0
+3362
+Disney Plus
+161647257
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Disney Twisted
+Wonderland: The
+Animation Sez 01
+Ep 01 Stranger
+Waking
+Disney
+Unknown
+Disney Twisted-
+wonderland: The
+Animation Sez 01
+Ep 01 Stranger
+Waking
+M12-2025
+2025|jp|series|adcae33a-
+c90b-4263-83ec-
+5d139a494d66|4d39-
+da50-14e6-8cbf-
+b98e-t|a008-4714-
+e63d-204f-eb23-
+9|ae9e-2233-8719-
+bcf1-8dc9-j
+0
+0
+1777
+Disney Plus
+161647258
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Disney Twisted
+Wonderland: The
+Animation Sez 01
+Ep 02 A Dismissive
+Ranking
+Disney
+Unknown
+Disney Twisted-
+wonderland: The
+Animation Sez 01
+Ep 02 A Dismissive
+Ranking
+M11-2025
+2025|jp|series|4a8a2953-
+e857-4b4c-83ef-
+5c61a2a7481d|ef1f-
+9d12-8d03-bee7-
+2d47-p|a008-4714-
+e63d-204f-eb23-
+9|ae9e-2233-8719-
+bcf1-8dc9-j
+0
+0
+1979
+Disney Plus
+161647259
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Disney Twisted
+Wonderland: The
+Animation Sez 01
+Ep 02 A Dismissive
+Ranking
+Disney
+Unknown
+Disney Twisted-
+wonderland: The
+Animation Sez 01
+Ep 02 A Dismissive
+Ranking
+M12-2025
+2025|jp|series|4a8a2953-
+e857-4b4c-83ef-
+5c61a2a7481d|ef1f-
+9d12-8d03-bee7-
+2d47-p|a008-4714-
+e63d-204f-eb23-
+9|ae9e-2233-8719-
+bcf1-8dc9-j
+0
+0
+980
+Disney Plus
+2025|jp|series|5ecb4e68-
+8ca8-4b80-9958-
+161647260
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Disney Twisted
+Wonderland: The
+Animation Sez 01
+Ep 03 To The
+Enchanted Mine
+Disney
+Unknown
+Disney Twisted-
+wonderland: The
+Animation Sez 01
+Ep 03 To The
+Enchanted Mine
+M11-2025
+9f156aaddbd1|f73d-
+cb57-9787-02e0-
+049a-t|a008-4714-
+e63d-204f-eb23-
+9|ae9e-2233-8719-
+bcf1-8dc9-j
+0
+0
+1402
+Disney Plus
+161647261
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Disney Twisted
+Wonderland: The
+Animation Sez 01
+Ep 03 To The
+Enchanted Mine
+Disney
+Unknown
+Disney Twisted-
+wonderland: The
+Animation Sez 01
+Ep 03 To The
+Enchanted Mine
+M12-2025
+2025|jp|series|5ecb4e68-
+8ca8-4b80-9958-
+9f156aaddbd1|f73d-
+cb57-9787-02e0-
+049a-t|a008-4714-
+e63d-204f-eb23-
+9|ae9e-2233-8719-
+bcf1-8dc9-j
+0
+0
+851
+Disney Plus
+161647262
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Disney Twisted
+Wonderland: The
+Animation Sez 01
+Ep 04 A Desperate
+Heart
+Disney
+Unknown
+Disney Twisted-
+wonderland: The
+Animation Sez 01
+Ep 04 A Desperate
+Heart
+M11-2025
+2025|jp|series|218696dd-
+bea1-45f6-92dd-
+2d335de48433|f52d-
+1d44-db9c-3380-
+b9d7-r|a008-4714-
+e63d-204f-eb23-
+9|ae9e-2233-8719-
+bcf1-8dc9-j
+0
+0
+1150
+Disney Plus
+161647263
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Disney Twisted
+Wonderland: The
+Animation Sez 01
+Ep 04 A Desperate
+Heart
+Disney
+Unknown
+Disney Twisted-
+wonderland: The
+Animation Sez 01
+Ep 04 A Desperate
+Heart
+M12-2025
+2025|jp|series|218696dd-
+bea1-45f6-92dd-
+2d335de48433|f52d-
+1d44-db9c-3380-
+b9d7-r|a008-4714-
+e63d-204f-eb23-
+9|ae9e-2233-8719-
+bcf1-8dc9-j
+0
+0
+870
+Disney Plus
+161647264
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Disney Twisted
+Wonderland: The
+Animation Sez 01
+Ep 05 A Mealtime
+Chat
+Disney
+Unknown
+Disney Twisted-
+wonderland: The
+Animation Sez 01
+Ep 05 A Mealtime
+Chat
+M11-2025
+2025|jp|series|33936aa3-
+da7e-4759-858e-
+f435e04e56b4|ed79-
+f7af-3109-d36a-
+933a-8|a008-4714-
+e63d-204f-eb23-
+9|ae9e-2233-8719-
+bcf1-8dc9-j
+0
+0
+644
+Disney Plus
+161647265
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Disney Twisted
+Wonderland: The
+Animation Sez 01
+Ep 05 A Mealtime
+Chat
+Disney
+Unknown
+Disney Twisted-
+wonderland: The
+Animation Sez 01
+Ep 05 A Mealtime
+Chat
+M12-2025
+2025|jp|series|33936aa3-
+da7e-4759-858e-
+f435e04e56b4|ed79-
+f7af-3109-d36a-
+933a-8|a008-4714-
+e63d-204f-eb23-
+9|ae9e-2233-8719-
+bcf1-8dc9-j
+0
+0
+864
+Disney Plus
+161647266
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Disney Twisted
+Wonderland: The
+Animation Sez 01
+Ep 06 An Army Of
+One
+Disney
+Unknown
+Disney Twisted-
+wonderland: The
+Animation Sez 01
+Ep 06 An Army Of
+One
+M12-2025
+2025|jp|series|65b84f49-
+cd61-4407-a347-
+eb24082ae587|cde2-
+9e13-e5f1-22d4-
+4667-l|a008-4714-
+e63d-204f-eb23-
+9|ae9e-2233-8719-
+bcf1-8dc9-j
+0
+0
+1119
+Disney Plus
+161647267
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Disney Twisted
+Wonderland: The
+Animation Sez 01
+Ep 07 A Duel Ill
+Advised
+Disney
+Unknown
+Disney Twisted-
+wonderland: The
+Animation Sez 01
+Ep 07 A Duel Ill-
+advised
+M12-2025
+2025|jp|series|df1ba718-
+6a93-4cbc-918b-
+005799124962|7c35-
+2405-eede-7507-
+faa2-0|a008-4714-
+e63d-204f-eb23-
+9|ae9e-2233-8719-
+bcf1-8dc9-j
+0
+0
+905
+Disney Plus
+161647268
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Disney Twisted
+Wonderland: The
+Animation Sez 01
+Ep 08 Finale For
+Heartslabyul
+Disney
+Unknown
+Disney Twisted-
+wonderland: The
+Animation Sez 01
+Ep 08 Finale For
+Heartslabyul
+M12-2025
+2025|jp|series|b8eaa2f7-
+955a-48e0-89f7-
+bdeb957f372e|e622-
+521f-f98f-3b72-
+38d9-4|a008-4714-
+e63d-204f-eb23-
+9|ae9e-2233-8719-
+bcf1-8dc9-j
+0
+0
+795
+Disney Plus
+161647269
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Disney S Grand
+Californian Hotel &
+Spa Yule Log
+Disney
+Unknown
+Disney S Grand
+Californian Hotel &
+Spa Yule Log
+M12-2025
+2025|us|movie|db162b41-
+a168-4af5-a48f-
+3162f84188e6|a307-
+4b1c-7bd1-855e-
+e812-d|null|null
+0
+0
+275
+Disney Plus
+161647270
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Family Guy Sez 99
+Ep 04 Holiday
+2025: Disney S
+Hulu S Family Guy
+S Hallmark Channel
+S Lifetime S
+Familiar Holiday
+Movie
+Star
+Unknown
+Family Guy Sez 99
+Ep 04 Holiday
+2025: Disney S
+Hulu S Family Guy
+S Hallmark Channel
+S Lifetime S
+Familiar Holiday
+Movie
+M11-2025
+2025|us|series|1a4df6db-
+426c-4781-87f4-
+88ff21000cb8|240e-
+8aa0-6f25-1abf-
+6821-r|d97f-8238-
+9f90-d5a8-5c9e-
+q|2371-c018-03b4-
+7464-41f5-n
+0
+0
+3605
+Disney Plus
+161647271
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Family Guy Sez 99
+Ep 04 Holiday
+2025: Disney S
+Hulu S Family Guy
+S Hallmark Channel
+S Lifetime S
+Familiar Holiday
+Movie
+Star
+Unknown
+Family Guy Sez 99
+Ep 04 Holiday
+2025: Disney S
+Hulu S Family Guy
+S Hallmark Channel
+S Lifetime S
+Familiar Holiday
+Movie
+M12-2025
+2025|us|series|1a4df6db-
+426c-4781-87f4-
+88ff21000cb8|240e-
+8aa0-6f25-1abf-
+6821-r|d97f-8238-
+9f90-d5a8-5c9e-
+q|2371-c018-03b4-
+7464-41f5-n
+0
+0
+13169
+Disney Plus
+161647272
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Fire And Water:
+Making The Avatar
+Films Sez 01 Ep 01
+Episode 1
+Star
+Unknown
+Fire And Water:
+Making The Avatar
+Films Sez 01 Ep 01
+Episode 1
+M11-2025
+2025|us|series|766add29-
+6072-4fad-927a-
+26176959d1ba|a473-
+a971-1ebb-f78b-
+b426-s|ab8a-886e-
+7145-b535-6d9c-
+v|35b1-a983-34fa-
+3119-ef19-s
+0
+0
+4416
+Disney Plus
+161647273
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Fire And Water:
+Making The Avatar
+Films Sez 01 Ep 01
+Episode 1
+Star
+Unknown
+Fire And Water:
+Making The Avatar
+Films Sez 01 Ep 01
+Episode 1
+M12-2025
+2025|us|series|766add29-
+6072-4fad-927a-
+26176959d1ba|a473-
+a971-1ebb-f78b-
+b426-s|ab8a-886e-
+7145-b535-6d9c-
+v|35b1-a983-34fa-
+3119-ef19-s
+0
+0
+5935
+Disney Plus
+161647274
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Fire And Water:
+Making The Avatar
+Films Sez 01 Ep 02
+Episode 2
+Star
+Unknown
+Fire And Water:
+Making The Avatar
+Films Sez 01 Ep 02
+Episode 2
+M11-2025
+2025|us|series|04d67e12-
+8891-4726-bbe4-
+2a4f3051da1b|b6d4-
+8ff9-7430-4d44-
+8aae-q|ab8a-886e-
+7145-b535-6d9c-
+v|35b1-a983-34fa-
+3119-ef19-s
+0
+0
+1643
+Disney Plus
+161647275
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Fire And Water:
+Making The Avatar
+Films Sez 01 Ep 02
+Episode 2
+Star
+Unknown
+Fire And Water:
+Making The Avatar
+Films Sez 01 Ep 02
+Episode 2
+M12-2025
+2025|us|series|04d67e12-
+8891-4726-bbe4-
+2a4f3051da1b|b6d4-
+8ff9-7430-4d44-
+8aae-q|ab8a-886e-
+7145-b535-6d9c-
+v|35b1-a983-34fa-
+3119-ef19-s
+0
+0
+2017
+Disney Plus
+161647276
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Fortnite | The
+Simpsons: Comic
+Con Stockholm Live
+Null
+Unknown
+Fortnite | The
+Simpsons: Comic
+Con Stockholm Live
+M11-2025
+2025|null|other|ca80cb34-
+bd8e-4d52-a9a1-
+99de13ec3aa9|null|null|null
+0
+0
+1063
+Disney Plus
+161647277
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Frankie Quinones:
+Damn That S Crazy
+Star
+Unknown
+Frankie Quinones:
+Damn That S Crazy
+M10-2025
+2025|us|movie|91a6ce13-
+2f55-40e0-a635-
+8e6ee01f5a0f|ea63-
+86e9-a58b-5c8d-
+f1fb-7|null|null
+0
+0
+381
+Disney Plus
+161647278
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Frankie Quinones:
+Damn That S Crazy
+Star
+Unknown
+Frankie Quinones:
+Damn That S Crazy
+M11-2025
+2025|us|movie|91a6ce13-
+2f55-40e0-a635-
+8e6ee01f5a0f|ea63-
+86e9-a58b-5c8d-
+f1fb-7|null|null
+0
+0
+107
+Disney Plus
+161647279
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Going To You At A
+Speed Of 493km
+Sez 01 Ep 01
+Episode 1
+Star
+Unknown
+Going To You At A
+Speed Of 493km
+Sez 01 Ep 01
+Episode 1
+M11-2025
+2022|kr|series|453627b6-
+6a89-4059-8060-
+9efedea371f9|1f06-
+eed3-bdb5-8496-
+694d-g|fb04-fc30-
+9239-6999-7717-
+a|ae8c-fb9f-ec2f-
+499a-6004-y
+0
+0
+855
+Disney Plus
+161647280
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Kevin Costner
+Presents: The First
+Christmas
+Star
+Unknown
+Kevin Costner
+Presents: The First
+Christmas
+M12-2025
+2025|us|movie|b5a7c66b-
+15c3-4426-aa62-
+548645c3a5bb|b5dd-
+34c8-f769-985c-
+ea0d-1|null|null
+0
+0
+4837
+Disney Plus
+2025|us|movie|d6559db2-
+161647281
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Kiff: Lore Of The
+Ring Light
+Disney
+Unknown
+Kiff: Lore Of The
+Ring Light
+M10-2025
+9849-4faa-83f6-
+2d8f108329fb|f9b6-
+dff5-ea75-9b84-
+a215-8|null|null
+0
+0
+381
+Disney Plus
+161647282
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Kiff: Lore Of The
+Ring Light
+Disney
+Unknown
+Kiff: Lore Of The
+Ring Light
+M11-2025
+2025|us|movie|d6559db2-
+9849-4faa-83f6-
+2d8f108329fb|f9b6-
+dff5-ea75-9b84-
+a215-8|null|null
+0
+0
+929
+Disney Plus
+161647283
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Kiff: Lore Of The
+Ring Light
+Disney
+Unknown
+Kiff: Lore Of The
+Ring Light
+M12-2025
+2025|us|movie|d6559db2-
+9849-4faa-83f6-
+2d8f108329fb|f9b6-
+dff5-ea75-9b84-
+a215-8|null|null
+0
+0
+777
+Disney Plus
+161647284
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Kiss Sixth Sense
+Sez 01 Ep 01
+Episode 1
+Star
+Unknown
+Kiss Sixth Sense
+Sez 01 Ep 01
+Episode 1
+M10-2025
+2022|kr|series|b1ab51d4-
+3917-4936-ad0d-
+ec8c9d13af7b|3f86-
+1d0c-13f2-acd0-
+6fa9-6|3493-be19-
+fee8-199c-3f98-
+5|fb4a-5103-5b1f-
+faba-01d4-q
+0
+0
+1111
+Disney Plus
+161647285
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Kiss Sixth Sense
+Sez 01 Ep 01
+Episode 1
+Star
+Unknown
+Kiss Sixth Sense
+Sez 01 Ep 01
+Episode 1
+M11-2025
+2022|kr|series|b1ab51d4-
+3917-4936-ad0d-
+ec8c9d13af7b|3f86-
+1d0c-13f2-acd0-
+6fa9-6|3493-be19-
+fee8-199c-3f98-
+5|fb4a-5103-5b1f-
+faba-01d4-q
+0
+0
+1312
+Disney Plus
+161647286
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Kiss Sixth Sense
+Sez 01 Ep 01
+Episode 1
+Star
+Unknown
+Kiss Sixth Sense
+Sez 01 Ep 01
+Episode 1
+M12-2025
+2022|kr|series|b1ab51d4-
+3917-4936-ad0d-
+ec8c9d13af7b|3f86-
+1d0c-13f2-acd0-
+6fa9-6|3493-be19-
+fee8-199c-3f98-
+5|fb4a-5103-5b1f-
+faba-01d4-q
+0
+0
+450
+Disney Plus
+161647287
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Kiss Sixth Sense
+Sez 01 Ep 02
+Episode 2
+Star
+Unknown
+Kiss Sixth Sense
+Sez 01 Ep 02
+Episode 2
+M11-2025
+2022|kr|series|59a24c47-
+cb32-4cc3-8c2f-
+cec34a3b3467|776b-
+fa9a-5304-c421-
+c8c4-x|3493-be19-
+fee8-199c-3f98-
+5|fb4a-5103-5b1f-
+faba-01d4-q
+0
+0
+924
+Disney Plus
+161647288
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Kiss Sixth Sense
+Sez 01 Ep 03
+Episode 3
+Star
+Unknown
+Kiss Sixth Sense
+Sez 01 Ep 03
+Episode 3
+M11-2025
+2022|kr|series|40465e07-
+3af0-4b50-ba4a-
+40cd48cb16f1|0ab6-
+6bea-a118-4b6f-
+4aef-v|3493-be19-
+fee8-199c-3f98-
+5|fb4a-5103-5b1f-
+faba-01d4-q
+0
+0
+855
+Disney Plus
+161647289
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Kiss Sixth Sense
+Sez 01 Ep 10
+Episode 10
+Star
+Unknown
+Kiss Sixth Sense
+Sez 01 Ep 10
+Episode 10
+M11-2025
+2022|kr|series|79f1222e-
+e220-4140-a87d-
+63148a2276fc|902e-
+164b-485b-cb7e-
+c0c3-q|3493-be19-
+fee8-199c-3f98-
+5|fb4a-5103-5b1f-
+faba-01d4-q
+0
+0
+809
+Disney Plus
+161647290
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Lake Tanganyika:
+Africa S Blue Heart
+National
+Geographic
+Unknown
+Lake Tanganyika:
+Africa S Blue Heart
+M11-2025
+2022|us|movie|1671b3cc-
+2aa9-4e50-9115-
+5378b0325738|1b6f-
+8d7f-140c-87ff-
+6474-0|null|null
+0
+0
+1260
+Disney Plus
+161647291
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Lake Tanganyika:
+Africa S Blue Heart
+National
+Geographic
+Unknown
+Lake Tanganyika:
+Africa S Blue Heart
+M12-2025
+2022|us|movie|1671b3cc-
+2aa9-4e50-9115-
+5378b0325738|1b6f-
+8d7f-140c-87ff-
+6474-0|null|null
+0
+0
+362
+Disney Plus
+161647292
+2026-267 Internet
+DisneyPlus_1 - Q4
+Lego Frozen:
+Operation Puffins
+Disney
+Unknown
+Lego Frozen:
+Operation Puffins
+M10-2025
+2025|us|movie|bd54d1d3-
+5c5a-4c7d-a755-
+5b530e460285|73c2-
+0
+0
+9978
+Disney Plus
+2025
+cbdd-6cef-4941-
+10a2-c|null|null
+161647293
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Lego Frozen:
+Operation Puffins
+Disney
+Unknown
+Lego Frozen:
+Operation Puffins
+M11-2025
+2025|us|movie|bd54d1d3-
+5c5a-4c7d-a755-
+5b530e460285|73c2-
+cbdd-6cef-4941-
+10a2-c|null|null
+0
+0
+11121
+Disney Plus
+161647294
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Lego Frozen:
+Operation Puffins
+Disney
+Unknown
+Lego Frozen:
+Operation Puffins
+M12-2025
+2025|us|movie|bd54d1d3-
+5c5a-4c7d-a755-
+5b530e460285|73c2-
+cbdd-6cef-4941-
+10a2-c|null|null
+0
+0
+3385
+Disney Plus
+161647295
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Link: Eat Love Kill
+Sez 01 Ep 01 Link
+Connection
+Star
+Unknown
+Link: Eat Love Kill
+Sez 01 Ep 01 Link -
+Connection
+M10-2025
+2022|kr|series|747908ba-
+2a9d-48ce-9e1c-
+8dbb6e79b8cb|4704-
+2496-569f-f31d-
+8b6e-b|8451-8413-
+f53e-2b47-a3b6-
+u|aaf3-dbfb-7846-
+fcd4-c83b-4
+0
+0
+810
+Disney Plus
+161647296
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Link: Eat Love Kill
+Sez 01 Ep 01 Link
+Connection
+Star
+Unknown
+Link: Eat Love Kill
+Sez 01 Ep 01 Link -
+Connection
+M11-2025
+2022|kr|series|747908ba-
+2a9d-48ce-9e1c-
+8dbb6e79b8cb|4704-
+2496-569f-f31d-
+8b6e-b|8451-8413-
+f53e-2b47-a3b6-
+u|aaf3-dbfb-7846-
+fcd4-c83b-4
+0
+0
+1050
+Disney Plus
+161647297
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Link: Eat Love Kill
+Sez 01 Ep 01 Link
+Connection
+Star
+Unknown
+Link: Eat Love Kill
+Sez 01 Ep 01 Link -
+Connection
+M12-2025
+2022|kr|series|747908ba-
+2a9d-48ce-9e1c-
+8dbb6e79b8cb|4704-
+2496-569f-f31d-
+8b6e-b|8451-8413-
+f53e-2b47-a3b6-
+u|aaf3-dbfb-7846-
+fcd4-c83b-4
+0
+0
+1312
+Disney Plus
+161647298
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Link: Eat Love Kill
+Sez 01 Ep 02 Lies
+Star
+Unknown
+Link: Eat Love Kill
+Sez 01 Ep 02 Lies
+M12-2025
+2022|kr|series|8b85de42-
+f7ae-4f09-9653-
+8959157de43d|2668-
+b12f-9fb5-2455-
+2562-k|8451-8413-
+f53e-2b47-a3b6-
+u|aaf3-dbfb-7846-
+fcd4-c83b-4
+0
+0
+799
+Disney Plus
+161647299
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Made In Korea Sez
+01 Ep 01 A
+Businessman
+Star
+Unknown
+Made In Korea Sez
+01 Ep 01 A
+Businessman
+M12-2025
+2025|kr|series|6cad9c72-
+be40-407e-9877-
+8090915e7102|42be-
+98d7-38c7-eb86-
+2c00-t|fab2-d024-
+6515-154f-c7d1-
+5|661f-2970-3d90-
+c74e-a198-9
+0
+0
+2905
+Disney Plus
+161647300
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Made In Korea Sez
+01 Ep 02 The Power
+Of The Dog
+Star
+Unknown
+Made In Korea Sez
+01 Ep 02 The Power
+Of The Dog
+M12-2025
+2025|kr|series|646e13e1-
+4702-43d6-9397-
+a53088170529|ad5f-
+dd8c-e636-6d3d-
+724a-1|fab2-d024-
+6515-154f-c7d1-
+5|661f-2970-3d90-
+c74e-a198-9
+0
+0
+1917
+Disney Plus
+161647301
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+May It Please The
+Court Sez 01 Ep 01
+Episode 1
+Star
+Unknown
+May It Please The
+Court Sez 01 Ep 01
+Episode 1
+M12-2025
+2022|kr|series|dee32b27-
+6115-4876-a57a-
+9c7a7fc4f177|cc4c-
+1c62-945c-b15e-
+397c-o|8548-2e0d-
+b30f-7f18-46ea-
+p|cfe0-ca5a-4f95-
+e657-3b0c-c
+0
+0
+844
+Disney Plus
+161647302
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Megastructures:
+Real Madrid Super
+Stadium
+National
+Geographic
+Unknown
+Megastructures:
+Real Madrid Super
+Stadium
+M10-2025
+2023|es|movie|46051555-
+9ab0-4a82-8c7d-
+3c83657559d0|a6bd-
+32a8-842c-6394-
+f104-j|null|null
+0
+0
+402
+Disney Plus
+2026-267 Internet
+Megastructures:
+National
+Megastructures:
+2023|es|movie|46051555-
+9ab0-4a82-8c7d-
+161647303
+DisneyPlus_1 - Q4
+2025
+Real Madrid Super
+Stadium
+Geographic
+Unknown
+Real Madrid Super
+Stadium
+M11-2025
+3c83657559d0|a6bd-
+32a8-842c-6394-
+f104-j|null|null
+0
+0
+428
+Disney Plus
+161647304
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Megastructures:
+Real Madrid Super
+Stadium
+National
+Geographic
+Unknown
+Megastructures:
+Real Madrid Super
+Stadium
+M12-2025
+2023|es|movie|46051555-
+9ab0-4a82-8c7d-
+3c83657559d0|a6bd-
+32a8-842c-6394-
+f104-j|null|null
+0
+0
+384
+Disney Plus
+161647305
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Michelle Obama:
+The Style The
+Power The Look A
+Conversation With
+Robin Roberts
+Star
+Unknown
+Michelle Obama:
+The Style The
+Power The Look - A
+Conversation With
+Robin Roberts
+M12-2025
+2025|us|movie|fee5d5dd-
+b03a-4c5f-b871-
+a4b4383a1d91|4c26-
+c9be-4923-1a75-
+5c77-f|null|null
+0
+0
+496
+Disney Plus
+161647306
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Miraculous World
+London: At The
+Edge Of Time
+Disney
+Unknown
+Miraculous World
+London: At The
+Edge Of Time
+M10-2025
+2024|us|movie|21f2d734-
+3f29-4430-b764-
+a858caafb05b|c965-
+8eb1-e512-a295-
+12f6-0|null|null
+0
+0
+6622
+Disney Plus
+161647307
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Miraculous World
+London: At The
+Edge Of Time
+Disney
+Unknown
+Miraculous World
+London: At The
+Edge Of Time
+M11-2025
+2024|us|movie|21f2d734-
+3f29-4430-b764-
+a858caafb05b|c965-
+8eb1-e512-a295-
+12f6-0|null|null
+0
+0
+5632
+Disney Plus
+161647308
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Miraculous World
+London: At The
+Edge Of Time
+Disney
+Unknown
+Miraculous World
+London: At The
+Edge Of Time
+M12-2025
+2024|us|movie|21f2d734-
+3f29-4430-b764-
+a858caafb05b|c965-
+8eb1-e512-a295-
+12f6-0|null|null
+0
+0
+4410
+Disney Plus
+161647309
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Pixar Popcorn Sez
+01 Ep 01 To Fitness
+And Beyond
+Pixar
+Pixar
+Pixar Popcorn Sez
+01 Ep 01 To Fitness
+And Beyond
+M10-2025
+2021|us|series|d3cd0bc8-
+b1c9-484c-a354-
+264678222ff7|296c-
+a9b7-24ec-df8b-
+b262-v|a634-d5b2-
+4a95-98fb-8633-
+f|49d3-39b7-1766-
+e718-a0ff-w
+0
+0
+1033
+Disney Plus
+161647310
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Pixar Popcorn Sez
+01 Ep 01 To Fitness
+And Beyond
+Pixar
+Pixar
+Pixar Popcorn Sez
+01 Ep 01 To Fitness
+And Beyond
+M11-2025
+2021|us|series|d3cd0bc8-
+b1c9-484c-a354-
+264678222ff7|296c-
+a9b7-24ec-df8b-
+b262-v|a634-d5b2-
+4a95-98fb-8633-
+f|49d3-39b7-1766-
+e718-a0ff-w
+0
+0
+740
+Disney Plus
+161647311
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Pixar Popcorn Sez
+01 Ep 01 To Fitness
+And Beyond
+Pixar
+Pixar
+Pixar Popcorn Sez
+01 Ep 01 To Fitness
+And Beyond
+M12-2025
+2021|us|series|d3cd0bc8-
+b1c9-484c-a354-
+264678222ff7|296c-
+a9b7-24ec-df8b-
+b262-v|a634-d5b2-
+4a95-98fb-8633-
+f|49d3-39b7-1766-
+e718-a0ff-w
+0
+0
+371
+Disney Plus
+161647312
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Raul Gardini
+Star
+Unknown
+Raul Gardini
+M12-2025
+2023|it|movie|a8c70687-
+254a-486d-981c-
+26e43fe71e1d|67ff-
+8d3f-ba1e-ef3e-
+5535-2|null|null
+0
+0
+209
+Disney Plus
+161647313
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Reasonable Doubt
+Sez 02 Ep 05 Real
+As It Gets
+Star
+Unknown
+Reasonable Doubt
+Sez 02 Ep 05 Real
+As It Gets
+M11-2025
+2024|us|series|181e64b5-
+3338-4e7c-96df-
+c13efc499722|2665-
+63bd-3bc3-0788-
+4e2d-8|4f18-1147-
+036f-4a6e-536a-
+c|db73-eedf-06cd-
+70df-bab8-z
+0
+0
+1025
+Disney Plus
+161647314
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Reasonable Doubt
+Sez 02 Ep 05 Real
+As It Gets
+Star
+Unknown
+Reasonable Doubt
+Sez 02 Ep 05 Real
+As It Gets
+M12-2025
+2024|us|series|181e64b5-
+3338-4e7c-96df-
+c13efc499722|2665-
+63bd-3bc3-0788-
+4e2d-8|4f18-1147-
+036f-4a6e-536a-
+c|db73-eedf-06cd-
+70df-bab8-z
+0
+0
+2242
+Disney Plus
+2025|tr|series|027c3976-
+5069-4913-a080-
+161647315
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Reminder Sez 01
+Ep 04 I Will Miss
+You
+Star
+Unknown
+Reminder Sez 01
+Ep 04 I Will Miss
+You
+M10-2025
+4decdfb1d1c9|e038-
+9bca-3b34-def0-
+46a2-4|c76c-a23d-
+dda2-1958-f7e8-
+d|e740-4501-4d67-
+ebd0-e5c1-x
+0
+0
+3478
+Disney Plus
+161647316
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Reminder Sez 01
+Ep 04 I Will Miss
+You
+Star
+Unknown
+Reminder Sez 01
+Ep 04 I Will Miss
+You
+M11-2025
+2025|tr|series|027c3976-
+5069-4913-a080-
+4decdfb1d1c9|e038-
+9bca-3b34-def0-
+46a2-4|c76c-a23d-
+dda2-1958-f7e8-
+d|e740-4501-4d67-
+ebd0-e5c1-x
+0
+0
+3178
+Disney Plus
+161647317
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Reminder Sez 01
+Ep 04 I Will Miss
+You
+Star
+Unknown
+Reminder Sez 01
+Ep 04 I Will Miss
+You
+M12-2025
+2025|tr|series|027c3976-
+5069-4913-a080-
+4decdfb1d1c9|e038-
+9bca-3b34-def0-
+46a2-4|c76c-a23d-
+dda2-1958-f7e8-
+d|e740-4501-4d67-
+ebd0-e5c1-x
+0
+0
+2814
+Disney Plus
+161647318
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Reminder Sez 01
+Ep 05 Trust Issues
+Star
+Unknown
+Reminder Sez 01
+Ep 05 Trust Issues
+M10-2025
+2025|tr|series|ad0dbac3-
+2248-490d-baa9-
+37ad4b1c699e|a899-
+7c22-0300-0c5c-
+314c-m|c76c-a23d-
+dda2-1958-f7e8-
+d|e740-4501-4d67-
+ebd0-e5c1-x
+0
+0
+3409
+Disney Plus
+161647319
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Reminder Sez 01
+Ep 05 Trust Issues
+Star
+Unknown
+Reminder Sez 01
+Ep 05 Trust Issues
+M11-2025
+2025|tr|series|ad0dbac3-
+2248-490d-baa9-
+37ad4b1c699e|a899-
+7c22-0300-0c5c-
+314c-m|c76c-a23d-
+dda2-1958-f7e8-
+d|e740-4501-4d67-
+ebd0-e5c1-x
+0
+0
+3140
+Disney Plus
+161647320
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Reminder Sez 01
+Ep 05 Trust Issues
+Star
+Unknown
+Reminder Sez 01
+Ep 05 Trust Issues
+M12-2025
+2025|tr|series|ad0dbac3-
+2248-490d-baa9-
+37ad4b1c699e|a899-
+7c22-0300-0c5c-
+314c-m|c76c-a23d-
+dda2-1958-f7e8-
+d|e740-4501-4d67-
+ebd0-e5c1-x
+0
+0
+2754
+Disney Plus
+161647321
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Reminder Sez 01
+Ep 06 No More
+Goodbyes
+Star
+Unknown
+Reminder Sez 01
+Ep 06 No More
+Goodbyes
+M10-2025
+2025|tr|series|61bbce8e-
+f6b6-47c4-86a9-
+b7be49a5d51a|798c-
+a414-1a40-ef48-
+9cbc-z|c76c-a23d-
+dda2-1958-f7e8-
+d|e740-4501-4d67-
+ebd0-e5c1-x
+0
+0
+3142
+Disney Plus
+161647322
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Reminder Sez 01
+Ep 06 No More
+Goodbyes
+Star
+Unknown
+Reminder Sez 01
+Ep 06 No More
+Goodbyes
+M11-2025
+2025|tr|series|61bbce8e-
+f6b6-47c4-86a9-
+b7be49a5d51a|798c-
+a414-1a40-ef48-
+9cbc-z|c76c-a23d-
+dda2-1958-f7e8-
+d|e740-4501-4d67-
+ebd0-e5c1-x
+0
+0
+2854
+Disney Plus
+161647323
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Reminder Sez 01
+Ep 06 No More
+Goodbyes
+Star
+Unknown
+Reminder Sez 01
+Ep 06 No More
+Goodbyes
+M12-2025
+2025|tr|series|61bbce8e-
+f6b6-47c4-86a9-
+b7be49a5d51a|798c-
+a414-1a40-ef48-
+9cbc-z|c76c-a23d-
+dda2-1958-f7e8-
+d|e740-4501-4d67-
+ebd0-e5c1-x
+0
+0
+2458
+Disney Plus
+161647324
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Reminder Sez 01
+Ep 07 Love Again
+Star
+Unknown
+Reminder Sez 01
+Ep 07 Love Again
+M10-2025
+2025|tr|series|babb3053-
+2aef-40ca-adbf-
+50be561f3b50|5255-
+09f5-d9f5-6e60-
+bbbc-z|c76c-a23d-
+dda2-1958-f7e8-
+d|e740-4501-4d67-
+0
+0
+3414
+Disney Plus
+ebd0-e5c1-x
+161647325
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Reminder Sez 01
+Ep 07 Love Again
+Star
+Unknown
+Reminder Sez 01
+Ep 07 Love Again
+M11-2025
+2025|tr|series|babb3053-
+2aef-40ca-adbf-
+50be561f3b50|5255-
+09f5-d9f5-6e60-
+bbbc-z|c76c-a23d-
+dda2-1958-f7e8-
+d|e740-4501-4d67-
+ebd0-e5c1-x
+0
+0
+3059
+Disney Plus
+161647326
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Reminder Sez 01
+Ep 07 Love Again
+Star
+Unknown
+Reminder Sez 01
+Ep 07 Love Again
+M12-2025
+2025|tr|series|babb3053-
+2aef-40ca-adbf-
+50be561f3b50|5255-
+09f5-d9f5-6e60-
+bbbc-z|c76c-a23d-
+dda2-1958-f7e8-
+d|e740-4501-4d67-
+ebd0-e5c1-x
+0
+0
+2634
+Disney Plus
+161647327
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Reminder Sez 01
+Ep 08 Reminder
+Star
+Unknown
+Reminder Sez 01
+Ep 08 Reminder
+M10-2025
+2025|tr|series|3f65427e-
+38fd-4723-ba7d-
+867581aa653c|7f23-
+a6b1-a6fd-9eb5-
+3ae6-q|c76c-a23d-
+dda2-1958-f7e8-
+d|e740-4501-4d67-
+ebd0-e5c1-x
+0
+0
+3383
+Disney Plus
+161647328
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Reminder Sez 01
+Ep 08 Reminder
+Star
+Unknown
+Reminder Sez 01
+Ep 08 Reminder
+M11-2025
+2025|tr|series|3f65427e-
+38fd-4723-ba7d-
+867581aa653c|7f23-
+a6b1-a6fd-9eb5-
+3ae6-q|c76c-a23d-
+dda2-1958-f7e8-
+d|e740-4501-4d67-
+ebd0-e5c1-x
+0
+0
+2877
+Disney Plus
+161647329
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Reminder Sez 01
+Ep 08 Reminder
+Star
+Unknown
+Reminder Sez 01
+Ep 08 Reminder
+M12-2025
+2025|tr|series|3f65427e-
+38fd-4723-ba7d-
+867581aa653c|7f23-
+a6b1-a6fd-9eb5-
+3ae6-q|c76c-a23d-
+dda2-1958-f7e8-
+d|e740-4501-4d67-
+ebd0-e5c1-x
+0
+0
+2541
+Disney Plus
+161647330
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Revenge Of Others
+Sez 01 Ep 01
+Episode 1
+Star
+Unknown
+Revenge Of Others
+Sez 01 Ep 01
+Episode 1
+M10-2025
+2022|kr|series|5790a921-
+2205-4c0a-985e-
+a01f8c815cd6|80f3-
+4215-e94c-87b0-
+f7cb-s|5b10-4329-
+216f-2f46-88b8-
+h|3521-e522-9463-
+c071-2850-t
+0
+0
+762
+Disney Plus
+161647331
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Revenge Of Others
+Sez 01 Ep 01
+Episode 1
+Star
+Unknown
+Revenge Of Others
+Sez 01 Ep 01
+Episode 1
+M11-2025
+2022|kr|series|5790a921-
+2205-4c0a-985e-
+a01f8c815cd6|80f3-
+4215-e94c-87b0-
+f7cb-s|5b10-4329-
+216f-2f46-88b8-
+h|3521-e522-9463-
+c071-2850-t
+0
+0
+856
+Disney Plus
+161647332
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Revenge Of Others
+Sez 01 Ep 01
+Episode 1
+Star
+Unknown
+Revenge Of Others
+Sez 01 Ep 01
+Episode 1
+M12-2025
+2022|kr|series|5790a921-
+2205-4c0a-985e-
+a01f8c815cd6|80f3-
+4215-e94c-87b0-
+f7cb-s|5b10-4329-
+216f-2f46-88b8-
+h|3521-e522-9463-
+c071-2850-t
+0
+0
+995
+Disney Plus
+161647333
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Rock & Roll Hall Of
+Fame Induction
+Ceremony 2025
+Null
+Unknown
+Rock & Roll Hall Of
+Fame Induction
+Ceremony 2025
+M11-2025
+2025|null|other|b1ca7ddd-
+a8e7-442c-8feb-
+7961b19d231a|null|null|null
+0
+0
+221
+Disney Plus
+161647334
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Seventeen: Our
+Chapter Sez 01 Ep
+01 Episode 1
+Star
+Unknown
+Seventeen: Our
+Chapter Sez 01 Ep
+01 Episode 1
+M11-2025
+2025|kr|series|531e4778-
+9301-4ba1-a179-
+0474fd574136|f27f-
+6eab-415d-f913-
+0646-2|22ac-2791-
+a5de-2a5f-d9d5-
+x|6c12-da36-0b88-
+80ba-a1cf-z
+0
+0
+340
+Disney Plus
+161647335
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Seventeen: Our
+Chapter Sez 01 Ep
+01 Episode 1
+Star
+Unknown
+Seventeen: Our
+Chapter Sez 01 Ep
+01 Episode 1
+M12-2025
+2025|kr|series|531e4778-
+9301-4ba1-a179-
+0474fd574136|f27f-
+6eab-415d-f913-
+0646-2|22ac-2791-
+a5de-2a5f-d9d5-
+x|6c12-da36-0b88-
+80ba-a1cf-z
+0
+0
+139
+Disney Plus
+161647336
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Seventeen: Our
+Chapter Sez 01 Ep
+02 Episode 2
+Star
+Unknown
+Seventeen: Our
+Chapter Sez 01 Ep
+02 Episode 2
+M11-2025
+2025|kr|series|989deb48-
+9ceb-4d4d-a777-
+57fe0d79d4e8|0593-
+210d-5c88-e5e9-
+1c8c-v|22ac-2791-
+a5de-2a5f-d9d5-
+x|6c12-da36-0b88-
+80ba-a1cf-z
+0
+0
+85
+Disney Plus
+161647337
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Soundtrack #1 Sez
+01 Ep 01 A Doll S
+Dream
+Star
+Unknown
+Soundtrack #1 Sez
+01 Ep 01 A Doll S
+Dream
+M10-2025
+2022|kr|series|dcdd717c-
+9c61-4233-bdd0-
+ce2cfb487c74|0df1-
+3064-0e66-c216-
+f76b-v|11e9-b75a-
+6c24-0239-3882-
+m|05e6-9d98-9093-
+89dd-407b-s
+0
+0
+849
+Disney Plus
+161647338
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Soundtrack #1 Sez
+01 Ep 01 A Doll S
+Dream
+Star
+Unknown
+Soundtrack #1 Sez
+01 Ep 01 A Doll S
+Dream
+M11-2025
+2022|kr|series|dcdd717c-
+9c61-4233-bdd0-
+ce2cfb487c74|0df1-
+3064-0e66-c216-
+f76b-v|11e9-b75a-
+6c24-0239-3882-
+m|05e6-9d98-9093-
+89dd-407b-s
+0
+0
+800
+Disney Plus
+161647339
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Soundtrack #1 Sez
+01 Ep 01 A Doll S
+Dream
+Star
+Unknown
+Soundtrack #1 Sez
+01 Ep 01 A Doll S
+Dream
+M12-2025
+2022|kr|series|dcdd717c-
+9c61-4233-bdd0-
+ce2cfb487c74|0df1-
+3064-0e66-c216-
+f76b-v|11e9-b75a-
+6c24-0239-3882-
+m|05e6-9d98-9093-
+89dd-407b-s
+0
+0
+899
+Disney Plus
+161647340
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Soy Luna: Live
+Concert
+Disney
+Polka
+Soy Luna: Live
+Concert
+M10-2025
+2017|ar|movie|1f535814-
+20a9-46bd-9716-
+78bbeb10dc48|3961-
+1c96-e12d-0816-
+4634-0|null|null
+0
+0
+1249
+Disney Plus
+161647341
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Soy Luna: Live
+Concert
+Disney
+Polka
+Soy Luna: Live
+Concert
+M11-2025
+2017|ar|movie|1f535814-
+20a9-46bd-9716-
+78bbeb10dc48|3961-
+1c96-e12d-0816-
+4634-0|null|null
+0
+0
+941
+Disney Plus
+161647342
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Soy Luna: Live
+Concert
+Disney
+Polka
+Soy Luna: Live
+Concert
+M12-2025
+2017|ar|movie|1f535814-
+20a9-46bd-9716-
+78bbeb10dc48|3961-
+1c96-e12d-0816-
+4634-0|null|null
+0
+0
+846
+Disney Plus
+161647343
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Spidey And His
+Amazing Friends
+Sez 04 Ep 11
+Saving Spider
+Island / A Ribbiting
+Rescue
+Marvel
+Unknown
+Spidey And His
+Amazing Friends
+Sez 04 Ep 11
+Saving Spider
+Island / A Ribbiting
+Rescue
+M11-2025
+2025|us|series|5dfc794d-
+b418-48cd-8085-
+e03a6aa418f9|d7c8-
+dc2e-4d58-1e39-
+afb4-o|e20e-a963-
+ff22-34d6-477e-
+u|9540-0439-da81-
+bbb6-83cd-m
+0
+0
+435
+Disney Plus
+161647344
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Spidey And His
+Amazing Friends
+Sez 04 Ep 11
+Saving Spider
+Island / A Ribbiting
+Rescue
+Marvel
+Unknown
+Spidey And His
+Amazing Friends
+Sez 04 Ep 11
+Saving Spider
+Island / A Ribbiting
+Rescue
+M12-2025
+2025|us|series|5dfc794d-
+b418-48cd-8085-
+e03a6aa418f9|d7c8-
+dc2e-4d58-1e39-
+afb4-o|e20e-a963-
+ff22-34d6-477e-
+u|9540-0439-da81-
+bbb6-83cd-m
+0
+0
+1969
+Disney Plus
+161647345
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Springsteen:
+Deliver Me From
+Nowhere | A
+Special Look
+Star
+Unknown
+Springsteen:
+Deliver Me From
+Nowhere | A
+Special Look
+M10-2025
+2025|us|movie|c029369f-
+392d-4205-8fdd-
+2465c663e058|176a-
+eb01-1230-dd3e-
+2d5b-z|null|null
+0
+0
+429
+Disney Plus
+161647346
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Springsteen:
+Deliver Me From
+Nowhere | A
+Special Look
+Star
+Unknown
+Springsteen:
+Deliver Me From
+Nowhere | A
+Special Look
+M11-2025
+2025|us|movie|c029369f-
+392d-4205-8fdd-
+2465c663e058|176a-
+eb01-1230-dd3e-
+2d5b-z|null|null
+0
+0
+437
+Disney Plus
+161647347
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Springsteen:
+Deliver Me From
+Nowhere | A
+Special Look
+Star
+Unknown
+Springsteen:
+Deliver Me From
+Nowhere | A
+Special Look
+M12-2025
+2025|us|movie|c029369f-
+392d-4205-8fdd-
+2465c663e058|176a-
+eb01-1230-dd3e-
+2d5b-z|null|null
+0
+0
+105
+Disney Plus
+161647348
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Taylor Swift | The
+Final Show And The
+End Of An Era |
+Trailer
+Star
+Unknown
+Taylor Swift | The
+Final Show And The
+End Of An Era |
+Trailer
+M10-2025
+2025|us|movie|7d3819a2-
+2042-4b50-ac97-
+1436c122695e|b0a4-
+27f1-303c-d432-
+ca66-s|null|null
+0
+0
+1443
+Disney Plus
+161647349
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Taylor Swift | The
+Final Show And The
+End Of An Era |
+Trailer
+Star
+Unknown
+Taylor Swift | The
+Final Show And The
+End Of An Era |
+Trailer
+M11-2025
+2025|us|movie|7d3819a2-
+2042-4b50-ac97-
+1436c122695e|b0a4-
+27f1-303c-d432-
+ca66-s|null|null
+0
+0
+158
+Disney Plus
+161647350
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Tempest Sez 01 Ep
+08 Episode 8
+Star
+Unknown
+Tempest Sez 01 Ep
+08 Episode 8
+M10-2025
+2025|kr|series|efe55150-
+925d-4f8f-b9bb-
+10c3cbaeda0f|2d83-
+a401-ba71-cb83-
+0676-3|f4f9-cfee-
+9e04-ac8c-c9f1-
+q|77dc-3b37-8242-
+f841-10c1-c
+0
+0
+4946
+Disney Plus
+161647351
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Tempest Sez 01 Ep
+08 Episode 8
+Star
+Unknown
+Tempest Sez 01 Ep
+08 Episode 8
+M11-2025
+2025|kr|series|efe55150-
+925d-4f8f-b9bb-
+10c3cbaeda0f|2d83-
+a401-ba71-cb83-
+0676-3|f4f9-cfee-
+9e04-ac8c-c9f1-
+q|77dc-3b37-8242-
+f841-10c1-c
+0
+0
+1236
+Disney Plus
+161647352
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Tempest Sez 01 Ep
+08 Episode 8
+Star
+Unknown
+Tempest Sez 01 Ep
+08 Episode 8
+M12-2025
+2025|kr|series|efe55150-
+925d-4f8f-b9bb-
+10c3cbaeda0f|2d83-
+a401-ba71-cb83-
+0676-3|f4f9-cfee-
+9e04-ac8c-c9f1-
+q|77dc-3b37-8242-
+f841-10c1-c
+0
+0
+993
+Disney Plus
+161647353
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+That One Word
+Feyenoord Sez 01
+Ep 01 Hoop
+Star
+Unknown
+That One Word -
+Feyenoord Sez 01
+Ep 01 Hoop
+M10-2025
+2021|nl|series|51ae6488-
+b2c1-4f24-8dcd-
+a2463eeac43a|06df-
+612b-6eb0-c777-
+12d8-x|daf5-d260-
+2c57-ffb4-81bb-
+0|a180-4f51-3900-
+8dd9-99bb-h
+0
+0
+138
+Disney Plus
+161647354
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Hand That
+Rocks The Cradle
+Star
+Unknown
+The Hand That
+Rocks The Cradle
+M11-2025
+2025|us|movie|75c5285d-
+deee-4ca5-b824-
+a0b46c743256|13da-
+a411-68a1-2ba7-
+67d9-g|null|null
+0
+0
+16833
+Disney Plus
+161647355
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Hand That
+Rocks The Cradle
+Star
+Unknown
+The Hand That
+Rocks The Cradle
+M12-2025
+2025|us|movie|75c5285d-
+deee-4ca5-b824-
+a0b46c743256|13da-
+a411-68a1-2ba7-
+67d9-g|null|null
+0
+0
+7384
+Disney Plus
+161647356
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Legend Of Mor
+Du
+Pixar
+Pixar
+The Legend Of Mor
+Du
+M10-2025
+2012|us|short-
+form|747f2207-
+3226-462b-869f-
+16b800c16930|2718-
+b342-4160-957f-
+3d65-5|null|null
+0
+0
+2100
+Disney Plus
+161647357
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Legend Of Mor
+Du
+Pixar
+Pixar
+The Legend Of Mor
+Du
+M11-2025
+2012|us|short-
+form|747f2207-
+3226-462b-869f-
+16b800c16930|2718-
+b342-4160-957f-
+3d65-5|null|null
+0
+0
+1700
+Disney Plus
+2012|us|short-
+161647358
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Legend Of Mor
+Du
+Pixar
+Pixar
+The Legend Of Mor
+Du
+M12-2025
+form|747f2207-
+3226-462b-869f-
+16b800c16930|2718-
+b342-4160-957f-
+3d65-5|null|null
+0
+0
+1197
+Disney Plus
+161647359
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Making Of
+Happier Than Ever:
+A Love Letter To
+Los Angeles
+Disney
+Unknown
+The Making Of
+Happier Than Ever:
+A Love Letter To
+Los Angeles
+M10-2025
+2021|us|movie|24c91d97-
+3ddc-4b2f-b2b6-
+d2eccb50eb3d|19c0-
+9900-9160-ade4-
+79f0-u|null|null
+0
+0
+451
+Disney Plus
+161647360
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Manipulated
+Sez 01 Ep 01
+Episode 1
+Star
+Unknown
+The Manipulated
+Sez 01 Ep 01
+Episode 1
+M11-2025
+2025|kr|series|27a156e0-
+9572-4e41-8901-
+bf1da2453974|5054-
+94a8-7d47-bf6c-
+50af-s|7de1-c782-
+0036-7beb-db94-
+o|336d-c895-1a5a-
+fbd0-9946-f
+0
+0
+7425
+Disney Plus
+161647361
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Manipulated
+Sez 01 Ep 01
+Episode 1
+Star
+Unknown
+The Manipulated
+Sez 01 Ep 01
+Episode 1
+M12-2025
+2025|kr|series|27a156e0-
+9572-4e41-8901-
+bf1da2453974|5054-
+94a8-7d47-bf6c-
+50af-s|7de1-c782-
+0036-7beb-db94-
+o|336d-c895-1a5a-
+fbd0-9946-f
+0
+0
+3695
+Disney Plus
+161647362
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Manipulated
+Sez 01 Ep 02
+Episode 2
+Star
+Unknown
+The Manipulated
+Sez 01 Ep 02
+Episode 2
+M11-2025
+2025|kr|series|ee6d363e-
+69bc-497b-8064-
+9a19d66e8dcf|71c5-
+82cf-22f4-ec9e-
+03e6-3|7de1-c782-
+0036-7beb-db94-
+o|336d-c895-1a5a-
+fbd0-9946-f
+0
+0
+4915
+Disney Plus
+161647363
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Manipulated
+Sez 01 Ep 02
+Episode 2
+Star
+Unknown
+The Manipulated
+Sez 01 Ep 02
+Episode 2
+M12-2025
+2025|kr|series|ee6d363e-
+69bc-497b-8064-
+9a19d66e8dcf|71c5-
+82cf-22f4-ec9e-
+03e6-3|7de1-c782-
+0036-7beb-db94-
+o|336d-c895-1a5a-
+fbd0-9946-f
+0
+0
+2352
+Disney Plus
+161647364
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Manipulated
+Sez 01 Ep 03
+Episode 3
+Star
+Unknown
+The Manipulated
+Sez 01 Ep 03
+Episode 3
+M11-2025
+2025|kr|series|9f579370-
+7dd6-4486-bf2a-
+186ea1ea5c21|a745-
+5df4-955b-322d-
+cd79-n|7de1-c782-
+0036-7beb-db94-
+o|336d-c895-1a5a-
+fbd0-9946-f
+0
+0
+5039
+Disney Plus
+161647365
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Manipulated
+Sez 01 Ep 03
+Episode 3
+Star
+Unknown
+The Manipulated
+Sez 01 Ep 03
+Episode 3
+M12-2025
+2025|kr|series|9f579370-
+7dd6-4486-bf2a-
+186ea1ea5c21|a745-
+5df4-955b-322d-
+cd79-n|7de1-c782-
+0036-7beb-db94-
+o|336d-c895-1a5a-
+fbd0-9946-f
+0
+0
+2405
+Disney Plus
+161647366
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Manipulated
+Sez 01 Ep 04
+Episode 4
+Star
+Unknown
+The Manipulated
+Sez 01 Ep 04
+Episode 4
+M11-2025
+2025|kr|series|19c4e5c0-
+4596-44bc-bd79-
+cd3b58694bd3|dd5e-
+c06b-ebfa-4e96-
+c9ee-i|7de1-c782-
+0036-7beb-db94-
+o|336d-c895-1a5a-
+fbd0-9946-f
+0
+0
+4990
+Disney Plus
+161647367
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Manipulated
+Sez 01 Ep 04
+Episode 4
+Star
+Unknown
+The Manipulated
+Sez 01 Ep 04
+Episode 4
+M12-2025
+2025|kr|series|19c4e5c0-
+4596-44bc-bd79-
+cd3b58694bd3|dd5e-
+c06b-ebfa-4e96-
+c9ee-i|7de1-c782-
+0036-7beb-db94-
+o|336d-c895-1a5a-
+fbd0-9946-f
+0
+0
+2374
+Disney Plus
+2025|kr|series|cc55649a-
+1081-4bc6-85d9-
+18ad6cdb31c9|109b-
+161647368
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Manipulated
+Sez 01 Ep 05
+Episode 5
+Star
+Unknown
+The Manipulated
+Sez 01 Ep 05
+Episode 5
+M11-2025
+9062-9b0e-372e-
+1137-t|7de1-c782-
+0036-7beb-db94-
+o|336d-c895-1a5a-
+fbd0-9946-f
+0
+0
+4745
+Disney Plus
+161647369
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Manipulated
+Sez 01 Ep 05
+Episode 5
+Star
+Unknown
+The Manipulated
+Sez 01 Ep 05
+Episode 5
+M12-2025
+2025|kr|series|cc55649a-
+1081-4bc6-85d9-
+18ad6cdb31c9|109b-
+9062-9b0e-372e-
+1137-t|7de1-c782-
+0036-7beb-db94-
+o|336d-c895-1a5a-
+fbd0-9946-f
+0
+0
+2612
+Disney Plus
+161647370
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Manipulated
+Sez 01 Ep 06
+Episode 6
+Star
+Unknown
+The Manipulated
+Sez 01 Ep 06
+Episode 6
+M11-2025
+2025|kr|series|60f6392c-
+e6e7-4b45-8439-
+914a6d526568|1271-
+460e-fe8f-b3ba-
+0d0b-p|7de1-c782-
+0036-7beb-db94-
+o|336d-c895-1a5a-
+fbd0-9946-f
+0
+0
+4530
+Disney Plus
+161647371
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Manipulated
+Sez 01 Ep 06
+Episode 6
+Star
+Unknown
+The Manipulated
+Sez 01 Ep 06
+Episode 6
+M12-2025
+2025|kr|series|60f6392c-
+e6e7-4b45-8439-
+914a6d526568|1271-
+460e-fe8f-b3ba-
+0d0b-p|7de1-c782-
+0036-7beb-db94-
+o|336d-c895-1a5a-
+fbd0-9946-f
+0
+0
+2610
+Disney Plus
+161647372
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Manipulated
+Sez 01 Ep 07
+Episode 7
+Star
+Unknown
+The Manipulated
+Sez 01 Ep 07
+Episode 7
+M11-2025
+2025|kr|series|6677b981-
+b73c-478a-971c-
+8e9b979d4a73|8513-
+5f14-e336-4f9e-
+61c0-5|7de1-c782-
+0036-7beb-db94-
+o|336d-c895-1a5a-
+fbd0-9946-f
+0
+0
+3796
+Disney Plus
+161647373
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Manipulated
+Sez 01 Ep 07
+Episode 7
+Star
+Unknown
+The Manipulated
+Sez 01 Ep 07
+Episode 7
+M12-2025
+2025|kr|series|6677b981-
+b73c-478a-971c-
+8e9b979d4a73|8513-
+5f14-e336-4f9e-
+61c0-5|7de1-c782-
+0036-7beb-db94-
+o|336d-c895-1a5a-
+fbd0-9946-f
+0
+0
+2798
+Disney Plus
+161647374
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Manipulated
+Sez 01 Ep 08
+Episode 8
+Star
+Unknown
+The Manipulated
+Sez 01 Ep 08
+Episode 8
+M11-2025
+2025|kr|series|0c593040-
+6e86-4848-9431-
+cb95e0f92172|e87f-
+6b84-7af5-df50-
+5c66-v|7de1-c782-
+0036-7beb-db94-
+o|336d-c895-1a5a-
+fbd0-9946-f
+0
+0
+3561
+Disney Plus
+161647375
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Manipulated
+Sez 01 Ep 08
+Episode 8
+Star
+Unknown
+The Manipulated
+Sez 01 Ep 08
+Episode 8
+M12-2025
+2025|kr|series|0c593040-
+6e86-4848-9431-
+cb95e0f92172|e87f-
+6b84-7af5-df50-
+5c66-v|7de1-c782-
+0036-7beb-db94-
+o|336d-c895-1a5a-
+fbd0-9946-f
+0
+0
+2734
+Disney Plus
+161647376
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Manipulated
+Sez 01 Ep 09
+Episode 9
+Star
+Unknown
+The Manipulated
+Sez 01 Ep 09
+Episode 9
+M11-2025
+2025|kr|series|aef422bb-
+5724-459e-8419-
+75accb0ce99f|d4a4-
+239f-f93a-94d7-
+4506-v|7de1-c782-
+0036-7beb-db94-
+o|336d-c895-1a5a-
+fbd0-9946-f
+0
+0
+2692
+Disney Plus
+161647377
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Manipulated
+Sez 01 Ep 09
+Episode 9
+Star
+Unknown
+The Manipulated
+Sez 01 Ep 09
+Episode 9
+M12-2025
+2025|kr|series|aef422bb-
+5724-459e-8419-
+75accb0ce99f|d4a4-
+239f-f93a-94d7-
+4506-v|7de1-c782-
+0036-7beb-db94-
+o|336d-c895-1a5a-
+fbd0-9946-f
+0
+0
+3183
+Disney Plus
+161647378
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Manipulated
+Sez 01 Ep 10
+Episode 10
+Star
+Unknown
+The Manipulated
+Sez 01 Ep 10
+Episode 10
+M11-2025
+2025|kr|series|fbcb297f-
+8bbb-4334-bc0d-
+636ed41876a6|b3ac-
+f6b2-4437-da5c-
+1eab-z|7de1-c782-
+0036-7beb-db94-
+o|336d-c895-1a5a-
+fbd0-9946-f
+0
+0
+2432
+Disney Plus
+161647379
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Manipulated
+Sez 01 Ep 10
+Episode 10
+Star
+Unknown
+The Manipulated
+Sez 01 Ep 10
+Episode 10
+M12-2025
+2025|kr|series|fbcb297f-
+8bbb-4334-bc0d-
+636ed41876a6|b3ac-
+f6b2-4437-da5c-
+1eab-z|7de1-c782-
+0036-7beb-db94-
+o|336d-c895-1a5a-
+fbd0-9946-f
+0
+0
+3329
+Disney Plus
+161647380
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Manipulated
+Sez 01 Ep 11
+Episode 11
+Star
+Unknown
+The Manipulated
+Sez 01 Ep 11
+Episode 11
+M12-2025
+2025|kr|series|2c019fb8-
+c8a2-4053-a365-
+89c2bbbaeda7|ef98-
+b46c-0162-1591-
+e4d0-m|7de1-c782-
+0036-7beb-db94-
+o|336d-c895-1a5a-
+fbd0-9946-f
+0
+0
+4751
+Disney Plus
+161647381
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Manipulated
+Sez 01 Ep 12
+Episode 12
+Star
+Unknown
+The Manipulated
+Sez 01 Ep 12
+Episode 12
+M12-2025
+2025|kr|series|232a2ee6-
+fb66-4a9a-82e6-
+dc1d1a7c215c|cd9b-
+0105-a6a8-e4bb-
+7854-n|7de1-c782-
+0036-7beb-db94-
+o|336d-c895-1a5a-
+fbd0-9946-f
+0
+0
+4452
+Disney Plus
+161647382
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Murky Stream
+Sez 01 Ep 08 Eight
+To Live Or To Die
+Star
+Unknown
+The Murky Stream
+Sez 01 Ep 08 Eight
+To Live Or To Die
+M10-2025
+2025|kr|series|9072606a-
+ee00-4f94-aabe-
+5f61d4996e53|db05-
+bc6f-a66e-f1cf-
+7ddb-y|aa2d-bd81-
+7a5b-60c8-8078-
+g|b7e3-ebb6-30b0-
+8f6b-1c56-z
+0
+0
+3092
+Disney Plus
+161647383
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Murky Stream
+Sez 01 Ep 08 Eight
+To Live Or To Die
+Star
+Unknown
+The Murky Stream
+Sez 01 Ep 08 Eight
+To Live Or To Die
+M11-2025
+2025|kr|series|9072606a-
+ee00-4f94-aabe-
+5f61d4996e53|db05-
+bc6f-a66e-f1cf-
+7ddb-y|aa2d-bd81-
+7a5b-60c8-8078-
+g|b7e3-ebb6-30b0-
+8f6b-1c56-z
+0
+0
+1593
+Disney Plus
+161647384
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Murky Stream
+Sez 01 Ep 08 Eight
+To Live Or To Die
+Star
+Unknown
+The Murky Stream
+Sez 01 Ep 08 Eight
+To Live Or To Die
+M12-2025
+2025|kr|series|9072606a-
+ee00-4f94-aabe-
+5f61d4996e53|db05-
+bc6f-a66e-f1cf-
+7ddb-y|aa2d-bd81-
+7a5b-60c8-8078-
+g|b7e3-ebb6-30b0-
+8f6b-1c56-z
+0
+0
+1074
+Disney Plus
+161647385
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Murky Stream
+Sez 01 Ep 09 Nine
+Dark River
+Star
+Unknown
+The Murky Stream
+Sez 01 Ep 09 Nine
+Dark River
+M10-2025
+2025|kr|series|aadf7023-
+0473-48f8-803d-
+c40ad645805c|50a9-
+9581-3854-2084-
+b721-h|aa2d-bd81-
+7a5b-60c8-8078-
+g|b7e3-ebb6-30b0-
+8f6b-1c56-z
+0
+0
+2957
+Disney Plus
+161647386
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Murky Stream
+Sez 01 Ep 09 Nine
+Dark River
+Star
+Unknown
+The Murky Stream
+Sez 01 Ep 09 Nine
+Dark River
+M11-2025
+2025|kr|series|aadf7023-
+0473-48f8-803d-
+c40ad645805c|50a9-
+9581-3854-2084-
+b721-h|aa2d-bd81-
+7a5b-60c8-8078-
+g|b7e3-ebb6-30b0-
+8f6b-1c56-z
+0
+0
+1582
+Disney Plus
+161647387
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Murky Stream
+Sez 01 Ep 09 Nine
+Dark River
+Star
+Unknown
+The Murky Stream
+Sez 01 Ep 09 Nine
+Dark River
+M12-2025
+2025|kr|series|aadf7023-
+0473-48f8-803d-
+c40ad645805c|50a9-
+9581-3854-2084-
+b721-h|aa2d-bd81-
+0
+0
+1088
+Disney Plus
+7a5b-60c8-8078-
+g|b7e3-ebb6-30b0-
+8f6b-1c56-z
+161647388
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Pied Piper
+Disney
+Walt Disney
+Productions
+The Pied Piper
+M10-2025
+1933|us|short-
+form|2dcdd5a9-
+4d61-491a-81ed-
+c9cbcf14f423|9e28-
+d60b-0aa7-ef68-
+ba88-t|null|null
+0
+0
+549
+Disney Plus
+161647389
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Pied Piper
+Disney
+Walt Disney
+Productions
+The Pied Piper
+M11-2025
+1933|us|short-
+form|2dcdd5a9-
+4d61-491a-81ed-
+c9cbcf14f423|9e28-
+d60b-0aa7-ef68-
+ba88-t|null|null
+0
+0
+463
+Disney Plus
+161647390
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Pied Piper
+Disney
+Walt Disney
+Productions
+The Pied Piper
+M12-2025
+1933|us|short-
+form|2dcdd5a9-
+4d61-491a-81ed-
+c9cbcf14f423|9e28-
+d60b-0aa7-ef68-
+ba88-t|null|null
+0
+0
+215
+Disney Plus
+161647391
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Roses | A
+Special Look
+Star
+Unknown
+The Roses | A
+Special Look
+M10-2025
+2025|us|movie|1f97525f-
+aed0-44b3-b4c3-
+3bf16c6f6b14|bd65-
+73a7-37d2-d594-
+0ff6-p|null|null
+0
+0
+98
+Disney Plus
+161647392
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Skeleton Dance
+Disney
+Walt Disney
+Productions
+The Skeleton Dance
+M10-2025
+1929|us|short-
+form|03ff1f7b-23c5-
+40e2-848b-
+ae97b653f2f0|7a82-
+fec7-2110-56e6-
+04f2-4|null|null
+0
+0
+1233
+Disney Plus
+161647393
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Skeleton Dance
+Disney
+Walt Disney
+Productions
+The Skeleton Dance
+M11-2025
+1929|us|short-
+form|03ff1f7b-23c5-
+40e2-848b-
+ae97b653f2f0|7a82-
+fec7-2110-56e6-
+04f2-4|null|null
+0
+0
+1039
+Disney Plus
+161647394
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+The Skeleton Dance
+Disney
+Walt Disney
+Productions
+The Skeleton Dance
+M12-2025
+1929|us|short-
+form|03ff1f7b-23c5-
+40e2-848b-
+ae97b653f2f0|7a82-
+fec7-2110-56e6-
+04f2-4|null|null
+0
+0
+706
+Disney Plus
+161647395
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wandance Sez 01
+Ep 01 Wanda S
+Dance
+Star
+Unknown
+Wandance Sez 01
+Ep 01 Wanda S
+Dance
+M10-2025
+2025|jp|series|9c548a0d-
+531a-49d5-9069-
+209b7e87c1b3|b938-
+ef28-5547-5908-
+32f7-q|9a96-3e61-
+6d93-cc7d-3b9f-
+l|6416-21ec-03aa-
+d18b-12cf-0
+0
+0
+455
+Disney Plus
+161647396
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wandance Sez 01
+Ep 01 Wanda S
+Dance
+Star
+Unknown
+Wandance Sez 01
+Ep 01 Wanda S
+Dance
+M11-2025
+2025|jp|series|9c548a0d-
+531a-49d5-9069-
+209b7e87c1b3|b938-
+ef28-5547-5908-
+32f7-q|9a96-3e61-
+6d93-cc7d-3b9f-
+l|6416-21ec-03aa-
+d18b-12cf-0
+0
+0
+476
+Disney Plus
+161647397
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wandance Sez 01
+Ep 01 Wanda S
+Dance
+Star
+Unknown
+Wandance Sez 01
+Ep 01 Wanda S
+Dance
+M12-2025
+2025|jp|series|9c548a0d-
+531a-49d5-9069-
+209b7e87c1b3|b938-
+ef28-5547-5908-
+32f7-q|9a96-3e61-
+6d93-cc7d-3b9f-
+l|6416-21ec-03aa-
+d18b-12cf-0
+0
+0
+390
+Disney Plus
+161647398
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wandance Sez 01
+Ep 02 Dance Club
+Gender Ratio
+Star
+Unknown
+Wandance Sez 01
+Ep 02 Dance Club
+Gender Ratio
+M10-2025
+2025|jp|series|88bac1f2-
+7a77-4c9e-8785-
+cb1cec51af01|1918-
+5c2f-5d08-3e9b-
+1f91-0|9a96-3e61-
+6d93-cc7d-3b9f-
+l|6416-21ec-03aa-
+d18b-12cf-0
+0
+0
+137
+Disney Plus
+161647399
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wandance Sez 01
+Ep 02 Dance Club
+Gender Ratio
+Star
+Unknown
+Wandance Sez 01
+Ep 02 Dance Club
+Gender Ratio
+M11-2025
+2025|jp|series|88bac1f2-
+7a77-4c9e-8785-
+cb1cec51af01|1918-
+5c2f-5d08-3e9b-
+1f91-0|9a96-3e61-
+6d93-cc7d-3b9f-
+l|6416-21ec-03aa-
+d18b-12cf-0
+0
+0
+202
+Disney Plus
+161647400
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wandance Sez 01
+Ep 02 Dance Club
+Gender Ratio
+Star
+Unknown
+Wandance Sez 01
+Ep 02 Dance Club
+Gender Ratio
+M12-2025
+2025|jp|series|88bac1f2-
+7a77-4c9e-8785-
+cb1cec51af01|1918-
+5c2f-5d08-3e9b-
+1f91-0|9a96-3e61-
+6d93-cc7d-3b9f-
+l|6416-21ec-03aa-
+d18b-12cf-0
+0
+0
+180
+Disney Plus
+161647401
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wandance Sez 01
+Ep 03 Audition
+Star
+Unknown
+Wandance Sez 01
+Ep 03 Audition
+M10-2025
+2025|jp|series|402612e2-
+da33-4347-a5bd-
+46659cac5af1|8d73-
+45df-2a31-d841-
+418b-5|9a96-3e61-
+6d93-cc7d-3b9f-
+l|6416-21ec-03aa-
+d18b-12cf-0
+0
+0
+89
+Disney Plus
+161647402
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wandance Sez 01
+Ep 03 Audition
+Star
+Unknown
+Wandance Sez 01
+Ep 03 Audition
+M11-2025
+2025|jp|series|402612e2-
+da33-4347-a5bd-
+46659cac5af1|8d73-
+45df-2a31-d841-
+418b-5|9a96-3e61-
+6d93-cc7d-3b9f-
+l|6416-21ec-03aa-
+d18b-12cf-0
+0
+0
+180
+Disney Plus
+161647403
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wandance Sez 01
+Ep 03 Audition
+Star
+Unknown
+Wandance Sez 01
+Ep 03 Audition
+M12-2025
+2025|jp|series|402612e2-
+da33-4347-a5bd-
+46659cac5af1|8d73-
+45df-2a31-d841-
+418b-5|9a96-3e61-
+6d93-cc7d-3b9f-
+l|6416-21ec-03aa-
+d18b-12cf-0
+0
+0
+147
+Disney Plus
+161647404
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wandance Sez 01
+Ep 04
+Choreography
+Routine
+Star
+Unknown
+Wandance Sez 01
+Ep 04
+Choreography
+Routine
+M11-2025
+2025|jp|series|ec913b76-
+54e7-4496-9474-
+20aa4f88585a|64f1-
+14ff-7e97-2f34-
+0a26-n|9a96-3e61-
+6d93-cc7d-3b9f-
+l|6416-21ec-03aa-
+d18b-12cf-0
+0
+0
+176
+Disney Plus
+161647405
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wandance Sez 01
+Ep 04
+Choreography
+Routine
+Star
+Unknown
+Wandance Sez 01
+Ep 04
+Choreography
+Routine
+M12-2025
+2025|jp|series|ec913b76-
+54e7-4496-9474-
+20aa4f88585a|64f1-
+14ff-7e97-2f34-
+0a26-n|9a96-3e61-
+6d93-cc7d-3b9f-
+l|6416-21ec-03aa-
+d18b-12cf-0
+0
+0
+120
+Disney Plus
+161647406
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wandance Sez 01
+Ep 05 Feeling
+Star
+Unknown
+Wandance Sez 01
+Ep 05 Feeling
+M11-2025
+2025|jp|series|6a8c399b-
+90f2-43bf-88d3-
+f37887951a5b|9ef8-
+21a4-0a63-19dd-
+9981-w|9a96-3e61-
+6d93-cc7d-3b9f-
+l|6416-21ec-03aa-
+d18b-12cf-0
+0
+0
+174
+Disney Plus
+161647407
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wandance Sez 01
+Ep 05 Feeling
+Star
+Unknown
+Wandance Sez 01
+Ep 05 Feeling
+M12-2025
+2025|jp|series|6a8c399b-
+90f2-43bf-88d3-
+f37887951a5b|9ef8-
+21a4-0a63-19dd-
+9981-w|9a96-3e61-
+6d93-cc7d-3b9f-
+l|6416-21ec-03aa-
+d18b-12cf-0
+0
+0
+120
+Disney Plus
+161647408
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wandance Sez 01
+Ep 06 Contest
+Star
+Unknown
+Wandance Sez 01
+Ep 06 Contest
+M11-2025
+2025|jp|series|927796ac-
+b149-47ca-acff-
+e4995455cebb|8cde-
+8dcb-d867-9bca-
+8c74-r|9a96-3e61-
+0
+0
+153
+Disney Plus
+6d93-cc7d-3b9f-
+l|6416-21ec-03aa-
+d18b-12cf-0
+161647409
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wandance Sez 01
+Ep 06 Contest
+Star
+Unknown
+Wandance Sez 01
+Ep 06 Contest
+M12-2025
+2025|jp|series|927796ac-
+b149-47ca-acff-
+e4995455cebb|8cde-
+8dcb-d867-9bca-
+8c74-r|9a96-3e61-
+6d93-cc7d-3b9f-
+l|6416-21ec-03aa-
+d18b-12cf-0
+0
+0
+119
+Disney Plus
+161647410
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wandance Sez 01
+Ep 07 Wanda S Pre
+High School Days
+Star
+Unknown
+Wandance Sez 01
+Ep 07 Wanda S Pre-
+high School Days
+M11-2025
+2025|jp|series|14d773af-
+f0ac-436b-9b0b-
+f0c99eaf944b|0169-
+9db5-5bf0-8125-
+9555-g|9a96-3e61-
+6d93-cc7d-3b9f-
+l|6416-21ec-03aa-
+d18b-12cf-0
+0
+0
+98
+Disney Plus
+161647411
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wandance Sez 01
+Ep 07 Wanda S Pre
+High School Days
+Star
+Unknown
+Wandance Sez 01
+Ep 07 Wanda S Pre-
+high School Days
+M12-2025
+2025|jp|series|14d773af-
+f0ac-436b-9b0b-
+f0c99eaf944b|0169-
+9db5-5bf0-8125-
+9555-g|9a96-3e61-
+6d93-cc7d-3b9f-
+l|6416-21ec-03aa-
+d18b-12cf-0
+0
+0
+118
+Disney Plus
+161647412
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wandance Sez 01
+Ep 08 Dance Battle
+Star
+Unknown
+Wandance Sez 01
+Ep 08 Dance Battle
+M12-2025
+2025|jp|series|a4685812-
+2cf2-4e04-9f60-
+e54dfb47afc3|9b3d-
+3478-4028-eda8-
+a2ad-x|9a96-3e61-
+6d93-cc7d-3b9f-
+l|6416-21ec-03aa-
+d18b-12cf-0
+0
+0
+140
+Disney Plus
+161647413
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wandance Sez 01
+Ep 09 The Style
+Wall
+Star
+Unknown
+Wandance Sez 01
+Ep 09 The Style
+Wall
+M12-2025
+2025|jp|series|ae27403a-
+be48-47c2-87be-
+ade9f63f827a|224a-
+0f97-d0b7-1043-
+4f8f-1|9a96-3e61-
+6d93-cc7d-3b9f-
+l|6416-21ec-03aa-
+d18b-12cf-0
+0
+0
+194
+Disney Plus
+161647414
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wandance Sez 01
+Ep 10 Prelims
+Star
+Unknown
+Wandance Sez 01
+Ep 10 Prelims
+M12-2025
+2025|jp|series|a255eca4-
+b727-4781-a301-
+20b5c0f9700b|bc4e-
+6b17-7eaa-3ddf-
+f823-j|9a96-3e61-
+6d93-cc7d-3b9f-
+l|6416-21ec-03aa-
+d18b-12cf-0
+0
+0
+157
+Disney Plus
+161647415
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wandance Sez 01
+Ep 11 Self
+Awareness
+Star
+Unknown
+Wandance Sez 01
+Ep 11 Self-
+awareness
+M12-2025
+2025|jp|series|654c1cda-
+5765-422c-9fe5-
+4674b27a105b|e98a-
+7a19-1f28-4b06-
+aa67-p|9a96-3e61-
+6d93-cc7d-3b9f-
+l|6416-21ec-03aa-
+d18b-12cf-0
+0
+0
+136
+Disney Plus
+161647416
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wandance Sez 01
+Ep 12 Wandance
+Star
+Unknown
+Wandance Sez 01
+Ep 12 Wandance
+M12-2025
+2025|jp|series|1cdf638e-
+86d8-405c-81e5-
+2ddd42f04938|82e5-
+3b4a-a69a-fead-
+e6ed-f|9a96-3e61-
+6d93-cc7d-3b9f-
+l|6416-21ec-03aa-
+d18b-12cf-0
+0
+0
+92
+Disney Plus
+161647417
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+War Of The Worlds
+Sez 02 Ep 02
+Episode Two
+Star
+Unknown
+War Of The Worlds
+Sez 02 Ep 02
+Episode Two
+M10-2025
+2021|gb|series|365a8073-
+aac3-44dd-b398-
+a0d7bd46fcdb|c4ae-
+bf4b-cec0-2c93-
+af94-e|d66c-07be-
+e0cb-6aa1-73a4-
+t|2dec-cf1e-9ab9-
+ae6b-6186-z
+0
+0
+1198
+Disney Plus
+2021|gb|series|365a8073-
+aac3-44dd-b398-
+161647418
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+War Of The Worlds
+Sez 02 Ep 02
+Episode Two
+Star
+Unknown
+War Of The Worlds
+Sez 02 Ep 02
+Episode Two
+M11-2025
+a0d7bd46fcdb|c4ae-
+bf4b-cec0-2c93-
+af94-e|d66c-07be-
+e0cb-6aa1-73a4-
+t|2dec-cf1e-9ab9-
+ae6b-6186-z
+0
+0
+1109
+Disney Plus
+161647419
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+War Of The Worlds
+Sez 02 Ep 02
+Episode Two
+Star
+Unknown
+War Of The Worlds
+Sez 02 Ep 02
+Episode Two
+M12-2025
+2021|gb|series|365a8073-
+aac3-44dd-b398-
+a0d7bd46fcdb|c4ae-
+bf4b-cec0-2c93-
+af94-e|d66c-07be-
+e0cb-6aa1-73a4-
+t|2dec-cf1e-9ab9-
+ae6b-6186-z
+0
+0
+1277
+Disney Plus
+161647420
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+War Of The Worlds
+Sez 02 Ep 05
+Episode Five
+Star
+Unknown
+War Of The Worlds
+Sez 02 Ep 05
+Episode Five
+M10-2025
+2021|gb|series|d6dc2b1a-
+f917-4a5f-a960-
+5f2797117c70|f77a-
+a6fc-b78f-965f-
+9a07-z|d66c-07be-
+e0cb-6aa1-73a4-
+t|2dec-cf1e-9ab9-
+ae6b-6186-z
+0
+0
+989
+Disney Plus
+161647421
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+War Of The Worlds
+Sez 02 Ep 05
+Episode Five
+Star
+Unknown
+War Of The Worlds
+Sez 02 Ep 05
+Episode Five
+M11-2025
+2021|gb|series|d6dc2b1a-
+f917-4a5f-a960-
+5f2797117c70|f77a-
+a6fc-b78f-965f-
+9a07-z|d66c-07be-
+e0cb-6aa1-73a4-
+t|2dec-cf1e-9ab9-
+ae6b-6186-z
+0
+0
+861
+Disney Plus
+161647422
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+War Of The Worlds
+Sez 02 Ep 05
+Episode Five
+Star
+Unknown
+War Of The Worlds
+Sez 02 Ep 05
+Episode Five
+M12-2025
+2021|gb|series|d6dc2b1a-
+f917-4a5f-a960-
+5f2797117c70|f77a-
+a6fc-b78f-965f-
+9a07-z|d66c-07be-
+e0cb-6aa1-73a4-
+t|2dec-cf1e-9ab9-
+ae6b-6186-z
+0
+0
+1049
+Disney Plus
+161647423
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+War Of The Worlds
+Sez 02 Ep 06
+Episode Six
+Star
+Unknown
+War Of The Worlds
+Sez 02 Ep 06
+Episode Six
+M10-2025
+2021|gb|series|a7a4382b-
+83c7-4eb4-a6d0-
+eb268b514652|13e2-
+70de-1162-8536-
+2736-o|d66c-07be-
+e0cb-6aa1-73a4-
+t|2dec-cf1e-9ab9-
+ae6b-6186-z
+0
+0
+943
+Disney Plus
+161647424
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+War Of The Worlds
+Sez 02 Ep 06
+Episode Six
+Star
+Unknown
+War Of The Worlds
+Sez 02 Ep 06
+Episode Six
+M11-2025
+2021|gb|series|a7a4382b-
+83c7-4eb4-a6d0-
+eb268b514652|13e2-
+70de-1162-8536-
+2736-o|d66c-07be-
+e0cb-6aa1-73a4-
+t|2dec-cf1e-9ab9-
+ae6b-6186-z
+0
+0
+827
+Disney Plus
+161647425
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+War Of The Worlds
+Sez 02 Ep 06
+Episode Six
+Star
+Unknown
+War Of The Worlds
+Sez 02 Ep 06
+Episode Six
+M12-2025
+2021|gb|series|a7a4382b-
+83c7-4eb4-a6d0-
+eb268b514652|13e2-
+70de-1162-8536-
+2736-o|d66c-07be-
+e0cb-6aa1-73a4-
+t|2dec-cf1e-9ab9-
+ae6b-6186-z
+0
+0
+1029
+Disney Plus
+161647426
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wild Crime Sez 04
+Ep 02 You Ve Got
+Your Monster
+Star
+Unknown
+Wild Crime Sez 04
+Ep 02 You Ve Got
+Your Monster
+M10-2025
+2024|us|series|999ee237-
+4a60-4bd5-88d6-
+10b98f4a956c|eca6-
+94ae-33ff-2b4b-
+3da9-5|d7d5-1c9f-
+11ba-8ba0-d494-
+p|7370-b9ec-35bf-
+0060-eb54-5
+0
+0
+128
+Disney Plus
+161647427
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wild Crime Sez 04
+Ep 02 You Ve Got
+Your Monster
+Star
+Unknown
+Wild Crime Sez 04
+Ep 02 You Ve Got
+Your Monster
+M11-2025
+2024|us|series|999ee237-
+4a60-4bd5-88d6-
+10b98f4a956c|eca6-
+94ae-33ff-2b4b-
+3da9-5|d7d5-1c9f-
+11ba-8ba0-d494-
+p|7370-b9ec-35bf-
+0060-eb54-5
+0
+0
+147
+Disney Plus
+161647428
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wild Crime Sez 04
+Ep 02 You Ve Got
+Your Monster
+Star
+Unknown
+Wild Crime Sez 04
+Ep 02 You Ve Got
+Your Monster
+M12-2025
+2024|us|series|999ee237-
+4a60-4bd5-88d6-
+10b98f4a956c|eca6-
+94ae-33ff-2b4b-
+3da9-5|d7d5-1c9f-
+11ba-8ba0-d494-
+p|7370-b9ec-35bf-
+0060-eb54-5
+0
+0
+177
+Disney Plus
+161647429
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wild Crime Sez 04
+Ep 03 Because They
+Re Mine
+Star
+Unknown
+Wild Crime Sez 04
+Ep 03 Because They
+Re Mine
+M10-2025
+2024|us|series|94106d32-
+1899-4029-bad3-
+30ff9148fa0c|bfae-
+9ce5-e510-c289-
+eca6-z|d7d5-1c9f-
+11ba-8ba0-d494-
+p|7370-b9ec-35bf-
+0060-eb54-5
+0
+0
+128
+Disney Plus
+161647430
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wild Crime Sez 04
+Ep 03 Because They
+Re Mine
+Star
+Unknown
+Wild Crime Sez 04
+Ep 03 Because They
+Re Mine
+M11-2025
+2024|us|series|94106d32-
+1899-4029-bad3-
+30ff9148fa0c|bfae-
+9ce5-e510-c289-
+eca6-z|d7d5-1c9f-
+11ba-8ba0-d494-
+p|7370-b9ec-35bf-
+0060-eb54-5
+0
+0
+119
+Disney Plus
+161647431
+2026-267 Internet
+DisneyPlus_1 - Q4
+2025
+Wild Crime Sez 04
+Ep 03 Because They
+Re Mine
+Star
+Unknown
+Wild Crime Sez 04
+Ep 03 Because They
+Re Mine
+M12-2025
+2024|us|series|94106d32-
+1899-4029-bad3-
+30ff9148fa0c|bfae-
+9ce5-e510-c289-
+eca6-z|d7d5-1c9f-
+11ba-8ba0-d494-
+p|7370-b9ec-35bf-
+0060-eb54-5
+0
+0
+169
+Disney Plus

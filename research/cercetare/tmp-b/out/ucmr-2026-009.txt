@@ -1,0 +1,869 @@
+Neidentificate 2026-009
+ID
+Distributie
+Titlu piesa
+Autor
+Interpret
+Textier
+Producator
+Emisiune
+Spatiu emisie
+Orchestra
+Minute
+Secunde
+Executii
+Post
+156779771
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Bluey Minisodes
+Sez 1 Ep 23
+Compilation #3
+Disney
+Unknown
+Bluey Minisodes
+Sez 1 Ep 23
+Compilation #3
+M4-2025
+2024 | Au |
+830ea6c8-694e-
+4b0a-8e4c-
+b2d3ead3c442 |
+0a29-d261-2d4b-
+c341-723e-i | 37c2-
+2b81-5b20-ea79-
+0a49-6 | 43a5-206b-
+c09b-b435-33c1-f |
+Series
+0
+0
+13594
+Disney Plus
+156779772
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Bluey Minisodes
+Sez 1 Ep 23
+Compilation #3
+Disney
+Unknown
+Bluey Minisodes
+Sez 1 Ep 23
+Compilation #3
+M5-2025
+2024 | Au |
+830ea6c8-694e-
+4b0a-8e4c-
+b2d3ead3c442 |
+0a29-d261-2d4b-
+c341-723e-i | 37c2-
+2b81-5b20-ea79-
+0a49-6 | 43a5-206b-
+c09b-b435-33c1-f |
+Series
+0
+0
+10751
+Disney Plus
+156779773
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Bluey Minisodes
+Sez 1 Ep 23
+Compilation #3
+Disney
+Unknown
+Bluey Minisodes
+Sez 1 Ep 23
+Compilation #3
+M6-2025
+2024 | Au |
+830ea6c8-694e-
+4b0a-8e4c-
+b2d3ead3c442 |
+0a29-d261-2d4b-
+c341-723e-i | 37c2-
+2b81-5b20-ea79-
+0a49-6 | 43a5-206b-
+c09b-b435-33c1-f |
+Series
+0
+0
+7631
+Disney Plus
+156779774
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Guardians Of The
+Galapagos
+Disney
+Unknown
+Guardians Of The
+Galapagos
+M4-2025
+2025 | Us |
+B2f1894d-1259-
+4b01-9d02-
+59d3a01bf615 |
+3530-f1fa-e3a7-
+a509-cbcd-p | Null |
+Null | Movie
+0
+0
+429
+Disney Plus
+156779775
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Guardians Of The
+Galapagos
+Disney
+Unknown
+Guardians Of The
+Galapagos
+M5-2025
+2025 | Us |
+B2f1894d-1259-
+4b01-9d02-
+59d3a01bf615 |
+3530-f1fa-e3a7-
+a509-cbcd-p | Null |
+Null | Movie
+0
+0
+304
+Disney Plus
+156779776
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Guardians Of The
+Galapagos
+Disney
+Unknown
+Guardians Of The
+Galapagos
+M6-2025
+2025 | Us |
+B2f1894d-1259-
+4b01-9d02-
+59d3a01bf615 |
+3530-f1fa-e3a7-
+a509-cbcd-p | Null |
+Null | Movie
+0
+0
+105
+Disney Plus
+156779777
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Hyper Knife Sez 1
+Ep 5 Episode 5
+Star
+Unknown
+Hyper Knife Sez 1
+Ep 5 Episode 5
+M4-2025
+2025 | Kr |
+Ab555323-a0cc-
+4fa3-8c0b-
+6eb9a4b1c148 |
+Ea9e-13eb-421a-
+2f17-1acc-h | 0b05-
+a13e-3147-4289-
+0b04-0 | E29e-9ba0-
+4d5d-8929-6fa4-9 |
+Series
+0
+0
+2167
+Disney Plus
+156779778
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Hyper Knife Sez 1
+Ep 5 Episode 5
+Star
+Unknown
+Hyper Knife Sez 1
+Ep 5 Episode 5
+M5-2025
+2025 | Kr |
+Ab555323-a0cc-
+4fa3-8c0b-
+6eb9a4b1c148 |
+Ea9e-13eb-421a-
+2f17-1acc-h | 0b05-
+a13e-3147-4289-
+0b04-0 | E29e-9ba0-
+4d5d-8929-6fa4-9 |
+Series
+0
+0
+772
+Disney Plus
+2025 | Kr |
+156779779
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Hyper Knife Sez 1
+Ep 5 Episode 5
+Star
+Unknown
+Hyper Knife Sez 1
+Ep 5 Episode 5
+M6-2025
+Ab555323-a0cc-
+4fa3-8c0b-
+6eb9a4b1c148 |
+Ea9e-13eb-421a-
+2f17-1acc-h | 0b05-
+a13e-3147-4289-
+0b04-0 | E29e-9ba0-
+4d5d-8929-6fa4-9 |
+Series
+0
+0
+567
+Disney Plus
+156779780
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Hyper Knife Sez 1
+Ep 6 Episode 6
+Star
+Unknown
+Hyper Knife Sez 1
+Ep 6 Episode 6
+M4-2025
+2025 | Kr |
+1b37fe5e-b9b7-
+4074-9e05-
+db24fd580953 |
+2698-c045-a208-
+4960-d54e-i | 0b05-
+a13e-3147-4289-
+0b04-0 | E29e-9ba0-
+4d5d-8929-6fa4-9 |
+Series
+0
+0
+1809
+Disney Plus
+156779781
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Hyper Knife Sez 1
+Ep 6 Episode 6
+Star
+Unknown
+Hyper Knife Sez 1
+Ep 6 Episode 6
+M5-2025
+2025 | Kr |
+1b37fe5e-b9b7-
+4074-9e05-
+db24fd580953 |
+2698-c045-a208-
+4960-d54e-i | 0b05-
+a13e-3147-4289-
+0b04-0 | E29e-9ba0-
+4d5d-8929-6fa4-9 |
+Series
+0
+0
+693
+Disney Plus
+156779782
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Hyper Knife Sez 1
+Ep 6 Episode 6
+Star
+Unknown
+Hyper Knife Sez 1
+Ep 6 Episode 6
+M6-2025
+2025 | Kr |
+1b37fe5e-b9b7-
+4074-9e05-
+db24fd580953 |
+2698-c045-a208-
+4960-d54e-i | 0b05-
+a13e-3147-4289-
+0b04-0 | E29e-9ba0-
+4d5d-8929-6fa4-9 |
+Series
+0
+0
+440
+Disney Plus
+156779783
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Hyper Knife Sez 1
+Ep 7 Episode 7
+Star
+Unknown
+Hyper Knife Sez 1
+Ep 7 Episode 7
+M4-2025
+2025 | Kr |
+F0cc5660-1ef0-
+4912-adc4-
+49bf9d2f2078 |
+Bbc7-8b49-8735-
+c616-4b72-1 | 0b05-
+a13e-3147-4289-
+0b04-0 | E29e-9ba0-
+4d5d-8929-6fa4-9 |
+Series
+0
+0
+1619
+Disney Plus
+156779784
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Hyper Knife Sez 1
+Ep 7 Episode 7
+Star
+Unknown
+Hyper Knife Sez 1
+Ep 7 Episode 7
+M5-2025
+2025 | Kr |
+F0cc5660-1ef0-
+4912-adc4-
+49bf9d2f2078 |
+Bbc7-8b49-8735-
+c616-4b72-1 | 0b05-
+a13e-3147-4289-
+0b04-0 | E29e-9ba0-
+4d5d-8929-6fa4-9 |
+Series
+0
+0
+736
+Disney Plus
+156779785
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Hyper Knife Sez 1
+Ep 7 Episode 7
+Star
+Unknown
+Hyper Knife Sez 1
+Ep 7 Episode 7
+M6-2025
+2025 | Kr |
+F0cc5660-1ef0-
+4912-adc4-
+49bf9d2f2078 |
+Bbc7-8b49-8735-
+c616-4b72-1 | 0b05-
+a13e-3147-4289-
+0b04-0 | E29e-9ba0-
+4d5d-8929-6fa4-9 |
+Series
+0
+0
+506
+Disney Plus
+156779786
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Hyper Knife Sez 1
+Ep 8 Episode 8
+Star
+Unknown
+Hyper Knife Sez 1
+Ep 8 Episode 8
+M4-2025
+2025 | Kr |
+9fd40217-74e3-
+4053-a97f-
+c44b63267d3b |
+Dcb8-d1d8-5555-
+ce4e-98a7-l | 0b05-
+a13e-3147-4289-
+0b04-0 | E29e-9ba0-
+4d5d-8929-6fa4-9 |
+Series
+0
+0
+1485
+Disney Plus
+156779787
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Hyper Knife Sez 1
+Ep 8 Episode 8
+Star
+Unknown
+Hyper Knife Sez 1
+Ep 8 Episode 8
+M5-2025
+2025 | Kr |
+9fd40217-74e3-
+4053-a97f-
+c44b63267d3b |
+Dcb8-d1d8-5555-
+ce4e-98a7-l | 0b05-
+a13e-3147-4289-
+0b04-0 | E29e-9ba0-
+4d5d-8929-6fa4-9 |
+Series
+0
+0
+760
+Disney Plus
+156779788
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Hyper Knife Sez 1
+Ep 8 Episode 8
+Star
+Unknown
+Hyper Knife Sez 1
+Ep 8 Episode 8
+M6-2025
+2025 | Kr |
+9fd40217-74e3-
+4053-a97f-
+c44b63267d3b |
+Dcb8-d1d8-5555-
+ce4e-98a7-l | 0b05-
+a13e-3147-4289-
+0b04-0 | E29e-9ba0-
+4d5d-8929-6fa4-9 |
+Series
+0
+0
+507
+Disney Plus
+156779789
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Miraculous World
+London: At The
+Edge Of Time
+Disney
+Unknown
+Miraculous World
+London: At The
+Edge Of Time
+M4-2025
+2024 | Us |
+21f2d734-3f29-
+4430-b764-
+a858caafb05b |
+C965-8eb1-e512-
+a295-12f6-0 | Null |
+Null | Movie
+0
+0
+11780
+Disney Plus
+156779790
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Miraculous World
+London: At The
+Edge Of Time
+Disney
+Unknown
+Miraculous World
+London: At The
+Edge Of Time
+M5-2025
+2024 | Us |
+21f2d734-3f29-
+4430-b764-
+a858caafb05b |
+C965-8eb1-e512-
+a295-12f6-0 | Null |
+Null | Movie
+0
+0
+10337
+Disney Plus
+156779791
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Miraculous World
+London: At The
+Edge Of Time
+Disney
+Unknown
+Miraculous World
+London: At The
+Edge Of Time
+M6-2025
+2024 | Us |
+21f2d734-3f29-
+4430-b764-
+a858caafb05b |
+C965-8eb1-e512-
+a295-12f6-0 | Null |
+Null | Movie
+0
+0
+10133
+Disney Plus
+156779792
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Reminder Sez 1 Ep
+4 I Will Miss You
+Star
+Unknown
+Reminder Sez 1 Ep
+4 I Will Miss You
+M6-2025
+2025 | Tr |
+027c3976-5069-
+4913-a080-
+4decdfb1d1c9 |
+E038-9bca-3b34-
+def0-46a2-4 | C76c-
+a23d-dda2-1958-
+f7e8-d | E740-4501-
+4d67-ebd0-e5c1-x |
+Series
+0
+0
+7658
+Disney Plus
+156779793
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Rescue Squad
+Mater
+Disney
+Unknown
+Rescue Squad
+Mater
+M4-2025
+2024 | Null |
+44959101-c6ba-
+49a6-9b81-
+3ef0b814615f | Null
+| Null | Null | Movie
+0
+0
+5899
+Disney Plus
+156779794
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Rescue Squad
+Mater
+Disney
+Unknown
+Rescue Squad
+Mater
+M5-2025
+2024 | Null |
+44959101-c6ba-
+49a6-9b81-
+3ef0b814615f | Null
+| Null | Null | Movie
+0
+0
+1123
+Disney Plus
+156779795
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Suspicious Minds
+Sez 1 Ep 1 The
+Santa Ã​gueda Tiara
+Star
+Unknown
+Suspicious Minds
+Sez 1 Ep 1 The
+Santa Ã​gueda Tiara
+M6-2025
+2025 | Es |
+Face3042-5adc-
+459a-9063-
+80373d4175b2 |
+0a1f-93d7-0b18-
+684a-01db-x | A3c7-
+7a45-6fa2-8a3f-
+4389-b | 104e-5111-
+1c82-f684-8fdf-7 |
+Series
+0
+0
+11492
+Disney Plus
+156779796
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Suspicious Minds
+Sez 1 Ep 2 Will You
+Join Our Gang?
+Star
+Unknown
+Suspicious Minds
+Sez 1 Ep 2 Will You
+Join Our Gang?
+M6-2025
+2025 | Es |
+8506f88c-6e5b-
+4adf-84da-
+6dca6cfaa6b7 |
+B0f8-45ae-703a-
+842d-0ad4-x | A3c7-
+7a45-6fa2-8a3f-
+0
+0
+6491
+Disney Plus
+4389-b | 104e-5111-
+1c82-f684-8fdf-7 |
+Series
+156779797
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Suspicious Minds
+Sez 1 Ep 3 The
+Fingerprint
+Star
+Unknown
+Suspicious Minds
+Sez 1 Ep 3 The
+Fingerprint
+M6-2025
+2025 | Es |
+67fd2031-ab25-
+4e84-978b-
+fee6cefc506b |
+Ef6d-31f0-ac8d-
+3d00-1303-s | A3c7-
+7a45-6fa2-8a3f-
+4389-b | 104e-5111-
+1c82-f684-8fdf-7 |
+Series
+0
+0
+5159
+Disney Plus
+156779798
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Suspicious Minds
+Sez 1 Ep 4 You And
+Me Let S Go To The
+Party
+Star
+Unknown
+Suspicious Minds
+Sez 1 Ep 4 You And
+Me Let S Go To The
+Party
+M6-2025
+2025 | Es |
+9ed53c5b-0384-
+43d6-a734-
+738fee53f77d |
+78d8-0f26-c6ee-
+b595-521b-k | A3c7-
+7a45-6fa2-8a3f-
+4389-b | 104e-5111-
+1c82-f684-8fdf-7 |
+Series
+0
+0
+4255
+Disney Plus
+156779799
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Suspicious Minds
+Sez 1 Ep 5 Until
+Death Do Us Part
+Star
+Unknown
+Suspicious Minds
+Sez 1 Ep 5 Until
+Death Do Us Part
+M6-2025
+2025 | Es |
+B349335a-f550-
+4853-8a7d-
+4bca03a9ee65 |
+Ad3b-5cea-a83a-
+4e45-46c8-g | A3c7-
+7a45-6fa2-8a3f-
+4389-b | 104e-5111-
+1c82-f684-8fdf-7 |
+Series
+0
+0
+3330
+Disney Plus
+156779800
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Suspicious Minds
+Sez 1 Ep 6 D-day
+Star
+Unknown
+Suspicious Minds
+Sez 1 Ep 6 D-day
+M6-2025
+2025 | Es |
+08982130-ce84-
+4fb7-8709-
+43d80f6fcf2a |
+Fa06-493c-0ff7-
+cf84-42dc-g | A3c7-
+7a45-6fa2-8a3f-
+4389-b | 104e-5111-
+1c82-f684-8fdf-7 |
+Series
+0
+0
+2896
+Disney Plus
+156779801
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Tucci In Italy Sez 1
+Ep 4 Abruzzo
+National
+Geographic
+Unknown
+Tucci In Italy Sez 1
+Ep 4 Abruzzo
+M5-2025
+2025 | Us |
+6bee03cd-d8f2-
+4126-b993-
+7560bbefcf4e |
+Abe6-48ef-254b-
+aa86-450f-1 | 7f81-
+6f78-ef79-96a3-
+ff20-w | A6b8-1a10-
+7154-703d-637c-x |
+Series
+0
+0
+3635
+Disney Plus
+156779802
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Tucci In Italy Sez 1
+Ep 4 Abruzzo
+National
+Geographic
+Unknown
+Tucci In Italy Sez 1
+Ep 4 Abruzzo
+M6-2025
+2025 | Us |
+6bee03cd-d8f2-
+4126-b993-
+7560bbefcf4e |
+Abe6-48ef-254b-
+aa86-450f-1 | 7f81-
+6f78-ef79-96a3-
+ff20-w | A6b8-1a10-
+7154-703d-637c-x |
+Series
+0
+0
+2313
+Disney Plus
+156779803
+2026-009 Internet
+DisneyPlus - Q2
+2025
+Welcome To
+Wrexham Sez 4 Ep
+3 Disney Fc
+Star
+Unknown
+Welcome To
+Wrexham Sez 4 Ep
+3 Disney Fc
+M6-2025
+2025 | Us |
+3c433599-36db-
+469e-8c45-
+16fb263ae2a6 |
+64f6-fb1f-46b2-
+dd39-bba9-c | E4cf-
+91e4-51f8-9196-
+e838-s | 194b-8bbb-
+4d38-ebed-87d0-a |
+Series
+0
+0
+2824
+Disney Plus
+2026-009 Internet
+Welcome To
+Wrexham Sez 4 Ep
+Welcome To
+Wrexham Sez 4 Ep
+2025 | Us |
+D96e1dbd-a912-
+4e03-8d64-
+7d9d61f2ef3f |
+1bd5-7c76-f028-
+156779804
+DisneyPlus - Q2
+2025
+5 Anythingâ€™s
+Possible
+Star
+Unknown
+5 Anythingâ€™s
+Possible
+M6-2025
+919b-c32c-y | E4cf-
+91e4-51f8-9196-
+e838-s | 194b-8bbb-
+4d38-ebed-87d0-a |
+Series
+0
+0
+2116
+Disney Plus

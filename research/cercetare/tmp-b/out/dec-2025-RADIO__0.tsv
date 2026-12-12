@@ -1,0 +1,584 @@
+1	TitluPiesa	ArtistP	MinDifuz	SecDifuz
+2	1	Farainfo | Farainfo	317	2552
+3	1	Farainfo | Farainfo	309	2587
+4	1 2 BED MATINAL 2025	Farainfo | Farainfo	1461	73221
+5	1 2 BED MATINAL 2025	Farainfo | Farainfo	312	16467
+6	1 3 SHOTGUN MATINAL 2025	Farainfo | Farainfo	0	12
+7	1 Jingle	Farainfo | Farainfo	0	2579
+8	1 Jingle	Farainfo | Farainfo	0	2443
+9	1 Jingle 2023	Farainfo | Farainfo	0	3394
+10	1 Jingle 2023	Farainfo | Farainfo	0	3671
+11	1 Jurnal FM	Farainfo | Farainfo	0	81
+12	1 Jurnal FM	Farainfo | Farainfo	0	83
+13	1 Jurnal FM Sweeper	Farainfo | Farainfo	0	88
+14	1 Jurnal FM Sweeper	Farainfo | Farainfo	0	86
+15	10	Farainfo | Farainfo	89	777
+16	10	Farainfo | Farainfo	81	737
+17	10 JFM Un singur nume	Farainfo | Farainfo	0	516
+18	10 JFM Un singur nume	Farainfo | Farainfo	0	516
+19	10 Jingle	Farainfo | Farainfo	0	9
+20	10 Jingle	Farainfo | Farainfo	0	24
+21	10 Jingle 2023	Farainfo | Farainfo	0	3820
+22	10 Jingle 2023	Farainfo | Farainfo	0	3962
+23	11	Farainfo | Farainfo	261	2093
+24	11	Farainfo | Farainfo	119	1100
+25	11 Jingle	Farainfo | Farainfo	0	1974
+26	11 Jingle	Farainfo | Farainfo	0	1995
+27	11 Totul incepe cu JFM	Farainfo | Farainfo	0	522
+28	11 Totul incepe cu JFM	Farainfo | Farainfo	0	516
+29	12	Farainfo | Farainfo	311	2848
+30	12	Farainfo | Farainfo	301	2743
+31	12 Tu ne inspiri JFM	Farainfo | Farainfo	0	704
+32	12 Tu ne inspiri JFM	Farainfo | Farainfo	0	704
+33	13	Farainfo | Farainfo	303	2927
+34	13	Farainfo | Farainfo	301	2755
+35	13 JFM Te readuce la esenta	Farainfo | Farainfo	0	602
+36	13 JFM Te readuce la esenta	Farainfo | Farainfo	0	588
+37	13 Jingle	Farainfo | Farainfo	0	1439
+38	13 Jingle	Farainfo | Farainfo	0	1341
+39	14	Farainfo | Farainfo	294	2645
+40	14	Farainfo | Farainfo	293	3051
+41	14 JFM Tot ce merita	Farainfo | Farainfo	0	360
+42	14 JFM Tot ce merita	Farainfo | Farainfo	0	368
+43	15	Farainfo | Farainfo	297	2867
+44	15	Farainfo | Farainfo	293	2843
+45	15 JFM Creat sa te inspire	Farainfo | Farainfo	0	264
+46	15 JFM Creat sa te inspire	Farainfo | Farainfo	0	249
+47	15 Jingle	Farainfo | Farainfo	0	3403
+48	15 Jingle	Farainfo | Farainfo	0	3744
+49	16	Farainfo | Farainfo	307	2473
+50	16	Farainfo | Farainfo	307	2576
+51	17	Farainfo | Farainfo	308	2410
+52	17	Farainfo | Farainfo	301	2442
+53	17 Jingle V2	Farainfo | Farainfo	0	1913
+54	17 Jingle V2	Farainfo | Farainfo	0	2022
+55	18	Farainfo | Farainfo	314	2703
+56	18	Farainfo | Farainfo	315	2623
+57	18 Jingle	Farainfo | Farainfo	0	3683
+58	18 Jingle	Farainfo | Farainfo	0	4089
+59	19	Farainfo | Farainfo	317	2635
+60	19	Farainfo | Farainfo	307	2627
+61	2	Farainfo | Farainfo	313	2618
+62	2	Farainfo | Farainfo	304	2667
+63	2 2 BED MIDDAY 2025	Farainfo | Farainfo	907	22728
+64	2 Jingle	Farainfo | Farainfo	0	3666
+65	2 Jingle	Farainfo | Farainfo	0	3864
+66	2 Jingle 2023	Farainfo | Farainfo	0	2702
+67	2 Jingle 2023	Farainfo | Farainfo	0	2968
+68	2 Jurnal FM Sweeper	Farainfo | Farainfo	0	92
+69	2 Jurnal FM Sweeper	Farainfo | Farainfo	0	91
+70	20	Farainfo | Farainfo	311	2876
+71	20	Farainfo | Farainfo	304	2641
+72	20 Jingle V2	Farainfo | Farainfo	0	2504
+73	20 Jingle V2	Farainfo | Farainfo	0	2573
+74	21	Farainfo | Farainfo	296	3043
+75	21	Farainfo | Farainfo	285	2850
+76	21 Jingle JFM	Farainfo | Farainfo	0	3835
+77	21 Jingle JFM	Farainfo | Farainfo	0	4104
+78	22	Farainfo | Farainfo	297	2931
+79	22	Farainfo | Farainfo	291	2647
+80	22 Jingle JFM	Farainfo | Farainfo	0	3969
+81	22 Jingle JFM	Farainfo | Farainfo	0	4564
+82	23	Farainfo | Farainfo	289	2472
+83	23	Farainfo | Farainfo	282	2722
+84	23 Jingle JFM	Farainfo | Farainfo	0	5674
+85	23 Jingle JFM	Farainfo | Farainfo	0	5967
+86	24	Farainfo | Farainfo	292	2463
+87	24	Farainfo | Farainfo	285	2632
+88	25 Jingle 2022	Farainfo | Farainfo	0	4620
+89	25 Jingle 2022	Farainfo | Farainfo	0	4658
+90	26 Jingle 2022	Farainfo | Farainfo	0	4451
+91	26 Jingle 2022	Farainfo | Farainfo	0	4383
+92	27 Jingle 2022	Farainfo | Farainfo	0	4641
+93	27 Jingle 2022	Farainfo | Farainfo	0	4777
+94	28 Jingle 2022	Farainfo | Farainfo	0	5141
+95	28 Jingle 2022	Farainfo | Farainfo	0	5073
+96	29 Jingle 2022	Farainfo | Farainfo	0	2981
+97	29 Jingle 2022	Farainfo | Farainfo	0	3120
+98	3	Farainfo | Farainfo	311	2920
+99	3	Farainfo | Farainfo	299	2559
+100	3 2 BED DRIVE 2025	Farainfo | Farainfo	871	41168
+101	3 2 BED DRIVE 2025	Farainfo | Farainfo	163	6875
+102	3 Jingle 2023	Farainfo | Farainfo	0	1862
+103	3 Jingle 2023	Farainfo | Farainfo	0	1953
+104	3 Jingle V1	Farainfo | Farainfo	0	4395
+105	3 Jingle V1	Farainfo | Farainfo	0	4590
+106	3 Jingle V2	Farainfo | Farainfo	0	80
+107	3 Jingle V2	Farainfo | Farainfo	0	96
+108	3 Jurnal FM Sweeper	Farainfo | Farainfo	0	91
+109	3 Jurnal FM Sweeper	Farainfo | Farainfo	0	85
+110	4	Farainfo | Farainfo	300	2887
+111	4	Farainfo | Farainfo	282	2841
+112	4 Jingle	Farainfo | Farainfo	0	5033
+113	4 Jingle	Farainfo | Farainfo	0	4938
+114	4 Jingle 2023	Farainfo | Farainfo	0	2550
+115	4 Jingle 2023	Farainfo | Farainfo	0	3030
+116	45676	Farainfo | Farainfo	20	320
+117	5	Farainfo | Farainfo	296	2739
+118	5	Farainfo | Farainfo	280	2687
+119	5 2 BED Weekend 2022	Farainfo | Farainfo	2	106
+120	5 2 BED Weekend 2022	Farainfo | Farainfo	258	14252
+121	5 Jingle	Farainfo | Farainfo	0	4324
+122	5 Jingle	Farainfo | Farainfo	0	4643
+123	5 Jingle 2023	Farainfo | Farainfo	0	1215
+124	5 Jingle 2023	Farainfo | Farainfo	0	1314
+125	5 Jurnal FM Short	Farainfo | Farainfo	0	1082
+126	5 Jurnal FM Short	Farainfo | Farainfo	0	1116
+127	6	Farainfo | Farainfo	290	2580
+128	6	Farainfo | Farainfo	281	2694
+129	6 2 BED WEEKEND ZI 2025	Farainfo | Farainfo	769	36981
+130	6 2 BED WEEKEND ZI 2025	Farainfo | Farainfo	206	6593
+131	6 Jingle	Farainfo | Farainfo	0	4045
+132	6 Jingle	Farainfo | Farainfo	0	4201
+133	6 Jingle 2023	Farainfo | Farainfo	0	3006
+134	6 Jingle 2023	Farainfo | Farainfo	0	3161
+135	6 Jurnal FM Short	Farainfo | Farainfo	0	1347
+136	6 Jurnal FM Short	Farainfo | Farainfo	0	1362
+137	7	Farainfo | Farainfo	302	2365
+138	7	Farainfo | Farainfo	281	2481
+139	7 Jingle	Farainfo | Farainfo	0	5036
+140	7 Jingle	Farainfo | Farainfo	0	5388
+141	7 Jingle 2023	Farainfo | Farainfo	0	2881
+142	7 Jingle 2023	Farainfo | Farainfo	0	3058
+143	8	Farainfo | Farainfo	88	612
+144	8	Farainfo | Farainfo	79	774
+145	8 Jingle	Farainfo | Farainfo	0	75
+146	8 Jingle	Farainfo | Farainfo	0	64
+147	8 Jingle 2023	Farainfo | Farainfo	0	2578
+148	8 Jingle 2023	Farainfo | Farainfo	0	2770
+149	9	Farainfo | Farainfo	85	750
+150	9	Farainfo | Farainfo	80	745
+151	9 Jingle	Farainfo | Farainfo	0	2845
+152	9 Jingle	Farainfo | Farainfo	0	2794
+153	9 Jingle 2023	Farainfo | Farainfo	0	1834
+154	9 Jingle 2023	Farainfo | Farainfo	0	2012
+155	A zold a bibor es a fekete	Farainfo | Farainfo	8	6
+156	Adj helyet	Farainfo | Farainfo	6	40
+157	Adj helyet 1	Farainfo | Farainfo	6	40
+158	Afrika	Farainfo | Farainfo	8	36
+159	Aj lav ju	Farainfo | Farainfo	3	27
+160	Alomtanc	Farainfo | Farainfo	3	31
+161	As	Farainfo | Farainfo	4	25
+162	Az legy aki vagy 1	Farainfo | Farainfo	4	51
+163	Bad 2012 Remaster	Farainfo | Farainfo	8	10
+164	Because the Night 1	Farainfo | Farainfo	6	18
+165	BED WEEKEND ZI 2025	Farainfo | Farainfo	50	2466
+166	Believe	Farainfo | Farainfo	18	315
+167	Cat 1 01	Farainfo | Farainfo	1	0
+168	Cat 1 02	Farainfo | Farainfo	0	55
+169	Cat 1 03	Farainfo | Farainfo	0	59
+170	Cat 1 04	Farainfo | Farainfo	0	33
+171	Cat 1 05	Farainfo | Farainfo	1	5
+172	Cat 1 06	Farainfo | Farainfo	0	14
+173	Cat 2 01	Farainfo | Farainfo	0	32
+174	Cat 2 02	Farainfo | Farainfo	1	45
+175	Cat 2 03	Farainfo | Farainfo	0	48
+176	Cat 2 04	Farainfo | Farainfo	0	50
+177	Cat 2 05	Farainfo | Farainfo	1	33
+178	Cat 2 06	Farainfo | Farainfo	1	4
+179	Cat 3 01	Farainfo | Farainfo	0	50
+180	Cat 3 02	Farainfo | Farainfo	1	11
+181	Cat 3 03	Farainfo | Farainfo	1	3
+182	Cat 3 04	Farainfo | Farainfo	0	42
+183	Cat 3 05	Farainfo | Farainfo	1	15
+184	Cat 3 06	Farainfo | Farainfo	1	4
+185	Cat 4 01	Farainfo | Farainfo	0	59
+186	Cat 4 02	Farainfo | Farainfo	0	57
+187	Cat 4 03	Farainfo | Farainfo	0	46
+188	Cat 4 04	Farainfo | Farainfo	0	53
+189	Cat 4 05	Farainfo | Farainfo	0	46
+190	Cat 4 06	Farainfo | Farainfo	1	12
+191	Csillag vagy nekem	Farainfo | Farainfo	6	74
+192	Cum ma ai tu	Farainfo | Farainfo	16	464
+193	Dancing with Tears in My Eyes	Farainfo | Farainfo	3	53
+194	DEPRESSED	Farainfo | Farainfo	18	117
+195	desmaquillada	Farainfo | Farainfo	26	91
+196	download 1	Farainfo | Farainfo	9	156
+197	download 3	Farainfo | Farainfo	18	294
+198	Dreams	Farainfo | Farainfo	4	9
+199	Edesen keseru	Farainfo | Farainfo	18	48
+200	Egy bolond szazat csinal	Farainfo | Farainfo	6	96
+201	Egy elfelejtett szo	Farainfo | Farainfo	3	51
+202	Elena JW 01 1	Farainfo | Farainfo	0	417
+203	Elena JW 01 1	Farainfo | Farainfo	0	376
+204	Elena JW 01 2	Farainfo | Farainfo	13	288
+205	Elena JW 01 2	Farainfo | Farainfo	12	254
+206	Elena JW 01 3	Farainfo | Farainfo	9	435
+207	Elena JW 01 3	Farainfo | Farainfo	13	308
+208	Elena JW 01 4	Farainfo | Farainfo	13	253
+209	Elena JW 01 4	Farainfo | Farainfo	11	411
+210	Elena JW 01 5	Farainfo | Farainfo	12	252
+211	Elena JW 01 5	Farainfo | Farainfo	13	329
+212	Elena JW 02 1	Farainfo | Farainfo	11	254
+213	Elena JW 02 1	Farainfo | Farainfo	12	423
+214	Elena JW 02 2	Farainfo | Farainfo	12	333
+215	Elena JW 02 2	Farainfo | Farainfo	11	376
+216	Elena JW 02 3	Farainfo | Farainfo	13	214
+217	Elena JW 02 3	Farainfo | Farainfo	12	319
+218	Elena JW 02 4	Farainfo | Farainfo	9	396
+219	Elena JW 02 4	Farainfo | Farainfo	11	406
+220	Elena JW 02 5	Farainfo | Farainfo	12	354
+221	Elena JW 02 5	Farainfo | Farainfo	9	381
+222	Elena JW 03 1	Farainfo | Farainfo	10	324
+223	Elena JW 03 1	Farainfo | Farainfo	10	297
+224	Elena JW 03 2	Farainfo | Farainfo	12	326
+225	Elena JW 03 2	Farainfo | Farainfo	13	379
+226	Elena JW 03 3	Farainfo | Farainfo	13	317
+227	Elena JW 03 3	Farainfo | Farainfo	13	364
+228	Elena JW 03 4	Farainfo | Farainfo	13	275
+229	Elena JW 03 4	Farainfo | Farainfo	13	417
+230	Elena JW 03 5	Farainfo | Farainfo	12	384
+231	Elena JW 03 5	Farainfo | Farainfo	10	441
+232	Elena JW 04 1	Farainfo | Farainfo	12	294
+233	Elena JW 04 1	Farainfo | Farainfo	14	324
+234	Elena JW 04 2	Farainfo | Farainfo	13	295
+235	Elena JW 04 2	Farainfo | Farainfo	12	334
+236	Elena JW 04 3	Farainfo | Farainfo	10	446
+237	Elena JW 04 3	Farainfo | Farainfo	11	426
+238	Elena JW 04 4	Farainfo | Farainfo	11	290
+239	Elena JW 04 4	Farainfo | Farainfo	13	424
+240	Elena JW 04 5	Farainfo | Farainfo	1	413
+241	Elena JW 04 5	Farainfo | Farainfo	0	431
+242	Est ce que tu m aimes	Farainfo | Farainfo	27	468
+243	Europa	Farainfo | Farainfo	4	18
+244	Everytime We Touch	Farainfo | Farainfo	6	26
+245	ez a szerelem faj nekem is	Farainfo | Farainfo	15	40
+246	Freedom	Farainfo | Farainfo	6	17
+247	Generic De la 6 cu Ciprian	Farainfo | Farainfo	0	21
+248	Gold 2003 Remaster	Farainfo | Farainfo	4	35
+249	Ha Az Eletben	Farainfo | Farainfo	3	16
+250	Hadadi	Farainfo | Farainfo	6	78
+251	Hadadi 1	Farainfo | Farainfo	6	78
+252	Hajnal 1	Farainfo | Farainfo	18	156
+253	Hast du kurz Zeit	Farainfo | Farainfo	14	70
+254	Heat	Farainfo | Farainfo	16	400
+255	Hey Ya	Farainfo | Farainfo	3	41
+256	Hid a folyot	Farainfo | Farainfo	6	36
+257	HitMix 100	Farainfo | Farainfo	0	18
+258	HitMix 100	Farainfo | Farainfo	0	71
+259	HitMix 2023 1	Farainfo | Farainfo	0	1023
+260	HitMix 2023 1	Farainfo | Farainfo	0	1051
+261	HitMix 2023 10	Farainfo | Farainfo	0	1134
+262	HitMix 2023 10	Farainfo | Farainfo	0	1137
+263	HitMix 2023 11	Farainfo | Farainfo	41	844
+264	HitMix 2023 11	Farainfo | Farainfo	39	797
+265	HitMix 2023 12	Farainfo | Farainfo	42	1109
+266	HitMix 2023 12	Farainfo | Farainfo	42	1098
+267	HitMix 2023 13	Farainfo | Farainfo	0	697
+268	HitMix 2023 13	Farainfo | Farainfo	0	720
+269	HitMix 2023 14	Farainfo | Farainfo	0	3578
+270	HitMix 2023 14	Farainfo | Farainfo	0	3391
+271	HitMix 2023 15	Farainfo | Farainfo	0	1658
+272	HitMix 2023 15	Farainfo | Farainfo	0	1817
+273	HitMix 2023 16	Farainfo | Farainfo	41	284
+274	HitMix 2023 16	Farainfo | Farainfo	48	180
+275	HitMix 2023 17	Farainfo | Farainfo	0	601
+276	HitMix 2023 17	Farainfo | Farainfo	0	553
+277	HitMix 2023 18	Farainfo | Farainfo	0	862
+278	HitMix 2023 18	Farainfo | Farainfo	0	883
+279	HitMix 2023 19	Farainfo | Farainfo	0	812
+280	HitMix 2023 19	Farainfo | Farainfo	0	776
+281	HitMix 2023 2	Farainfo | Farainfo	0	559
+282	HitMix 2023 2	Farainfo | Farainfo	0	545
+283	HitMix 2023 20	Farainfo | Farainfo	0	3632
+284	HitMix 2023 20	Farainfo | Farainfo	0	3404
+285	HitMix 2023 3	Farainfo | Farainfo	0	574
+286	HitMix 2023 3	Farainfo | Farainfo	0	646
+287	HitMix 2023 4	Farainfo | Farainfo	0	767
+288	HitMix 2023 4	Farainfo | Farainfo	0	731
+289	HitMix 2023 5	Farainfo | Farainfo	0	1075
+290	HitMix 2023 5	Farainfo | Farainfo	0	1154
+291	HitMix 2023 6	Farainfo | Farainfo	0	837
+292	HitMix 2023 6	Farainfo | Farainfo	0	820
+293	HitMix 2023 7	Farainfo | Farainfo	0	805
+294	HitMix 2023 7	Farainfo | Farainfo	0	872
+295	HitMix 2023 8	Farainfo | Farainfo	0	667
+296	HitMix 2023 8	Farainfo | Farainfo	0	735
+297	HitMix 2023 9	Farainfo | Farainfo	1	2868
+298	HitMix 2023 9	Farainfo | Farainfo	2	2727
+299	HitMix 73	Farainfo | Farainfo	0	42
+300	HitMix 73	Farainfo | Farainfo	0	75
+301	HitMix 74	Farainfo | Farainfo	0	42
+302	HitMix 74	Farainfo | Farainfo	0	66
+303	HitMix 75	Farainfo | Farainfo	0	98
+304	HitMix 75	Farainfo | Farainfo	0	68
+305	HitMix 76	Farainfo | Farainfo	0	97
+306	HitMix 76	Farainfo | Farainfo	0	51
+307	HitMix 77	Farainfo | Farainfo	0	84
+308	HitMix 77	Farainfo | Farainfo	0	128
+309	HitMix 78	Farainfo | Farainfo	0	223
+310	HitMix 78	Farainfo | Farainfo	0	130
+311	HitMix 79	Farainfo | Farainfo	0	158
+312	HitMix 79	Farainfo | Farainfo	0	103
+313	HitMix 80	Farainfo | Farainfo	0	168
+314	HitMix 80	Farainfo | Farainfo	0	147
+315	HitMix 81	Farainfo | Farainfo	0	213
+316	HitMix 81	Farainfo | Farainfo	0	174
+317	HitMix 82	Farainfo | Farainfo	0	253
+318	HitMix 82	Farainfo | Farainfo	0	333
+319	HitMix 84	Farainfo | Farainfo	0	473
+320	HitMix 84	Farainfo | Farainfo	0	39
+321	HitMix 85	Farainfo | Farainfo	0	199
+322	HitMix 85	Farainfo | Farainfo	0	95
+323	HitMix 86	Farainfo | Farainfo	0	172
+324	HitMix 86	Farainfo | Farainfo	0	184
+325	HitMix 87	Farainfo | Farainfo	0	116
+326	HitMix 87	Farainfo | Farainfo	0	185
+327	HitMix 88	Farainfo | Farainfo	0	41
+328	HitMix 88	Farainfo | Farainfo	0	50
+329	HitMix 90	Farainfo | Farainfo	0	73
+330	HitMix 90	Farainfo | Farainfo	0	43
+331	HitMix 91	Farainfo | Farainfo	0	54
+332	HitMix 91	Farainfo | Farainfo	0	35
+333	HitMix 92	Farainfo | Farainfo	0	69
+334	HitMix 92	Farainfo | Farainfo	0	20
+335	HitMix 94	Farainfo | Farainfo	0	53
+336	HitMix 94	Farainfo | Farainfo	0	114
+337	HitMix 95	Farainfo | Farainfo	0	180
+338	HitMix 95	Farainfo | Farainfo	0	121
+339	HitMix 96	Farainfo | Farainfo	0	60
+340	HitMix 96	Farainfo | Farainfo	0	84
+341	Hullik mar a ven diofa levele	Farainfo | Farainfo	12	184
+342	I Should Be so Lucky	Farainfo | Farainfo	3	16
+343	If youre done with your ex lyrics	Farainfo | Farainfo	22	297
+344	In Love	Farainfo | Farainfo	18	387
+345	indila derniere danse clip officiel 7712530923817744724	Farainfo | Farainfo	3	20
+346	Insomnia	Farainfo | Farainfo	9	486
+347	Jingle EverGreen	Farainfo | Farainfo	0	2430
+348	Jingle EverGreen	Farainfo | Farainfo	0	2172
+349	Kek es narancssarga	Farainfo | Farainfo	24	54
+350	Ketszazhusz felett	Farainfo | Farainfo	4	12
+351	kowalsky Dinamit joo	Farainfo | Farainfo	3	44
+352	kowalsky meg a vega eltephetetlen hivatalos 6557690281687931756	Farainfo | Farainfo	4	0
+353	Kozeli helyeken	Farainfo | Farainfo	6	104
+354	La Bamba	Farainfo | Farainfo	2	24
+355	LAMBADA AFRO	Farainfo | Farainfo	56	560
+356	LOSE CONTROL	Farainfo | Farainfo	10	40
+357	Made in Hungaria	Farainfo | Farainfo	8	14
+358	marics peti radics gigi szep mosolyu lany joo	Farainfo | Farainfo	2	42
+359	Mbali	Farainfo | Farainfo	18	396
+360	Megtalallak meg	Farainfo | Farainfo	5	55
+361	Micsoda no ez a ferfi	Farainfo | Farainfo	6	114
+362	Minden ejjel	Farainfo | Farainfo	9	75
+363	Mix 21	Farainfo | Farainfo	0	144
+364	Mix 21	Farainfo | Farainfo	0	400
+365	Mix 22	Farainfo | Farainfo	0	196
+366	Mix 22	Farainfo | Farainfo	0	499
+367	Mix 23	Farainfo | Farainfo	0	439
+368	Mix 23	Farainfo | Farainfo	0	233
+369	Mix 24	Farainfo | Farainfo	0	347
+370	Mix 24	Farainfo | Farainfo	0	209
+371	Mix 25	Farainfo | Farainfo	0	347
+372	Mix 25	Farainfo | Farainfo	0	290
+373	Mix 26	Farainfo | Farainfo	0	58
+374	Mix 26	Farainfo | Farainfo	0	90
+375	Mix 28	Farainfo | Farainfo	0	131
+376	Mix 28	Farainfo | Farainfo	0	170
+377	Mix 29	Farainfo | Farainfo	0	257
+378	Mix 29	Farainfo | Farainfo	0	476
+379	Mix 30	Farainfo | Farainfo	0	198
+380	Mix 30	Farainfo | Farainfo	0	272
+381	Mix 46	Farainfo | Farainfo	0	170
+382	Mix 46	Farainfo | Farainfo	0	320
+383	Mix 47	Farainfo | Farainfo	0	117
+384	Mix 47	Farainfo | Farainfo	0	187
+385	Mix 48	Farainfo | Farainfo	0	148
+386	Mix 48	Farainfo | Farainfo	0	230
+387	Mix 50	Farainfo | Farainfo	0	62
+388	Mix 50	Farainfo | Farainfo	0	96
+389	Move	Farainfo | Farainfo	2	55
+390	Mr Vain	Farainfo | Farainfo	5	32
+391	Nap	Farainfo | Farainfo	2	53
+392	Napfeny a jegen 1	Farainfo | Farainfo	3	25
+393	Nem kell mas vigasz	Farainfo | Farainfo	6	72
+394	No Plan Yo	Farainfo | Farainfo	18	423
+395	Obsesion	Farainfo | Farainfo	6	116
+396	OBSESION REMIX AVENTURA DJ Davis	Farainfo | Farainfo	75	315
+397	OliviaRodrigo vampire Lyrics	Farainfo | Farainfo	6	74
+398	OMG	Farainfo | Farainfo	18	270
+399	Ora 1	Farainfo | Farainfo	0	644
+400	Ora 1	Farainfo | Farainfo	0	630
+401	Ora 10	Farainfo | Farainfo	0	644
+402	Ora 10	Farainfo | Farainfo	0	637
+403	Ora 11	Farainfo | Farainfo	0	728
+404	Ora 11	Farainfo | Farainfo	0	736
+405	Ora 12	Farainfo | Farainfo	0	644
+406	Ora 12	Farainfo | Farainfo	0	637
+407	Ora 13	Farainfo | Farainfo	0	644
+408	Ora 13	Farainfo | Farainfo	0	637
+409	Ora 14	Farainfo | Farainfo	0	644
+410	Ora 14	Farainfo | Farainfo	0	637
+411	Ora 15	Farainfo | Farainfo	0	644
+412	Ora 15	Farainfo | Farainfo	0	637
+413	Ora 16	Farainfo | Farainfo	0	736
+414	Ora 16	Farainfo | Farainfo	0	728
+415	Ora 17	Farainfo | Farainfo	0	644
+416	Ora 17	Farainfo | Farainfo	0	637
+417	Ora 18	Farainfo | Farainfo	0	644
+418	Ora 18	Farainfo | Farainfo	0	637
+419	Ora 19	Farainfo | Farainfo	0	644
+420	Ora 19	Farainfo | Farainfo	0	637
+421	Ora 2	Farainfo | Farainfo	0	644
+422	Ora 2	Farainfo | Farainfo	0	630
+423	Ora 20	Farainfo | Farainfo	0	644
+424	Ora 20	Farainfo | Farainfo	0	637
+425	Ora 21	Farainfo | Farainfo	0	644
+426	Ora 21	Farainfo | Farainfo	0	637
+427	Ora 22	Farainfo | Farainfo	0	644
+428	Ora 22	Farainfo | Farainfo	0	637
+429	Ora 23	Farainfo | Farainfo	0	736
+430	Ora 23	Farainfo | Farainfo	0	728
+431	Ora 24	Farainfo | Farainfo	0	644
+432	Ora 24	Farainfo | Farainfo	0	632
+433	Ora 3	Farainfo | Farainfo	0	736
+434	Ora 3	Farainfo | Farainfo	0	720
+435	Ora 4	Farainfo | Farainfo	0	736
+436	Ora 4	Farainfo | Farainfo	0	720
+437	Ora 5	Farainfo | Farainfo	0	644
+438	Ora 5	Farainfo | Farainfo	0	630
+439	Ora 6	Farainfo | Farainfo	0	736
+440	Ora 6	Farainfo | Farainfo	0	720
+441	Ora 7	Farainfo | Farainfo	0	736
+442	Ora 7	Farainfo | Farainfo	0	720
+443	Ora 8	Farainfo | Farainfo	0	734
+444	Ora 8	Farainfo | Farainfo	0	728
+445	Ora 9	Farainfo | Farainfo	0	736
+446	Ora 9	Farainfo | Farainfo	0	728
+447	Paradise calling	Farainfo | Farainfo	27	171
+448	Piesa mea preferata	Farainfo | Farainfo	12	0
+449	Pocketful of Sunshine	Farainfo | Farainfo	6	28
+450	Probalj meg lazitani	Farainfo | Farainfo	3	27
+451	Rabszolgalany	Farainfo | Farainfo	8	2
+452	RECAP 10 2	Farainfo | Farainfo	0	402
+453	RECAP 10 4	Farainfo | Farainfo	0	155
+454	RECAP 100 91	Farainfo | Farainfo	0	226
+455	RECAP 110 101	Farainfo | Farainfo	0	221
+456	RECAP 120 111	Farainfo | Farainfo	0	233
+457	RECAP 130 121	Farainfo | Farainfo	0	233
+458	Recap 140 131	Farainfo | Farainfo	0	242
+459	RECAP 20 11	Farainfo | Farainfo	0	665
+460	RECAP 30 21	Farainfo | Farainfo	0	674
+461	RECAP 40 31	Farainfo | Farainfo	0	226
+462	RECAP 50 41	Farainfo | Farainfo	0	225
+463	RECAP 510 501	Farainfo | Farainfo	0	227
+464	RECAP 520 511	Farainfo | Farainfo	0	235
+465	RECAP 530 521	Farainfo | Farainfo	0	228
+466	RECAP 540 531	Farainfo | Farainfo	0	227
+467	RECAP 550 541	Farainfo | Farainfo	0	221
+468	RECAP 560 551	Farainfo | Farainfo	0	228
+469	RECAP 570 561	Farainfo | Farainfo	0	230
+470	RECAP 580 571	Farainfo | Farainfo	0	219
+471	RECAP 590 581	Farainfo | Farainfo	0	148
+472	RECAP 60 51	Farainfo | Farainfo	0	226
+473	RECAP 600 591	Farainfo | Farainfo	0	151
+474	RECAP 610 601	Farainfo | Farainfo	0	154
+475	RECAP 620 611	Farainfo | Farainfo	0	156
+476	RECAP 630 621	Farainfo | Farainfo	0	159
+477	Recap 640 631	Farainfo | Farainfo	0	227
+478	Recap 650 641	Farainfo | Farainfo	0	198
+479	Recap 660 651	Farainfo | Farainfo	0	268
+480	Recap 670 661	Farainfo | Farainfo	0	248
+481	Recap 680 671	Farainfo | Farainfo	0	255
+482	Recap 690 681	Farainfo | Farainfo	0	223
+483	RECAP 70 61	Farainfo | Farainfo	0	231
+484	Recap 700 691	Farainfo | Farainfo	0	239
+485	Recap 710 701	Farainfo | Farainfo	0	242
+486	Recap 720 711	Farainfo | Farainfo	0	219
+487	Recap 730 721	Farainfo | Farainfo	0	225
+488	Recap 740 731	Farainfo | Farainfo	0	164
+489	Recap 750 741	Farainfo | Farainfo	0	170
+490	Recap 770 761	Farainfo | Farainfo	0	233
+491	Recap 780 771	Farainfo | Farainfo	0	225
+492	Recap 790 781	Farainfo | Farainfo	0	229
+493	RECAP 80 71	Farainfo | Farainfo	0	229
+494	Recap 800 791	Farainfo | Farainfo	0	243
+495	Recap 810 801	Farainfo | Farainfo	0	243
+496	Recap 820 811	Farainfo | Farainfo	0	236
+497	Recap 830 821	Farainfo | Farainfo	0	248
+498	Recap 840 831	Farainfo | Farainfo	0	234
+499	Recap 850 841	Farainfo | Farainfo	0	238
+500	Recap 860 851	Farainfo | Farainfo	0	234
+501	Recap 870 861	Farainfo | Farainfo	0	236
+502	Recap 880 871	Farainfo | Farainfo	0	256
+503	RECAP 90 81	Farainfo | Farainfo	0	229
+504	Rugaciunea ta	Farainfo | Farainfo	6	105
+505	Sapphire	Farainfo | Farainfo	18	135
+506	Screech 01 21 04 Interventie 1	Farainfo | Farainfo	0	38
+507	Screech 01 21 04 Interventie 2	Farainfo | Farainfo	0	41
+508	Screech 01 21 04 Interventie 3	Farainfo | Farainfo	0	54
+509	Screech 01 21 04 Interventie 4	Farainfo | Farainfo	0	28
+510	Screech 02 21 04 Interventie 1	Farainfo | Farainfo	0	28
+511	Screech 02 21 04 Interventie 2	Farainfo | Farainfo	0	34
+512	Screech 02 21 04 Interventie 3	Farainfo | Farainfo	0	35
+513	Screech 02 21 04 Interventie 4	Farainfo | Farainfo	0	23
+514	Screech 03 21 04 Interventie 1	Farainfo | Farainfo	0	30
+515	Screech 03 21 04 Interventie 2	Farainfo | Farainfo	0	52
+516	Screech 03 21 04 Interventie 4	Farainfo | Farainfo	0	27
+517	Screech 04 21 04 Interventie 1	Farainfo | Farainfo	0	26
+518	Screech 04 21 04 Interventie 2	Farainfo | Farainfo	1	5
+519	Screech 04 21 04 Interventie 3	Farainfo | Farainfo	0	51
+520	Screech 04 21 04 Interventie 4	Farainfo | Farainfo	0	24
+521	Screech 16 09 1	Farainfo | Farainfo	0	54
+522	Screech 16 09 10	Farainfo | Farainfo	0	49
+523	Screech 16 09 11	Farainfo | Farainfo	1	30
+524	Screech 16 09 2	Farainfo | Farainfo	0	43
+525	Screech 16 09 3	Farainfo | Farainfo	0	24
+526	Screech 16 09 4	Farainfo | Farainfo	1	1
+527	Screech 16 09 5	Farainfo | Farainfo	1	18
+528	Screech 16 09 6	Farainfo | Farainfo	0	54
+529	Screech 16 09 7	Farainfo | Farainfo	0	53
+530	Screech 16 09 8	Farainfo | Farainfo	0	41
+531	Screech 16 09 9	Farainfo | Farainfo	1	5
+532	Sleeping In My Car	Farainfo | Farainfo	9	129
+533	Sohase mondd 1980	Farainfo | Farainfo	3	32
+534	Spot AndreiaPian	Farainfo | Farainfo	0	8832
+535	Spot AndreiaPian	Farainfo | Farainfo	0	8288
+536	Spot AtelierL	Farainfo | Farainfo	0	15456
+537	Spot AtelierL	Farainfo | Farainfo	0	2016
+538	Spot MZAR	Farainfo | Farainfo	0	13336
+539	Spot MZAR	Farainfo | Farainfo	0	2028
+540	Spot RevolutART 1	Farainfo | Farainfo	0	2366
+541	Spot RevolutART 1	Farainfo | Farainfo	0	2392
+542	Spot RevolutART 2	Farainfo | Farainfo	0	2116
+543	Spot RevolutART 2	Farainfo | Farainfo	0	2093
+544	Spot RevolutART 3	Farainfo | Farainfo	0	2300
+545	Spot RevolutART 3	Farainfo | Farainfo	0	2275
+546	Spot RisCo	Farainfo | Farainfo	0	14268
+547	Spot StupinaR	Farainfo | Farainfo	0	15640
+548	Spot StupinaR	Farainfo | Farainfo	0	15469
+549	Spot VM	Farainfo | Farainfo	0	1538
+550	Spot VM	Farainfo | Farainfo	0	3894
+551	spotblock fill 5mins	Farainfo | Farainfo	738	5949
+552	spotblock fill 5mins	Farainfo | Farainfo	875	7508
+553	spotblock fill 8mins	Farainfo | Farainfo	703	7258
+554	spotblock fill 8mins	Farainfo | Farainfo	804	8213
+555	SpotCodBoi	Farainfo | Farainfo	0	9759
+556	SpotFolk	Farainfo | Farainfo	0	224
+557	SpotProd1	Farainfo | Farainfo	0	4780
+558	SpotProd1	Farainfo | Farainfo	0	4727
+559	SpotProd2	Farainfo | Farainfo	0	1840
+560	SpotProd2	Farainfo | Farainfo	0	1820
+561	SpotProd3	Farainfo | Farainfo	0	1840
+562	SpotProd3	Farainfo | Farainfo	0	1820
+563	Suddenly I See	Farainfo | Farainfo	3	12
+564	Summer Of Love	Farainfo | Farainfo	18	243
+565	Superstar	Farainfo | Farainfo	6	58
+566	Szabad A Gazdag	Farainfo | Farainfo	3	9
+567	Szavazz a tavaszra	Farainfo | Farainfo	9	30
+568	Szerelemdoktor	Farainfo | Farainfo	3	45
+569	Szivtoro	Farainfo | Farainfo	6	84
+570	t danny videki csajszi joo	Farainfo | Farainfo	4	114
+571	Tabortuz	Farainfo | Farainfo	10	68
+572	Tele van a varos szerelemmel	Farainfo | Farainfo	3	6
+573	Telephone	Farainfo | Farainfo	30	280
+574	Tell Me Where U Go	Farainfo | Farainfo	16	456
+575	Ti amo	Farainfo | Farainfo	12	15
+576	Tiltott perc radio edit	Farainfo | Farainfo	3	47
+577	TNT kicsi gesztenye	Farainfo | Farainfo	3	39
+578	to 5	Farainfo | Farainfo	2	43
+579	VAGYOM RAD 2025	Farainfo | Farainfo	14	406
+580	VIHARBAN SZIVarvany Kowalsky	Farainfo | Farainfo	24	392
+581	What a Feeling	Farainfo | Farainfo	9	144
+582	YaBaBa	Farainfo | Farainfo	18	423
+583	Yanana	Farainfo | Farainfo	8	104
+584	Zakatol a szivem	Farainfo | Farainfo	6	28

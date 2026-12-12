@@ -1,0 +1,5409 @@
+Neidentificate 2026-139
+ID
+Distributie
+Titlu piesa
+Autor
+Interpret
+Textier
+Producator
+Emisiune
+Spatiu emisie
+Orchestra
+Minute
+Secunde
+Executii
+Post
+159194549
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Ce Voi Spune Nu-i
+Munciuna
+Ioneia Toma
+Ionela Toma
+Orchestra Nationala
+Valahia
+Ionela Toma
+Christmas
+Constitutiei
+Decembrie 2025
+2
+32
+1
+Creart Constitutiei
+159194550
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Mandro De La
+Magurele
+Iulia Mihai
+Iulia Mihai
+Orchestra Nationala
+Valahia
+Iulia Mihai
+Christmas
+Constitutiei
+Decembrie 2025
+2
+13
+1
+Creart Constitutiei
+159194551
+2026-139
+Spectacole CREART
+- Decembrie 2025
+La Ciresul De Pe
+Vale
+Iulia Mihai
+Iulia Mihai
+Orchestra Nationala
+Valahia
+Iulia Mihai
+Christmas
+Constitutiei
+Decembrie 2025
+3
+40
+1
+Creart Constitutiei
+159194552
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Uite-l Uite-l Pupa-l
+Doica
+Iulia Mihai
+Iulia Mihai
+Orchestra Nationala
+Valahia
+Iulia Mihai
+Christmas
+Constitutiei
+Decembrie 2025
+2
+24
+1
+Creart Constitutiei
+159194553
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Drag Mi-a Fost
+Calul Balan
+Nicusor Iordan
+Nicusor Iordan
+Orchestra Nationala
+Valahia
+Nicusor Iordan
+Christmas
+Constitutiei
+Decembrie 2025
+2
+36
+1
+Creart Constitutiei
+159194554
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Mandra Mea
+Sprancene Multe
+Maria Lataretu
+Nicusor Iordan
+Orchestra Nationala
+Valahia
+Maria Lataretu
+Christmas
+Constitutiei
+Decembrie 2025
+2
+12
+1
+Creart Constitutiei
+159194555
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Pacat De Cine
+Iubeste
+Nicusor Iordan
+Nicusor Iordan
+Orchestra Nationala
+Valahia
+Nicusor Iordan
+Christmas
+Constitutiei
+Decembrie 2025
+2
+22
+1
+Creart Constitutiei
+159194556
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Stiu Un Cantecel
+Folclor
+Nicusor Iordan
+Orchestra Nationala
+Valahia
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+13
+1
+Creart Constitutiei
+159194557
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Tu Ardeal
+Veta Biris
+Veta Biris
+Orchestra Nationala
+Valahia
+Veta Biris
+Christmas
+Constitutiei
+Decembrie 2025
+3
+52
+1
+Creart Constitutiei
+159194558
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Pupa-ti-as Coama
+Balan
+Maria Lataretu
+Constantin Lataretu
+Orchestra Nationala
+Valahia
+Maria Lataretu
+Christmas
+Constitutiei
+Decembrie 2025
+2
+57
+1
+Creart Constitutiei
+159194559
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Ma Intreaba Inima
+Constantin Lataretu
+Constantin Lataretu
+Orchestra Nationala
+Valahia
+Constantin Lataretu
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194560
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Am Pacatuit Parinte
+Constantin Lataretu
+Constantin Lataretu
+Orchestra Nationala
+Valahia
+Constantin Lataretu
+Christmas
+Constitutiei
+Decembrie 2025
+3
+20
+1
+Creart Constitutiei
+159194561
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Breaza
+Marius Zorila
+Orchestra Nationala
+Valahia Dirijor
+Marius Zorila
+Instrumental
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194562
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Intro
+Moldovan Marcel
+Radu Niculescu
+Florian Radu Buna
+Claudiu Racovita
+Alexandru Pop
+Marius Marian
+Andrei Tiberiu
+Smiley
+Christmas
+Constitutiei
+Decembrie 2025
+1
+20
+1
+Creart Constitutiei
+159194563
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Lele Dorule
+Rime Boier Bibescu
+Theo Rose
+Rime
+Christmas
+Constitutiei
+Decembrie 2025
+3
+12
+1
+Creart Constitutiei
+159194564
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Deschide Usa
+Crestine
+Folclor
+Brandusa Covalciuc
+Ciobanu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+4
+8
+1
+Creart Constitutiei
+159194565
+2026-139
+Spectacole CREART
+- Decembrie 2025
+La Multi Ani
+Romania
+Alexandru
+Recolciuc
+Alexandru
+Recolciuc
+Alexandru
+Recolciuc
+Christmas
+Constitutiei
+Decembrie 2025
+2
+2
+1
+Creart Constitutiei
+159194566
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Urare
+Folclor
+Dor Lior 
+Dor
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+0
+30
+1
+Creart Constitutiei
+159194567
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Deschide Nana
+Vasile
+Folclor
+Dor Lior 
+Dor
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+2026-139
+Christmas
+159194568
+Spectacole CREART
+- Decembrie 2025
+Florile Albe De Mar
+Folclor
+Dor Lior 
+Dor
+Folclor
+Constitutiei
+Decembrie 2025
+1
+30
+1
+Creart Constitutiei
+159194569
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Scoala Gazda Nu
+Dormi
+Folclor
+Dor Lior 
+Dor
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+30
+1
+Creart Constitutiei
+159194570
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Iesiti Gazdelor In
+Tinda
+Folclor
+Dor Lior 
+Dor
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+1
+30
+1
+Creart Constitutiei
+159194571
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Doamne Tie Ma
+Inchin
+Folclor
+Narcisa Baleanu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+4
+0
+1
+Creart Constitutiei
+159194572
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Brumariu Si
+Brumarel
+Folclor
+Narcisa Baleanu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+5
+0
+1
+Creart Constitutiei
+159194573
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colindam Doamne
+Colindam
+Folclor
+Dor Lior 
+Dor
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194574
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Joaca Patru Pa Di
+Plai
+Folclor
+Dor Lior 
+Dor
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194575
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Vino Iisuse In Inima
+Mea
+Folclor
+Narcisa Baleanu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+5
+0
+1
+Creart Constitutiei
+159194576
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Mare Golan
+Petrosel George
+Jurjak
+Petrosel George
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194577
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Trandafirii
+Petrosel George
+Jurjak
+Petrosel George
+Christmas
+Constitutiei
+Decembrie 2025
+3
+15
+1
+Creart Constitutiei
+159194578
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colind Banuta
+Folclor
+Nicole Cherry
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194579
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colaj Colinde
+Folclor
+Nicole Cherry
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+10
+1
+Creart Constitutiei
+159194580
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Ioane Ioane
+Folclor
+Provincialii
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+4
+0
+1
+Creart Constitutiei
+159194581
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Vagabond
+Ungureanu Ionut
+Provincialii
+Radmila Popovici
+Christmas
+Constitutiei
+Decembrie 2025
+4
+0
+1
+Creart Constitutiei
+159194582
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Hei Lume
+Sandu Rotaru
+Provincialii
+Roxana Beca
+Christmas
+Constitutiei
+Decembrie 2025
+4
+0
+1
+Creart Constitutiei
+159194583
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Teleleu
+Sandu Rotaru
+Provincialii
+Monica Madrescu
+Christmas
+Constitutiei
+Decembrie 2025
+4
+15
+1
+Creart Constitutiei
+159194584
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Bolintin
+Folclor
+Provincialii
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+4
+20
+1
+Creart Constitutiei
+159194585
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Sus La Munte
+Folclor Popular
+Marcel Pavel
+Iordache Basalic
+Vlad Mirita
+Folclor Popular
+Christmas
+Constitutiei
+Decembrie 2025
+5
+30
+1
+Creart Constitutiei
+159194586
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colaj Colinde
+Romanesti
+Folclor
+Marcel Pavel
+Iordache Basalic
+Andrei Lazar Vlad
+Mirita Luminita
+Anghel Sanda
+Lados Nico
+Alexandra Craescu
+Mitza
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+4
+0
+1
+Creart Constitutiei
+159194587
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Deschide Usa
+Crestine
+Colind
+Colind
+Christmas
+Constitutiei
+Decembrie 2025
+4
+30
+1
+Creart Constitutiei
+159194588
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Craciunul Nu- I
+Despre Un 
+Mos
+Grigore Gherman
+Elena Gheorghe
+Licuta Pantia
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+2026-139
+Christmas
+159194589
+Spectacole CREART
+- Decembrie 2025
+Gura Ta
+Folclor
+Elena Gheorghe
+Folclor
+Constitutiei
+Decembrie 2025
+3
+26
+1
+Creart Constitutiei
+159194590
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Steaua Imshata
+Folclor
+Elena Gheorghe
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+37
+1
+Creart Constitutiei
+159194591
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Paidusca
+Folclor
+Elena Gheorghe
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+43
+1
+Creart Constitutiei
+159194592
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Striga-ma
+Mario Iliescu
+Mihnea Stancescu
+Alexandru George
+Bebia Zoran Ion
+Stanescu
+Far Away From
+Earth
+Zoran Ion Stanescu
+Christmas
+Constitutiei
+Decembrie 2025
+4
+0
+1
+Creart Constitutiei
+159194593
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Vreau Sa Cad
+Mario Iliescu
+Mihnea Stancescu
+Alexandru George
+Bebia Zoran Ion
+Stanescu
+Far Away From
+Earth
+Zoran Ion Stanescu
+Christmas
+Constitutiei
+Decembrie 2025
+4
+0
+1
+Creart Constitutiei
+159194594
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Lacrima De Soare
+Mario Iliescu
+Mihnea Stancescu
+Alexandru George
+Bebia Zoran Ion
+Stanescu
+Far Away From
+Earth
+Zoran Ion Stanescu
+Christmas
+Constitutiei
+Decembrie 2025
+5
+0
+1
+Creart Constitutiei
+159194595
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Gandurile
+Mario Iliescu
+Mihnea Stancescu
+Alexandru George
+Bebia Zoran Ion
+Stanescu
+Far Away From
+Earth
+Zoran Ion Stanescu
+Christmas
+Constitutiei
+Decembrie 2025
+4
+0
+1
+Creart Constitutiei
+159194596
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Autopilot
+Mario Iliescu
+Mihnea Stancescu
+Alexandru George
+Bebia Zoran Ion
+Stanescu
+Far Away From
+Earth
+Zoran Ion Stanescu
+Christmas
+Constitutiei
+Decembrie 2025
+4
+36
+1
+Creart Constitutiei
+159194597
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Arde
+Nicolae Stan Bianca
+Lixandru Antonio
+Pican Radu Gabriel
+Baisan Diana Sturza
+Bibi
+Blanca Mihaela
+Lixandru (bibi)
+Christmas
+Constitutiei
+Decembrie 2025
+2
+50
+1
+Creart Constitutiei
+159194598
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Vara In Stilul Meu
+Nicolae Stan Bianca
+Lixandru Antonio
+Pican Radu Gabriel
+Baisan Diana Sturza
+Bibi
+Bianca Lixandru
+Antonio Pican
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194599
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Fetele Pe Balans
+Bianca Lixandru
+Antonio Pican
+Bibi
+Bianca Lixandru
+Antonio Pican
+Christmas
+Constitutiei
+Decembrie 2025
+2
+50
+1
+Creart Constitutiei
+159194600
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Cu El Cu El Numai
+Cu El
+Vladuta Lupau Si
+Rapsozii
+Maramuresului
+Bibi
+Vladuta Lupau Si
+Rapsozii
+Maramuresului
+Christmas
+Constitutiei
+Decembrie 2025
+2
+40
+1
+Creart Constitutiei
+159194601
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Ali Baba
+Vladuta Lupau Si
+Rapsozii
+Maramuresului
+Vladuta Lupau Si
+Rapsozii
+Maramuresului
+Christmas
+Constitutiei
+Decembrie 2025
+4
+0
+1
+Creart Constitutiei
+159194602
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Cine Sunt Eu
+Irina Rimes &
+Raluka
+Raluka
+Irina Rimes &
+Raluka
+Christmas
+Constitutiei
+Decembrie 2025
+3
+49
+1
+Creart Constitutiei
+159194603
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Indragostiti
+Neuniform
+Alex Pelin Vlad
+Lucan
+Raluka
+Alex Pelin
+Christmas
+Constitutiei
+Decembrie 2025
+3
+35
+1
+Creart Constitutiei
+159194604
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Araclema
+Traditional &
+Domeniu Public
+Damian & Brothers
+Traditional &
+Domeniu Public
+Christmas
+Constitutiei
+Decembrie 2025
+2
+58
+1
+Creart Constitutiei
+159194605
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Mamaliga
+Traditional
+Damian & Brothers
+Traditional
+Christmas
+Constitutiei
+Decembrie 2025
+3
+49
+1
+Creart Constitutiei
+159194606
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Mama Mea
+Traditional
+Damian & Brothers
+Traditional &
+Connect-r (rap)
+Christmas
+Constitutiei
+Decembrie 2025
+3
+50
+1
+Creart Constitutiei
+159194607
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Rad
+Radu Daniel
+Byron
+Radu Daniel
+Christmas
+Constitutiei
+Decembrie 2025
+4
+24
+1
+Creart Constitutiei
+2026-139
+159194608
+Spectacole CREART
+- Decembrie 2025
+De Craciun Cu Tine
+Amna
+Amna
+Amna
+Christmas
+Constitutiei
+Decembrie 2025
+4
+11
+1
+Creart Constitutiei
+159194609
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Cu Tine De Craciun
+Amna
+Amna
+Amna
+Christmas
+Constitutiei
+Decembrie 2025
+3
+1
+1
+Creart Constitutiei
+159194610
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Primul Craciun
+Langa Tine
+Amna
+Amna
+Amna Amna
+Christmas
+Constitutiei
+Decembrie 2025
+2
+50
+1
+Creart Constitutiei
+159194611
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Noaptea De Craciun
+Amna
+Amna
+Amna
+Christmas
+Constitutiei
+Decembrie 2025
+3
+11
+1
+Creart Constitutiei
+159194612
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Marturisiti-l Pe
+Hristos
+Ozana Barabancea
+Ozana Barabancea
+Si Orchestra 
+Lumini
+Sonore
+Ozana Barabancea
+Christmas
+Constitutiei
+Decembrie 2025
+3
+41
+1
+Creart Constitutiei
+159194613
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Muzica
+Ozana Barabancea
+Si Orchestra 
+Lumini
+Sonore
+-
+Christmas
+Constitutiei
+Decembrie 2025
+3
+59
+1
+Creart Constitutiei
+159194614
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Contemplu Cerul
+Ozana Barabancea
+Ozana Barabancea
+Si Orchestra 
+Lumini
+Sonore
+Ozana Barabancea
+Christmas
+Constitutiei
+Decembrie 2025
+3
+10
+1
+Creart Constitutiei
+159194615
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Copila Mea
+Ozana Barabancea
+Ozana Barabancea
+Si Orchestra 
+Lumini
+Sonore
+Ozana Barabancea
+Christmas
+Constitutiei
+Decembrie 2025
+3
+3
+1
+Creart Constitutiei
+159194616
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Aseara Pe Inserate!
+Folclor
+Narcisa Sum
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+52
+1
+Creart Constitutiei
+159194617
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Dumnezeu O
+Poruncit!
+Folclor
+Narcisa Sum
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+4
+20
+1
+Creart Constitutiei
+159194618
+2026-139
+Spectacole CREART
+- Decembrie 2025
+La Lina Fantana!
+Folclor
+Narcisa Suciu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+50
+1
+Creart Constitutiei
+159194619
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Ale Cui-s Aceste
+Porti
+Folclor
+Narcisa Suciu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+4
+20
+1
+Creart Constitutiei
+159194620
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Trambitat-au
+Ingerie
+Folclor
+Narcisa Suciu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+20
+1
+Creart Constitutiei
+159194621
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Lasa-ne Parinte-n
+Casa
+Folclor
+Narcisa Suciu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+50
+1
+Creart Constitutiei
+159194622
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colo Sus La Rasariti
+Folclor
+Narcisa Suciu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+4
+30
+1
+Creart Constitutiei
+159194623
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Deschide Usa
+Crestine!
+Folclor
+Narcisa Sum
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+4
+50
+1
+Creart Constitutiei
+159194624
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Daca Vesel
+Cornel Sorian
+Maya Sorian Si
+Gasca Zurli
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+1
+50
+1
+Creart Constitutiei
+159194625
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Vine Craciunul!
+Vladimir Coman
+Popescu
+Maya Sorian Si
+Anamaria Buturca
+Mirela Retegan
+Christmas
+Constitutiei
+Decembrie 2025
+3
+10
+1
+Creart Constitutiei
+159194626
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Mama Vreau Sa Te
+Gatesti
+Mihai Alexandru
+Maya Sorian Si
+Gasca Zurli
+Mirela Retegan
+Christmas
+Constitutiei
+Decembrie 2025
+2
+15
+1
+Creart Constitutiei
+159194627
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Aram Sam Sam
+Cornel Sorian
+Maya Sorian Si
+Gasca Zurli
+Folclor/ Mirela
+Retegan
+Christmas
+Constitutiei
+Decembrie 2025
+1
+55
+1
+Creart Constitutiei
+159194628
+2026-139
+Spectacole CREART
+- Decembrie 2025
+La Vihleim
+Folclor
+Corul De Copii
+Radio
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+25
+1
+Creart Constitutiei
+159194629
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Lerui Doamne Ler
+Folclor
+Corul Maestra
+Radu Gyr
+Christmas
+Constitutiei
+Decembrie 2025
+1
+0
+1
+Creart Constitutiei
+159194630
+2026-139
+Spectacole CREART
+Colindam Colindam
+Folclor
+Corul Maestra
+Folclor
+Christmas
+Decembrie 2025
+3
+20
+1
+Creart Constitutiei
+- Decembrie 2025
+Constitutiei
+159194631
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Dati Drumul La Cer
+Folclor
+Corul Maestra
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+10
+1
+Creart Constitutiei
+159194632
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Jocul Ursului
+Folclor
+Ursii Din Comanesti
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+30
+0
+1
+Creart Constitutiei
+159194633
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Hora
+Campulungului
+Folclor
+Ansamblul Poienita
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+1
+0
+1
+Creart Constitutiei
+159194634
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Buna Seara Gazda
+Buna
+Colind
+Ansamblul Poienita
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194635
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Sus Sus Pe Langa
+Luna
+Colind
+Ansamblul Poienita
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194636
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Gazdelor Nu Mai
+Dormiti
+Colind
+Ansamblul Poienita
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194637
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Jocul Mascatilor
+Folclor
+Ansamblul Poienita
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194638
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Joc Tiganesc
+Folclor
+Ansamblul Poienita
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194639
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Jocul Cerbului
+Folclor
+Ansamblul Poienita
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194640
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Jocul Caprei
+Folclor
+Ansamblul Poienita
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194641
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Paduret
+Folclor
+Ansamblul Poienita
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+1
+0
+1
+Creart Constitutiei
+159194642
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Roata
+Folclor
+Ansamblul Poienita
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+1
+0
+1
+Creart Constitutiei
+159194643
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Jocul Ursului
+Folclor
+Ansamblul Poienita
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194644
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Uratura
+Folclor
+Ansamblul Poienita
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194645
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Sorcova
+Folclor
+Ansamblul Poienita
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+1
+0
+1
+Creart Constitutiei
+159194646
+2026-139
+Spectacole CREART
+- Decembrie 2025
+La Multi An!
+Folclor
+Ansamblul Poienita
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+1
+0
+1
+Creart Constitutiei
+159194647
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Tarancuta
+Folclor
+Ansamblul Poienita
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194648
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Sezatoarea In
+Postul Craciunului
+Folclor
+Grupul Radacinilor
+Strabune Moisei-
+maramures
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+30
+0
+1
+Creart Constitutiei
+159194649
+2026-139
+Spectacole CREART
+- Decembrie 2025
+La Podul Lui
+Spiridon
+Folclor
+Grupul Gorjeanca
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194650
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Este Sarbatoare
+Folclor
+Grupul Gorjeanca
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194651
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Visa Maria-nmr-o
+Noapte
+Folclor
+Grupul Gorjeanca
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194652
+2026-139
+Spectacole CREART
+- Decembrie 2025
+La Tulpina La Doi
+Peri
+Folclor
+Grupul Gorjeanca
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194653
+2026-139
+Spectacole CREART
+- Decembrie 2025
+La Nasterea Lui
+Hristos
+Folclor
+Grupul Gorjeanca
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194654
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Astea-s Curti Astea-
+s Domnii
+Folclor
+Grupul Gorjeanca
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194655
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Busuioc Verde Pe
+Masa
+Folclor
+Grupul Gorjeanca
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194656
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colind
+Folclor
+Mircea Rusu Band
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194657
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colind
+Folclor
+Niircea Rusu Band
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194658
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colind
+Folclor
+Mircea Rusu Band
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194659
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Indescifrabil
+Calin Ionce
+Mircea Rusu Band
+Calin Ionce
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194660
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Mana Gheorghe
+Mircea Rusu
+Mircea Rusu Band
+Mircea Rusu
+Christmas
+Constitutiei
+Decembrie 2025
+4
+0
+1
+Creart Constitutiei
+159194661
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Casa Strabuna
+Mircea Rusu
+Mircea Rusu Band
+Mircea Rusu
+Christmas
+Constitutiei
+Decembrie 2025
+4
+0
+1
+Creart Constitutiei
+159194662
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Mama
+Mircea Rusu
+Mircea Rusu Band
+Mircea Rusu
+Christmas
+Constitutiei
+Decembrie 2025
+4
+0
+1
+Creart Constitutiei
+159194663
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Anii Care-s Goi
+Mircea Rusu
+Mircea Rusu Band
+Mircea Rusu
+Christmas
+Constitutiei
+Decembrie 2025
+4
+0
+1
+Creart Constitutiei
+159194664
+2026-139
+Spectacole CREART
+- Decembrie 2025
+In Seara
+Craciunului
+Florin Grigore
+Florin Grigore
+Florin Grigore
+Christmas
+Constitutiei
+Decembrie 2025
+2
+32
+1
+Creart Constitutiei
+159194665
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Donm Donm Sa-
+naltam
+Folclor
+Florin Grigore
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+1
+1
+Creart Constitutiei
+159194666
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Acolo Sus In
+Vremea Aceea
+Folclor
+Florin Grigore
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+5
+4
+1
+Creart Constitutiei
+159194667
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colindita
+Folclor
+Florin Grigore
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+0
+53
+1
+Creart Constitutiei
+159194668
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Potpuriu Craciun
+Folclor
+Opereta Stars
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+4
+6
+1
+Creart Constitutiei
+159194669
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colinde
+Sebastian Coroi
+Ansamblul Codrii
+Neamtului
+Sebastian Coroi
+Christmas
+Constitutiei
+Decembrie 2025
+10
+0
+1
+Creart Constitutiei
+159194670
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Uratura
+Sebastian Coroi
+Ansamblul Codrii
+Neamtului
+Sebastian Coroi
+Christmas
+Constitutiei
+Decembrie 2025
+5
+0
+1
+Creart Constitutiei
+159194671
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Jocul Mastilor
+Sebastian Coroi
+Ansamblul Codrii
+Neamtului
+Sebastian Coroi
+Christmas
+Constitutiei
+Decembrie 2025
+5
+0
+1
+Creart Constitutiei
+159194672
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Jocul Caprelor
+Sebastian Coroi
+Ansamblul Codrii
+Neamtului
+Sebastian Coroi
+Christmas
+Constitutiei
+Decembrie 2025
+5
+0
+1
+Creart Constitutiei
+159194673
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Jocul Ursului
+Sebastian Coroi
+Ansamblul Codrii
+Neamtului
+Sebastian Coroi
+Christmas
+Constitutiei
+Decembrie 2025
+10
+0
+1
+Creart Constitutiei
+159194674
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colind De Fata
+Folclor
+Ansamblul Brezaia
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+5
+0
+1
+Creart Constitutiei
+2026-139
+159194675
+Spectacole CREART
+- Decembrie 2025
+Colind De Baiat
+Folclor
+Ansamblul Brezaia
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194676
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colind De Casa
+Folclor
+Ansamblul Brezaia
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194677
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Buna Dimineata!
+Folclor
+Ansamblul Brezaia
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+15
+0
+1
+Creart Constitutiei
+159194678
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Obicei- Brezaia
+Folclor
+Ansamblul Brezaia
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194679
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Taraf Lautari
+Folclor
+Ansamblul Brezaia
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+4
+0
+1
+Creart Constitutiei
+159194680
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colindul Crailor
+Folclor
+Ansamblul Tinutul
+Momarlanilor
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+24
+0
+1
+Creart Constitutiei
+159194681
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Dalbe Flori
+Grigore Gherman
+Ansamblul Ivilad1te
+Ilfovene
+Grigore Gherman
+Christmas
+Constitutiei
+Decembrie 2025
+1
+55
+1
+Creart Constitutiei
+159194682
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Dupa Dealul Cel
+Mai Mare
+Folclor
+Ansamblul Mladite
+Ilfovene
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+1
+58
+1
+Creart Constitutiei
+159194683
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Seara Asta
+Grigore Gherman
+Ansamblul Mladite
+Ilfovene
+Grigore Gherman
+Christmas
+Constitutiei
+Decembrie 2025
+2
+15
+1
+Creart Constitutiei
+159194684
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Cate Doi
+Folclor
+Ansamblul Mladite
+Ilfovene
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+36
+1
+Creart Constitutiei
+159194685
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Iar Sculati
+Folclor
+Marioara Man
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+48
+1
+Creart Constitutiei
+159194686
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Ingerii Colinda
+Grigore Gherman
+Grigore Gherman
+Grigore Gherman
+Christmas
+Constitutiei
+Decembrie 2025
+2
+43
+1
+Creart Constitutiei
+159194687
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Trompeta
+Grigore Gherman
+Grigore Gherman
+Grigore Gherman
+Christmas
+Constitutiei
+Decembrie 2025
+2
+53
+1
+Creart Constitutiei
+159194688
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Sus Paharul Jos
+Amaru
+Grigore Gherman
+Grigore Gherman
+Grigore Gherman
+Christmas
+Constitutiei
+Decembrie 2025
+3
+33
+1
+Creart Constitutiei
+159194689
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Craciunul Din
+Povesti
+Edward Sanda
+Alina Sorescu Si
+Picii Lui Soreasca
+Edward Sanda
+Christmas
+Constitutiei
+Decembrie 2025
+3
+6
+1
+Creart Constitutiei
+159194690
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Cand Sunt Mic
+Vreau Sa Fiu Mare
+Edward Sanda
+Alina Sorescu Si
+Picii Lui Soreasca
+Edward Sanda
+Christmas
+Constitutiei
+Decembrie 2025
+3
+8
+1
+Creart Constitutiei
+159194691
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Remediu Temporar
+Marius Dia Edine
+Alina Sorescu
+Marius Dia Edine
+Christmas
+Constitutiei
+Decembrie 2025
+2
+43
+1
+Creart Constitutiei
+159194692
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Suflet De Copil
+Edward Sanda
+Alina Sorescu Si
+Picii Lui Soreasca
+Edward Sanda
+Christmas
+Constitutiei
+Decembrie 2025
+3
+37
+1
+Creart Constitutiei
+159194693
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Buna Sara De
+Craciun
+Folclor
+Ansamblul Cosaul
+Maramures
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194694
+2026-139
+Spectacole CREART
+- Decembrie 2025
+La Mijlocul Cerului
+Folclor
+Ansamblul Cosaul
+Maramures
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194695
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Ii Sara De Craciun
+Folclor
+Ansamblul Cosaul
+Maramures
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+4
+0
+1
+Creart Constitutiei
+159194696
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Inainte-acestor
+Curti
+Folclor
+Ansamblul Cosaul
+Maramures
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194697
+2026-139
+Spectacole CREART
+Deschide Usa
+Folclor
+Ansamblul Cosaul
+Folclor
+Christmas
+Decembrie 2025
+4
+0
+1
+Creart Constitutiei
+- Decembrie 2025
+Crestine
+Maramures
+Constitutiei
+159194698
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Astazi Cerul S-a
+Deschis
+Folclor
+Ansamblul Cosaul
+Maramures
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194699
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Jocul Mascatilor
+Folclor
+Ansamblul Cosaul
+Maramures
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194700
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Strigatul Peste Sat
+Folclor
+Ansamblul Cosaul
+Maramures
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194701
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Puica Neagra
+Folclor
+Ansamblul Cosaul
+Maramures
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194702
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colinde Din Glod
+Folclor
+Ansamblul Cosaul
+Maramures
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+4
+0
+1
+Creart Constitutiei
+159194703
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colaj Colinde
+Folclor
+Ansamblul
+Mosoaiele
+Luncavita
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+30
+0
+1
+Creart Constitutiei
+159194704
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Suita Jocuri
+Muntenia
+Folclor
+Ansamblul Flacara
+Prahovei
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194705
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Suita Jocuri Oltenia
+Folclor
+Ansamblul Flacara
+Prahovei
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+4
+0
+1
+Creart Constitutiei
+159194706
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Buna Veste Gazda-n
+Casa
+Colinda Populara
+Tronos Jr
+Christmas
+Constitutiei
+Decembrie 2025
+4
+0
+1
+Creart Constitutiei
+159194707
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Toata Obstea
+Crestineasca
+Manastirea
+Camarzani
+Tronos Jr
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194708
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Sara-i Mare Sara- I
+Mare
+Colind Arhaic
+Tronos Jr
+Christmas
+Constitutiei
+Decembrie 2025
+4
+0
+1
+Creart Constitutiei
+159194709
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Mare Iarna O
+Picatu
+Ioan Bocsa
+Tronos Jr
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194710
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Ciucur Verde De
+Matasa
+Colind Popular
+Tronos Jr
+Christmas
+Constitutiei
+Decembrie 2025
+2
+30
+1
+Creart Constitutiei
+159194711
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Sus Boieri Nu Mai
+Dormiti
+Folclor
+Tronos Jr
+Christmas
+Constitutiei
+Decembrie 2025
+2
+30
+1
+Creart Constitutiei
+159194712
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Simera Ta Fota
+Urare Traditionala
+Greceasca
+Tronos Jr
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194713
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Intr-o Zi Sfanta
+Marie
+Colind Traditional
+Tronos Jr
+Christmas
+Constitutiei
+Decembrie 2025
+2
+30
+1
+Creart Constitutiei
+159194714
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Si - Am Plecat Sa
+Colindam
+Colind Popular
+Tronos Jr
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194715
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Din An In An
+Folclor
+Allegretto Romania
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+1
+29
+1
+Creart Constitutiei
+159194716
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Zurgalai Zurgalai
+Anonim
+Allegretto Romania
+Adaptare Jingle
+Bells
+Christmas
+Constitutiei
+Decembrie 2025
+2
+32
+1
+Creart Constitutiei
+159194717
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colindam Iarna
+Folclor
+Allegretto Romania
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+16
+1
+Creart Constitutiei
+159194718
+2026-139
+Spectacole CREART
+- Decembrie 2025
+We Wish You A
+Merry Christ
+Folclor Englezesc
+Allegretto Romania
+Folclor Englezesc
+Christmas
+Constitutiei
+Decembrie 2025
+1
+5
+1
+Creart Constitutiei
+159194719
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colaj De Craciun
+Adaptare Din Lb
+Engleza
+Allegretto Romania
+Si Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+4
+4
+1
+Creart Constitutiei
+159194720
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Ciucur Verde De
+Matase
+Anonim
+Anonim
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194721
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Steaua
+Carmen Felicia
+Sarcina
+Ansamblul Roua-
+closani
+Carmen Felicia
+Sarcina
+Christmas
+Constitutiei
+Decembrie 2025
+1
+56
+1
+Creart Constitutiei
+159194722
+2026-139
+Spectacole CREART
+- Decembrie 2025
+La Marginea
+Satului
+Carmen Felicia
+Sarcina
+Ansamblul Roua-
+closani
+Carmen Felicia
+Sarcina
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194723
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colindam Din Sat In
+Sat
+Carmen Felicia
+Sarcina
+Ansamblul Roua-
+closani
+Carmen Felicia
+Sarcina
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194724
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Hai Cu Noi Sa
+Colindam
+Carmen Felicia
+Sarcina
+Ansamblul Roua-
+closani
+Carmen Felicia
+Sarcina
+Christmas
+Constitutiei
+Decembrie 2025
+2
+55
+1
+Creart Constitutiei
+159194725
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Hai De Graba Boieri
+Mari
+Carmen Felicia
+Sarcina
+Carmen Felicia
+Sarcina
+Carmen Felicia
+Sarcina
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194726
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Am Plecat In Pitarai
+Carmen Felicia
+Sarcina
+Carmen Felicia
+Sarcina
+Carmen Felicia
+Sarcina
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194727
+2026-139
+Spectacole CREART
+- Decembrie 2025
+La Viflaim Venit-au
+Olguta Berbec
+Carmen Felicia
+Sarcina
+Olguta Berbec
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194728
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Ninge Lar Ca-n
+Povesti
+Maria Ene
+Trupa Joben
+Maria Ene
+Christmas
+Constitutiei
+Decembrie 2025
+1
+20
+1
+Creart Constitutiei
+159194729
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Nu-s Prieten Cu
+Hapciu
+Maria Ene
+Trupa Joben
+Maria Ene
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194730
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Eu Cred In Tine
+Mos Craciun
+Maria Ene
+Magda Condurache
+Si Trupa Joben
+Maria Ene
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194731
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colindam Colindam
+Folclor Romanesc
+Magda Condurache
+Si Trupa Joben
+Folclor Romanesc
+Christmas
+Constitutiei
+Decembrie 2025
+2
+50
+1
+Creart Constitutiei
+159194732
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Florile Dalbe
+Folclor Romanesc
+Zaira Vasi
+Cimpeanu
+Folclor Romanesc
+Christmas
+Constitutiei
+Decembrie 2025
+2
+5
+1
+Creart Constitutiei
+159194733
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Kimeroni
+Folclor Grecesc
+Ionut Galani
+Folclor Grecesc
+Christmas
+Constitutiei
+Decembrie 2025
+3
+10
+1
+Creart Constitutiei
+159194734
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Opa Nina Nai
+Folclor Grecesc
+Ionut Galani
+Folclor Grecesc
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194735
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Hi Evdokia
+Folclor Grecesc
+Ionut Galani
+Folclor Grecesc
+Christmas
+Constitutiei
+Decembrie 2025
+3
+10
+1
+Creart Constitutiei
+159194736
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colaj
+Folclor Grecesc
+Ionut Galani
+Folclor Grecesc
+Christmas
+Constitutiei
+Decembrie 2025
+10
+0
+1
+Creart Constitutiei
+159194737
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Horepse
+Folclor Grecesc
+Ansamblul Asteria
+Folclor Grecesc
+Christmas
+Constitutiei
+Decembrie 2025
+3
+47
+1
+Creart Constitutiei
+159194738
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Itia
+Folclor Grecesc
+Ansamblul Asteria
+Folclor Grecesc
+Christmas
+Constitutiei
+Decembrie 2025
+2
+48
+1
+Creart Constitutiei
+159194739
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Ta Kamera Paidea
+Folclor Grecesc
+Ansamblul Asteria
+Folclor Grecesc
+Christmas
+Constitutiei
+Decembrie 2025
+3
+6
+1
+Creart Constitutiei
+159194740
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Armana
+Folclor
+Ansamblul Pilisterlu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+35
+1
+Creart Constitutiei
+159194741
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Tumbe Tumbe
+Folclor
+Ansamblul Pilisterlu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+4
+0
+1
+Creart Constitutiei
+2026-139
+159194742
+Spectacole CREART
+- Decembrie 2025
+Paidusca
+Folclor
+Ansamblul Pilisterlu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194743
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Poala Ta Chindisita
+Folclor
+Ansamblul Pilisterlu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194744
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Pamporea
+Hrista Lupci
+Ansamblul Pilisterlu
+Nushi Tulliu
+Christmas
+Constitutiei
+Decembrie 2025
+4
+0
+1
+Creart Constitutiei
+159194745
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Deschide Usa
+Crestine
+Folclor
+Sunetul Muzicii
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+13
+1
+Creart Constitutiei
+159194746
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Sculati Frati
+Folclor
+Sunetul Muzicii
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+42
+1
+Creart Constitutiei
+159194747
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Fulgii Lui Mos
+Craciun
+Robert Costin
+Sunetul Muzicii
+Robert Costin
+Christmas
+Constitutiei
+Decembrie 2025
+3
+41
+1
+Creart Constitutiei
+159194748
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Bucovina
+Traditional
+Ovidiu Lipan
+Tandarica Fanfara
+Shukar
+Traditional
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194749
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Sarba De La
+Cosmesti
+Fanfara Shukar
+Ovidiu Lipan
+Tandarica Fanfara
+Shukar
+Ovidiu Lipan
+Tandarica
+Christmas
+Constitutiei
+Decembrie 2025
+3
+30
+1
+Creart Constitutiei
+159194750
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Deschide Nana
+Usile
+Folclor
+Ma Ra Mu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194751
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colindam Iarna
+Folclor
+Ma Ra Mu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194752
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Draguleana
+Folclor
+Ma Ra Mu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194753
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Floare Vine Cioara
+Folclor
+Ma Ra Mu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+5
+0
+1
+Creart Constitutiei
+159194754
+2026-139
+Spectacole CREART
+- Decembrie 2025
+La Betleem Acolo-n
+Jos
+Folclor
+Ma Ra Mu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194755
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Doua Stele Doua
+Surori
+Folclor
+Ma Ra Mu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194756
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Vine Vulpea De La
+Munte
+Folclor
+Ma Ra Mu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194757
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colindul Cerbului
+Folclor
+Ma Ra Mu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194758
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Sus In Varful
+Muntelui
+Folclor
+Ma Ra Mu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+159194759
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Asta-i Seara De
+Craciun
+Folclor
+Ma Ra Mu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194760
+2026-139
+Spectacole CREART
+- Decembrie 2025
+O Ce Veste
+Minunata
+Folclor
+Ma Ra Mu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194761
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Oh Holy Night
+International
+Madalina Lupu
+&band
+International
+Christmas
+Constitutiei
+Decembrie 2025
+5
+0
+1
+Creart Constitutiei
+159194762
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Last X-mas
+International
+Madalina Lupu
+&band
+International
+Christmas
+Constitutiei
+Decembrie 2025
+4
+0
+1
+Creart Constitutiei
+159194763
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Din Cer Senin
+International
+Madalina Lupu
+&band
+International
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194764
+2026-139
+Spectacole CREART
+What Child Is 
+This?
+International
+Madalina Lupu
+International
+Christmas
+Decembrie 2025
+2
+0
+1
+Creart Constitutiei
+- Decembrie 2025
+&band
+Constitutiei
+159194765
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Ninge Prin Oras
+Alexandra Cirlan
+Andantino
+Alexandra Cirlan
+Christmas
+Constitutiei
+Decembrie 2025
+3
+3
+1
+Creart Constitutiei
+159194766
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Clopotell De
+Craciun
+Maria Ene
+Andantino
+Maria Ene
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194767
+2026-139
+Spectacole CREART
+- Decembrie 2025
+In Asteptarea
+Mosulu
+Maria Ene
+Andantino
+Maria Ene
+Christmas
+Constitutiei
+Decembrie 2025
+2
+45
+1
+Creart Constitutiei
+159194768
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Tot Ce Vreau De
+Craciun
+Dan Iagnov
+Andantino
+Dan Iagnov
+Christmas
+Constitutiei
+Decembrie 2025
+2
+40
+1
+Creart Constitutiei
+159194769
+2026-139
+Spectacole CREART
+- Decembrie 2025
+E Sarbatoare
+Marius Pop
+Andantino
+Marius Pop
+Christmas
+Constitutiei
+Decembrie 2025
+2
+17
+1
+Creart Constitutiei
+159194770
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Urare De Craciun
+Colind Popular
+Andantino
+Colind Popular
+Christmas
+Constitutiei
+Decembrie 2025
+3
+1
+1
+Creart Constitutiei
+159194771
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Perfect Christmas
+International
+Aryma & Meloritm
+International
+Christmas
+Constitutiei
+Decembrie 2025
+2
+10
+1
+Creart Constitutiei
+159194772
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Dragostea-i Un
+Carnaval
+Andreea Balan
+Christmas
+Constitutiei
+Decembrie 2025
+3
+25
+1
+Creart Constitutiei
+159194773
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Fericire
+Andreea Balan
+Madalina Petre
+Andreea Balan
+Bacula Ionut
+Christmas
+Constitutiei
+Decembrie 2025
+2
+53
+1
+Creart Constitutiei
+159194774
+2026-139
+Spectacole CREART
+- Decembrie 2025
+O Brad Faimos
+Catalin Dascalu
+Iuliana Beregoi
+Catalin Dascalu
+Christmas
+Constitutiei
+Decembrie 2025
+2
+59
+1
+Creart Constitutiei
+159194775
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colaj Colinde
+Iuliana Beregoi
+Iuliana Beregi1
+Iuliana Beregoi
+Christmas
+Constitutiei
+Decembrie 2025
+10
+0
+1
+Creart Constitutiei
+159194776
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Tutti Frutti
+Catalin Dascalu
+Iuliana Beregoi
+Catalin Dascalu
+Christmas
+Constitutiei
+Decembrie 2025
+1
+53
+1
+Creart Constitutiei
+159194777
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Altfel De Colind
+Theea Miculescu
+Catalin Dascalu
+Iuliana Beregoi
+Theea Miculescu
+Catalin Dascalu
+Christmas
+Constitutiei
+Decembrie 2025
+3
+25
+1
+Creart Constitutiei
+159194778
+2026-139
+Spectacole CREART
+- Decembrie 2025
+La Betleem Acolo-n
+Jos
+Folclor
+Iulia Vantur
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+10
+1
+Creart Constitutiei
+159194779
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colinde 
+Colinde
+Folclor
+Iulia Vantur
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+10
+0
+1
+Creart Constitutiei
+159194780
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Dans Bucovina
+Folclor
+Junii Sibiului
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+2
+30
+1
+Creart Constitutiei
+159194781
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Pun Prinsoare
+Feciorii
+Folclor
+Andreea Vulcu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194782
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Asta-i Seara De
+Craciun
+Folclor
+Andreea Vulcu
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194783
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Seara Sfanta De
+Craciun
+Folclor
+Gabriel Dumitru
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194784
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Azi E Sarbatoare
+Folclor
+Ana Duminica
+Gabriel Dumitru
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194785
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Jocul Caiutilor
+Folclor
+Andreea Haisan
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194786
+2026-139
+Spectacole CREART
+Trandafir De La
+Folclor
+Andreea Haisan
+Folclor
+Christmas
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+- Decembrie 2025
+Moldova
+Constitutiei
+159194787
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Intr-o Noapte Fara
+Luna
+Folclor
+Alina Bica
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194788
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Asta-i Hategana
+Noastra
+Folclor
+Alina Bica
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194789
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Hai Mandruta La
+Poiana
+Folclor
+Traian Stoica
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+3
+0
+1
+Creart Constitutiei
+159194790
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colinde De Craciun
+Folclor
+Grupul Anghelos
+Folclor
+Christmas
+Constitutiei
+Decembrie 2025
+9
+0
+1
+Creart Constitutiei
+159194791
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Summer Afro House
+Sunset Mix 2024
+Vol 5
+Bois De Rose By
+Settow
+Dj Set
+Bois De Rose By
+Settow
+Christmas
+Constitutiei
+Decembrie 2025
+1
+0
+1
+Creart Constitutiei
+159194792
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Flowers
+Yann Muller
+Dj Set
+Yann Muller
+Christmas
+Constitutiei
+Decembrie 2025
+4
+30
+1
+Creart Constitutiei
+159194793
+2026-139
+Spectacole CREART
+- Decembrie 2025
+How You Feel
+Dj Set
+-
+Christmas
+Constitutiei
+Decembrie 2025
+5
+0
+1
+Creart Constitutiei
+159194794
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Texas Hold Em Vs
+Purple Disco (matt
+Suave Mashup)
+Dj Set
+Christmas
+Constitutiei
+Decembrie 2025
+5
+15
+1
+Creart Constitutiei
+159194795
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Dont Have To (xtd
+Mix)
+Ghostmasters
+Dj Set
+Ghostmasters
+Christmas
+Constitutiei
+Decembrie 2025
+5
+30
+1
+Creart Constitutiei
+159194796
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Lo Consigo (xtd
+Mix)
+Sphynx
+Dj Set
+Sphynx
+Christmas
+Constitutiei
+Decembrie 2025
+5
+40
+1
+Creart Constitutiei
+159194797
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Las Cartas
+P Rivas & Waae &
+Peter Guzman
+Dj Set
+P Rivas & Waae &
+Peter Guzman
+Christmas
+Constitutiei
+Decembrie 2025
+5
+55
+1
+Creart Constitutiei
+159194798
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Serenata
+Andre Rizo & Dj
+Criswell
+Di Set
+Andre Rizo & Dj
+Criswell
+Christmas
+Constitutiei
+Decembrie 2025
+6
+10
+1
+Creart Constitutiei
+159194799
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Don T Have To (xtd
+Mix)
+Ghostmasters
+Dj Set
+Ghostmasters
+Christmas
+Constitutiei
+Decembrie 2025
+4
+12
+1
+Creart Constitutiei
+159194800
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Muzica Noua
+Colinde 2024
+(romanian
+Christmas Mix
+Party)
+Dj Vyger
+Dj Set
+Dj Vyger
+Christmas
+Constitutiei
+Decembrie 2025
+5
+30
+1
+Creart Constitutiei
+159194801
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colaj Modern - Cele
+Mai Noi Colinde
+Crestine 2025
+Celemai Iubite
+Colinde
+Music
+Dj Set
+Music
+Christmas
+Constitutiei
+Decembrie 2025
+6
+0
+1
+Creart Constitutiei
+159194802
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Cele Mai Iubite
+Colindetraditionale
+Romanesti 2024
+Colinde
+Traditionale
+Dj Set
+Colinde
+Traditionale
+Christmas
+Constitutiei
+Decembrie 2025
+4
+15
+1
+Creart Constitutiei
+159194803
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Make Way
+Matthew West
+Dj Set
+Matthew West
+Christmas
+Constitutiei
+Decembrie 2025
+3
+10
+1
+Creart Constitutiei
+159194804
+2026-139
+Spectacole CREART
+- Decembrie 2025
+The First Noel
+Carrie Underwood
+Dj Set
+Carrie Underwood
+Christmas
+Constitutiei
+Decembrie 2025
+3
+45
+1
+Creart Constitutiei
+159194805
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Marilena
+Marius Mihalache
+Marius Mihalache
+Band
+Christmas Opera
+Decembrie 2025
+6
+20
+1
+Creart Opera
+159194806
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Free
+International
+Aryivia
+International
+Christmas Opera
+Decembrie 2025
+3
+10
+1
+Creart Opera
+159194807
+2026-139
+Spectacole CREART
+Pe Un Patl De Fan
+Si Flori
+Sorina Ureche
+Meloritm
+Costache Ioanid
+Christmas Opera
+Decembrie 2025
+2
+40
+1
+Creart Opera
+- Decembrie 2025
+159194808
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Maga Sarbatorilor
+De Iarna
+Folclor
+Meloritm
+Folclor
+Christmas Opera
+Decembrie 2025
+3
+0
+1
+Creart Opera
+159194809
+2026-139
+Spectacole CREART
+- Decembrie 2025
+In Noaptea Sfanta
+De Craciun
+Folclor
+Meloritm
+Folclor
+Christmas Opera
+Decembrie 2025
+3
+0
+1
+Creart Opera
+159194810
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Oci Ciornie
+Folclor Rusesc
+Adrian Nor
+Folclor Rusesc
+Christmas Opera
+Decembrie 2025
+4
+30
+1
+Creart Opera
+159194811
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Deschide Usa
+Crestine
+Traditional
+Damian Draghici
+Cristina Stroe
+Traditional
+Christmas Opera
+Decembrie 2025
+4
+17
+1
+Creart Opera
+159194812
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Sculati Gazde Nu
+Dormiti
+Traditional
+Damian Draghici
+Cristina Stroe
+Traditional
+Christmas Opera
+Decembrie 2025
+4
+46
+1
+Creart Opera
+159194813
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Domn Domn Sa-
+naltam
+Traditional
+Damian Draghici
+Cristina Stroe
+Traditional
+Christmas Opera
+Decembrie 2025
+4
+55
+1
+Creart Opera
+159194814
+2026-139
+Spectacole CREART
+- Decembrie 2025
+We Wish You A
+Merry Christmas
+International
+Damian Draghici
+Cristina Stroe
+International
+Christmas Opera
+Decembrie 2025
+4
+45
+1
+Creart Opera
+159194815
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Jingle Bells
+International
+Damian Draghici
+Cristina Stroe
+International
+Christmas Opera
+Decembrie 2025
+4
+55
+1
+Creart Opera
+159194816
+2026-139
+Spectacole CREART
+- Decembrie 2025
+La Viflaim Acolo-n
+Jos
+Traditional
+Damian Draghici
+Cristina Stroe
+Traditional
+Christmas Opera
+Decembrie 2025
+4
+15
+1
+Creart Opera
+159194817
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Linu-i Un Si Iara
+Lin
+Traditional
+Damian Draghici
+Cristina Stroe
+Traditional
+Christmas Opera
+Decembrie 2025
+3
+6
+1
+Creart Opera
+159194818
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Silent Night
+International
+Damian Draghici
+Cristina Stroe
+International
+Christmas Opera
+Decembrie 2025
+3
+5
+1
+Creart Opera
+159194819
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Glorie In Ceruri
+Cristina Stroe
+Damian Draghici
+Cristina Stroe
+Cristina Stroe Ionut
+Valcu
+Christmas Opera
+Decembrie 2025
+4
+36
+1
+Creart Opera
+159194820
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Sa Fiu Cu Voi Iar
+De Craciun
+Cristina Stroe
+Damian Draghici
+Cristina Stroe
+Cristina Stroe Ionut
+Valcu
+Christmas Opera
+Decembrie 2025
+2
+59
+1
+Creart Opera
+159194821
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Crestini Craciunul
+A Sosit
+Traditional
+Damian Draghici
+Cristina Stroe
+Traditional
+Christmas Opera
+Decembrie 2025
+3
+45
+1
+Creart Opera
+159194822
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Scoala Gazda Din
+Patut
+Traditional
+Damian Draghici
+Cristina Stroe
+Traditional
+Christmas Opera
+Decembrie 2025
+7
+49
+1
+Creart Opera
+159194823
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Sus La Poarta
+Raiului
+Traditional
+Damian Draghici
+Cristina Stroe
+Traditional
+Christmas Opera
+Decembrie 2025
+2
+30
+1
+Creart Opera
+159194824
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Doina La Nai
+Traditional
+Damian Draghici
+Cristina Stroe
+Traditional
+Christmas Opera
+Decembrie 2025
+2
+49
+1
+Creart Opera
+159194825
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Dance The Night
+Away
+Crepcia Radu
+Draganescu
+Andreea
+Zum Music
+Andreea Crepcia
+Christmas Opera
+Decembrie 2025
+5
+0
+1
+Creart Opera
+159194826
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Asculta Iviuzica
+Crepcia Radu
+Draganescu
+Andreea
+Zum Music
+Andreea Crepcia
+Christmas Opera
+Decembrie 2025
+5
+0
+1
+Creart Opera
+159194827
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Water Of Life
+Crepcia
+Zum Music
+Andreea Crepcia
+Christmas Opera
+Decembrie 2025
+5
+0
+1
+Creart Opera
+159194828
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Mos Craciun
+Folclor Radu
+Draganescu
+Andreea
+Zum Music
+Folclor
+Christmas Opera
+Decembrie 2025
+5
+0
+1
+Creart Opera
+159194829
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Electric Valentine
+Crepcia
+Zum Music
+Andreea Crepcia
+Christmas Opera
+Decembrie 2025
+5
+0
+1
+Creart Opera
+159194830
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Sus Boieri
+Folclor
+Zum Music
+Folclor
+Christmas Opera
+Decembrie 2025
+5
+0
+1
+Creart Opera
+159194831
+2026-139
+Spectacole CREART
+- Decembrie 2025
+O Ce Veste
+Minunata
+Traditional
+Stephanie Radu
+Alin Stoica Maria
+Voiculet
+Traditional
+Christmas Opera
+Decembrie 2025
+3
+11
+1
+Creart Opera
+159194832
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Aseara Pe-nserate
+Traditional
+Stephanie Radu
+Aurelian Dinca
+Traditional Stefan
+Dimitriu
+Christmas Opera
+Decembrie 2025
+3
+37
+1
+Creart Opera
+159194833
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Vin Colindatorii
+Radu Salajan
+Stephanie Radu
+Alin Stoica
+Ada Coltan
+Christmas Opera
+Decembrie 2025
+3
+39
+1
+Creart Opera
+159194834
+2026-139
+Spectacole CREART
+- Decembrie 2025
+I M The Happiest
+Cathy Lynn
+Irina Sarbu Band
+Christmas Opera
+Decembrie 2025
+3
+50
+1
+Creart Opera
+159194835
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Deschide Usa
+Crestine
+Folclor
+Sunetul Mum!!
+Folclor
+Christmas Opera
+Decembrie 2025
+3
+13
+1
+Creart Opera
+159194836
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Linu-i Lin Si Iara
+Lin
+Folclor
+Sunetul Muzicii
+Folclor
+Christmas Opera
+Decembrie 2025
+2
+57
+1
+Creart Opera
+159194837
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Vin Acasa De
+Craciun
+Marius Moga
+Sunetul Muzicii
+Mihai Eminovici
+Christmas Opera
+Decembrie 2025
+3
+45
+1
+Creart Opera
+159194838
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Potpuriu
+Folclor
+Acapella
+Folclor
+Christmas Opera
+Decembrie 2025
+4
+0
+1
+Creart Opera
+159194839
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Colaj
+Folclor
+Acapella
+Folclor
+Christmas Opera
+Decembrie 2025
+6
+0
+1
+Creart Opera
+159194840
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Steaua Sus Rasare
+Folclor
+Jazzappella
+Folclor
+Christmas Opera
+Decembrie 2025
+4
+0
+1
+Creart Opera
+159194841
+2026-139
+Spectacole CREART
+- Decembrie 2025
+E Frumos De
+Craciun
+Viad Mirita
+Vlad Mirita
+Viad Mirita
+Christmas Opera
+Decembrie 2025
+3
+37
+1
+Creart Opera
+159194842
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Deschide Usa
+Crestine
+Folclor
+Narcisa Suciu
+Folclor
+Christmas Opera
+Decembrie 2025
+2
+0
+1
+Creart Opera
+159194843
+2026-139
+Spectacole CREART
+- Decembrie 2025
+La Viflaim Acolo-n
+Jos
+Folclor
+Narcisa Suciu
+Folclor
+Christmas Opera
+Decembrie 2025
+4
+0
+1
+Creart Opera
+159194844
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Fiule Iisus
+Folclor
+Narcisa Suciu
+Folclor
+Christmas Opera
+Decembrie 2025
+4
+0
+1
+Creart Opera
+159194845
+2026-139
+Spectacole CREART
+- Decembrie 2025
+De La Rasarit
+Folclor
+Narcisa Suciu
+Folclor
+Christmas Opera
+Decembrie 2025
+5
+0
+1
+Creart Opera
+159194846
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Lasa-ne Parinte-n
+Casa
+Folclor
+Narcisa Suciu
+Folclor
+Christmas Opera
+Decembrie 2025
+4
+0
+1
+Creart Opera
+159194847
+2026-139
+Spectacole CREART
+- Decembrie 2025
+In Orasul Betleem
+Folclor
+Narcisa Sum
+Folclor
+Christmas Opera
+Decembrie 2025
+4
+0
+1
+Creart Opera
+159194848
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Trambitat-au Ingerii
+Folclor
+Narcisa Suciu
+Folclor
+Christmas Opera
+Decembrie 2025
+4
+0
+1
+Creart Opera
+159194849
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Astazi Prorociile
+Folclor
+Narcisa Suciu
+Folclor
+Christmas Opera
+Decembrie 2025
+5
+0
+1
+Creart Opera
+159194850
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Buna Veste Gazda-n
+Casa
+Colinda Populara
+Tronos Junior
+Necunoscut
+Christmas Opera
+Decembrie 2025
+4
+0
+1
+Creart Opera
+159194851
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Toata Obstea
+Crestineasca
+Manastirea
+Camarzani
+Tronos Junior
+Christmas Opera
+Decembrie 2025
+2
+0
+1
+Creart Opera
+159194852
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Sara-i Mare 
+Sara-i
+Mare
+Colind Arhaic
+Tronos Junior
+Necunoscut
+Christmas Opera
+Decembrie 2025
+4
+0
+1
+Creart Opera
+159194853
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Mare Iarna O
+Picatu
+Ioan Bocsa
+Tronos Junior
+Ioan Bocsa
+Christmas Opera
+Decembrie 2025
+2
+0
+1
+Creart Opera
+159194854
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Ciucur Verde De
+Matasa
+Colind Popular
+Tronos Junior
+Necunoscut
+Christmas Opera
+Decembrie 2025
+2
+30
+1
+Creart Opera
+159194855
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Sus Boieri Nu Mai
+Dormiti
+Folclor
+Tronos Junior
+Folclor
+Christmas Opera
+Decembrie 2025
+2
+30
+1
+Creart Opera
+159194856
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Simera Ta Fota
+International
+Tronos Junior
+International
+Christmas Opera
+Decembrie 2025
+3
+0
+1
+Creart Opera
+159194857
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Intr-o Zi Sfanta
+Marie
+Folclor
+Tronos Junior
+Necunoscut
+Christmas Opera
+Decembrie 2025
+2
+30
+1
+Creart Opera
+159194858
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Si-am Plecat Sa
+Colindam
+Folclor
+Tronos Junior
+Folclor
+Christmas Opera
+Decembrie 2025
+2
+0
+1
+Creart Opera
+159194859
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Gemiler Giresune
+The Swingle
+Singers
+Blue Noise
+Traditional
+Christmas Opera
+Decembrie 2025
+2
+35
+1
+Creart Opera
+159194860
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Trei Crai De La
+Rasarit
+Xenti Runceanu
+Irina Baiant
+Folclor
+Christmas Opera
+Decembrie 2025
+5
+44
+1
+Creart Opera
+159194861
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Mandru-i Cerul
+Folclor
+Irina Baiant
+Folclor
+Christmas Opera
+Decembrie 2025
+5
+56
+1
+Creart Opera
+159194862
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Sus Boieri Nu Mai
+Dormiti
+Magdalena Faur Gp
+De Palestrina Ar
+Haydn
+Corul De Copii
+Radio
+Christmas Opera
+Decembrie 2025
+2
+45
+1
+Creart Opera
+159194863
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Slava Intru Cei De
+Sus
+Ioan D Chirescu
+Corul De Copii
+Radio
+Christmas Opera
+Decembrie 2025
+1
+10
+1
+Creart Opera
+159194864
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Dragaicele
+Andrei Mihai Mirela
+Borodi Lucian
+Naste Aura Sova
+Aura Sova
+Aura Sova Mirela
+Borodi
+Christmas Opera
+Decembrie 2025
+3
+2
+1
+Creart Opera
+159194865
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Du-ma
+Andrei Mihai Mirela
+Borodl Lucian
+Naste
+Aura Sova
+Mirela Borodi
+Christmas Opera
+Decembrie 2025
+3
+47
+1
+Creart Opera
+159194866
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Inimioara
+Gabriel Stanoiu
+Loredana Cavasdan
+Aura Sova
+Loredana Cavasdan
+Christmas Opera
+Decembrie 2025
+3
+10
+1
+Creart Opera
+159194867
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Scrisoare Pentru
+Mama
+Gabriel Stanoiu
+Vlad Ciresan
+Aura Sova
+Vlad Ciresan
+Christmas Opera
+Decembrie 2025
+3
+12
+1
+Creart Opera
+159194868
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Ocara
+Andrei Mihai Mirela
+Borodl Lucian
+Naste
+Aura Sova
+Mirela Borodi
+Christmas Opera
+Decembrie 2025
+4
+5
+1
+Creart Opera
+159194869
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Lupilor
+Gabriel Stanoiu
+Dorian Micu
+Aura Sova
+Dorian Micu
+Christmas Opera
+Decembrie 2025
+2
+56
+1
+Creart Opera
+159194870
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Sarmana Turturica
+Folclor
+Aura Sova
+Folclor
+Christmas Opera
+Decembrie 2025
+5
+1
+1
+Creart Opera
+159194871
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Cand Eram Eram
+Eram
+Folclor
+Aura Sova
+Folclor
+Christmas Opera
+Decembrie 2025
+4
+3
+1
+Creart Opera
+159194872
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Saraiman
+Folclor
+Aura Sova
+Folclor
+Christmas Opera
+Decembrie 2025
+5
+5
+1
+Creart Opera
+159194873
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Milky Holiday
+-
+Christmas
+Universitate
+Decembrie 2025
+3
+5
+1
+Creart Universitate
+159194874
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Ze Roberto
+Moojo
+-
+Christmas
+Universitate
+Decembrie 2025
+7
+44
+1
+Creart Universitate
+159194875
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Got 2 Be Loved
+(extended Mix)
+Henry Greenwood
+Henry Greenwood
+Christmas
+Universitate
+Decembrie 2025
+7
+15
+1
+Creart Universitate
+159194876
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Ze Roberto
+(extended Mix)
+Moojo
+_
+Christmas
+Universitate
+Decembrie 2025
+7
+44
+1
+Creart Universitate
+159194877
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Last (original Mix)
+-
+Emma Hoet I
+Christmas
+Universitate
+Decembrie 2025
+6
+40
+1
+Creart Universitate
+159194878
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Sunset Kickin
+(original Mix)
+Mesmer
+Christmas
+Universitate
+Decembrie 2025
+4
+56
+1
+Creart Universitate
+159194879
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Milky Holiday
+-
+_
+Christmas
+Universitate
+Decembrie 2025
+3
+5
+1
+Creart Universitate
+159194880
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Milky Holiday
+Christmas
+Universitate
+Decembrie 2025
+3
+5
+1
+Creart Universitate
+159194881
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Milky Holiday
+Christmas
+Universitate
+Decembrie 2025
+0
+12
+1
+Creart Universitate
+159194882
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Could We Fall In
+Love
+Christmas
+Universitate
+Decembrie 2025
+3
+24
+1
+Creart Universitate
+159194883
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Could We Fall In
+Love
+Christmas
+Universitate
+Decembrie 2025
+3
+25
+1
+Creart Universitate
+159194884
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Milky Holiday
+_
+Christmas
+Universitate
+Decembrie 2025
+3
+5
+1
+Creart Universitate
+159194885
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Milky Holiday
+Got Milk?
+Got Milk?
+Christmas
+Universitate
+Decembrie 2025
+3
+5
+1
+Creart Universitate
+159194886
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Could We Fall In
+Love
+Celestial Castles
+Cara Rainer
+Celestial Castles
+Cara Rainer
+Christmas
+Universitate
+Decembrie 2025
+3
+24
+1
+Creart Universitate
+159194887
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Milky Holiday
+-
+-
+Christmas
+Universitate
+Decembrie 2025
+3
+5
+1
+Creart Universitate
+159194888
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Could We Fall In
+Love
+-
+-
+Christmas
+Universitate
+Decembrie 2025
+3
+25
+1
+Creart Universitate
+159194889
+2026-139
+Spectacole CREART
+- Decembrie 2025
+Milky Holiday
+Got Milk?
+Got Milk?
+Christmas
+Universitate
+Decembrie 2025
+3
+5
+1
+Creart Universitate
