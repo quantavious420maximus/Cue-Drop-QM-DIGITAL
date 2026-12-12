@@ -1,0 +1,1639 @@
+# Scena twin of the organisers' ticketing API.
+# Operation and field names are copied verbatim from spec section 7.1 and are not to be renamed.
+# Money is returned in RON as floats with 2 decimals, like theirs. Internally everything is integer bani.
+
+type Query {
+  currentStoreProducts: [Product!]!
+  storeConfig: StoreConfig!
+  eps_cart(cart_id: String!): eps_Cart
+  # Takes an e-mail argument because this plan has no login; the real one reads the session.
+  customerTickets(email: String!): [Ticket!]!
+  installmentOptionsForCart(cart_id: String!): InstallmentOptions!
+  getWristbandTransactions(serial: String!): [WristbandTransaction!]!
+  # Takes an e-mail argument because this plan has no login.
+  customerInstallmentPlans(email: String!): [InstallmentPlan!]!
+  # Ours, not the ticketing platform's. Conflicts are only ever computed on the invented dataset.
+  scena_documents: [scena_Document!]!
+  scena_rules(status: String): [scena_Rule!]!
+  scena_conflicts: [scena_Conflict!]!
+  # status: "open" or "closed"; omitted means all.
+  scena_supportCases(status: String): [scena_SupportCase!]!
+  # Questions answered since an ISO timestamp (default: the start of today, UTC), most frequent first.
+  scena_intentCounts(since: String): [scena_IntentCount!]!
+  # Clipuri. Unknown ids give null or an empty list, never an error.
+  scena_campaigns: [scena_Campaign!]!
+  scena_campaign(id: String!): scena_Campaign
+  # limit defaults to 10.
+  scena_leaderboard(campaignId: String!, limit: Int): [scena_LeaderboardRow!]!
+  scena_participant(campaignId: String!, fanId: String!): scena_ParticipantPage
+  # Recomandări. The fan's offers (at most three; they are stored and counted as shown the first time). Unknown fan gives an empty list.
+  scena_offers(fanId: String!): [scena_Offer!]!
+  scena_priorities: [scena_Priority!]!
+  # Counted from the journal since an ISO timestamp (default: the start of today, UTC). One row per gap.
+  scena_offerStats(since: String): [scena_OfferStat!]!
+  # Anti-fraudă. Unknown sessions and ids give an empty answer or user_errors, never an error.
+  scena_launch: scena_Launch!
+  # Where a session stands in the waiting room; the token is there once it is admitted.
+  scena_queueStatus(sessionId: String!): scena_QueueStatus!
+  scena_riskRules: [scena_RiskRule!]!
+  scena_riskThresholds: scena_Thresholds!
+  # Groups of three or more buyers linked by a device, a card fingerprint or look-alike e-mails. Values are masked.
+  scena_networks: [scena_Network!]!
+  # Counted from the journal since an ISO timestamp (default: the start of today, UTC).
+  scena_launchStats(since: String): scena_LaunchStats!
+  # Tries that were not simply let through, newest first (limit defaults to 50).
+  scena_stoppedAttempts(since: String, limit: Int): [scena_StoppedAttempt!]!
+  # Logistică. Times are local, YYYY-MM-DDTHH:MM, with no time zone. Unknown ids give an empty answer or user_errors.
+  scena_programme: scena_Programme!
+  # Tasks from confirmed deadline rules of „Contract…” documents, plus tasks tied to a slot. status: "de_facut" or "facut"; omitted means all.
+  scena_tasks(status: String): [scena_Task!]!
+  scena_notifications(barcode: String!): [scena_Notification!]!
+  # Lansare într-o zi. Checklist, contradictions and pending rules are worked out at the time of the query. Unknown ids give null or an empty list.
+  scena_launchDrafts: [scena_LaunchDraft!]!
+  scena_launchDraft(id: String!): scena_LaunchDraft
+  # The poll of every open screen: what happened after `since` that matters to the role. since -1 only asks where the journal is.
+  scena_live(since: Int!, role: String!, subject: String): scena_Live!
+  # The organiser's side of an artist's message (empty for any other session).
+  scena_incidents: [scena_Report!]!
+  scena_incident(id: String!): scena_IncidentView
+  # The teams' tasks; team is transport, tehnic, comunicare or suport. Echipa and the organiser only.
+  scena_teamTasks(team: String): [scena_TeamTask!]!
+  # The director's list and the run that is going on (organiser only).
+  scena_scenarios: [scena_Scenario!]!
+  scena_scenarioRun: scena_ScenarioRun
+  # The director's wall: what every pane shows now and what the scenario is doing. The owner's session only, null for any role.
+  scena_wall(scenario: String, layout: String): scena_Wall
+  # Structura evenimentului: 12 direcții, 84 de departamente, 959 de posturi, 48 de puncte de lucru. Organizer only; for any other session the
+  # answers are empty or null. Unknown ids give null. `scena_map` is all a map needs (positions, badges, people on duty) and never the 959 posts.
+  scena_map(department_id: String): scena_Map
+  scena_structure: [scena_Direction!]!
+  scena_department(id: String!): scena_DepartmentView
+  scena_post(id: String!): scena_PostView
+  scena_workPoint(id: String!): scena_WorkPointView
+  scena_decisions(department_id: String, work_point_id: String, post_id: String, limit: Int): [scena_Decision!]!
+  scena_search(text: String!): scena_SearchResult!
+  # Event Control. Answers are compact JSON, scoped to the session: the owner and the organiser see everything, a session bound to a post only its own part.
+  # `focus` is a work point the screen has open. Unknown ids give null. `zone` is the zone opened on the map (its address name, `camping` or `sector-1`): the answer then carries a `zone` block with its numbers; an unknown or forbidden zone is ignored.
+  # `at` is the time cursor: an ISO instant, or minutes from now with a sign (`-90`). It answers for that instant, read only. Live cannot look ahead of now.
+  scena_control(focus: String, zone: String, at: String): scena_JSON
+  # The festival day for the timeline: frames of the numbers (simulation only), the sets of the programme, the issues of the day. Read only.
+  scena_controlDay: scena_JSON
+  # One issue, open or resolved, played back: its span and the decisions and arrivals along it. Read only.
+  scena_issueReplay(key: String!): scena_JSON
+  # One level of the organisation for the explorer. `kind` is start, root, direction, department, subdepartment, team, workpoint or post.
+  # `zone` narrows the counts and the people to the posts at that zone's places.
+  scena_orgNode(kind: String!, id: String, zone: String): scena_JSON
+  # What a selected zone of the ground shows: staff and open issues for the session's scope, and what the organisers made public.
+  scena_zone(id: String!): scena_JSON
+  # Location with consent, only inside the perimeter (festival, camping, car parks, coach stop, drop-off). The participant's own view, for a ticket the session owns: consent, own position, friends who accepted, queues, the crowd map. Empty until the participant agrees.
+  scena_locMe(barcode: String!): scena_JSON
+  # What the organiser gets: cells with at least 20 people and totals, never a person. `cells` false gives only the totals.
+  scena_locOverview(cells: Boolean): scena_JSON
+  # The accounts and the stock of one place (`level` place, the default) or one zone (`level` zone), cut to the session: the contracts, firms and late invoices of the departments it owns, the stock of its places. All amounts are demo values in integer bani.
+  scena_finPanel(id: String!, level: String): scena_JSON
+  # Firms, contracts, invoices or budgets (`kind`), cut to the session's scope: a department sees its own, Financiar and the organiser everything.
+  scena_finance(kind: String!): scena_JSON
+  # Studio, an artist's own view: the consent, the scan, the model and the approved clips of that act. Nobody else's.
+  scena_studioArtist(act: String!): scena_JSON
+  # Studio, the organiser's queue of scans (names, sizes and short hashes; never images). Organiser and owner only.
+  scena_studioScans: scena_JSON
+  # Studio, the artists whose model is ready, as an identifier and a name. Never a file, a path or a consent text.
+  scena_studioModels: scena_JSON
+  # Studio, the clips the session may read (creators the team's, the head and the organiser all, an artist its own approved ones).
+  scena_studioClips: scena_JSON
+  # Messages. The threads the session may read (the owner and the organiser read all), newest first, with the unread count of each. `box` is department or post, to look at one box only. A read: it never marks anything read.
+  scena_threads(box: String, boxId: String): scena_JSON
+  # One thread with its messages, what it is about and its handoff. Plain text only: nothing in a message is interpreted. A read.
+  scena_thread(id: String!, box: String, boxId: String): scena_JSON
+  # Every department, for the „write to” list.
+  scena_messageTargets: scena_JSON
+  # A department's open handoffs, coming in and going out, the nearest term first. Empty for a department the session may not open.
+  scena_handoffs(department: String!): scena_JSON
+  # The phone page of a post (`/eu`): the shift, the place, what is asked now, the tasks, the map with the route. Only a session bound to a post, and only its own. A read.
+  scena_eu: scena_JSON
+  # The announcements to participants that are valid now: the banner (aimed at this participant) and the list (every valid one). With the ticket's barcode and the participant's own session, an announcement for a zone is aimed at them when their location is on and they are in it.
+  scena_announcements(barcode: String): scena_JSON
+  # The announcements sent so far with how many sessions showed each (a count, never who) and the zones that can be chosen. Organiser and owner only.
+  scena_announcementRows: scena_JSON
+  # The links of the QR codes of posts, active first, with when each was last seen. Owner, organiser, and a head of department for their own department.
+  scena_entryLinks: scena_JSON
+  # The plan of an evacuation of a zone (`toata-incinta`, a sector or a stage): routes to the gates, the flow of each gate, the time, the teams. A read: nothing starts. Owner, organiser and a safety head only.
+  scena_evacuationPlan(target: String!): scena_TerenPayload!
+  # The incidents the session may open, newest first, and the timeline of one (who saw it, decided, was sent, answered, when it closed).
+  scena_incidentRows: scena_JSON
+  scena_incidentLog(key: String!): scena_JSON
+}
+
+type Mutation {
+  # Evacuation, in two steps. Ask returns the plan, the question and a signed „Confirmi?” token that is good for two minutes, for this session and once; nothing starts. Confirm with the token starts it. The same for ending. Owner, organiser and a safety head only.
+  scena_evacuationAsk(target: String!, reason: String!, reasonText: String): scena_TerenPayload!
+  scena_evacuationConfirm(token: String!): scena_TerenPayload!
+  scena_evacuationEndAsk: scena_TerenPayload!
+  scena_evacuationEndConfirm(token: String!): scena_TerenPayload!
+  # The three density steps in persons per m², or `reset` to put the starting values back. Within the bounds the view gives.
+  scena_setDensityThresholds(atentie: Float, actiune: Float, oprire: Float, reset: Boolean): scena_TerenPayload!
+  # The phone page of a post. The post always comes from the session. Heartbeat: written only when the stored beat is about 90 s old or the post was not live.
+  scena_euHeartbeat: scena_TerenPayload!
+  scena_euAnswer(id: String!, answer: String!, reason: String, text: String): scena_TerenPayload!
+  scena_euArrive: scena_TerenPayload!
+  scena_euReport(kind: String!, placeId: String, severity: Int, note: String): scena_TerenPayload!
+  # One tap on the proposal for the next person after a request missed. Never done by itself.
+  scena_dispatchProposal(requestId: String!): scena_TerenPayload!
+  # Written by the screen when it sees a request unanswered: the silence becomes a miss and the second miss tells the head of department.
+  scena_settleDispatch: scena_TerenPayload!
+  # Organiser and owner only.
+  scena_sendAnnouncement(title: String!, text: String!, target: String, severity: String!, minutes: Int!): scena_TerenPayload!
+  # A participant page showed an announcement: a count only.
+  scena_announcementShown(id: String!): scena_TerenPayload!
+  scena_issueLink(postId: String!, expiresAt: String): scena_TerenPayload!
+  scena_revokeLink(id: String!): scena_TerenPayload!
+  # Structura. Organiser only. Positions are from 0 to 100 on the ground layout and are kept inside that square.
+  scena_renameWorkPoint(id: String!, name: String!): scena_WorkPointPayload!
+  scena_moveWorkPoint(id: String!, x: Float!, z: Float!): scena_WorkPointPayload!
+  scena_takeControlAction(issueKey: String!, action: String!, byPostId: String): scena_ControlPayload!
+  scena_settleControl(issueKey: String): scena_SettlePayload!
+  # Takes the recommendation of a forecast alert („urmează”) through the normal action code; the decision says it came from the forecast.
+  scena_acceptForecast(alertKey: String!, byPostId: String): scena_ControlPayload!
+  scena_setControlClock(minutes: Int!): scena_ClockPayload!
+  # „Lucrează de aici”: the instant the screen looks at (`at`, an ISO instant) becomes the present: the demo clock moves by the distance to the real „acum”. Simulation only (the live past is history), refused while the clock is paused. Organiser and owner only.
+  scena_anchorControlClock(at: String!): scena_ClockPayload!
+  # Where the numbers of Event Control come from: `simulator` (the default, from the clock and the programme) or `live` (from the events that arrived at /api/ingest/events). Organiser and owner only.
+  scena_setDataSource(source: String!): scena_SourcePayload!
+  # Location consent, one agreement at a time: kind is `locatie` or `oferte`. Yes and no are equal; either may be changed at any time.
+  scena_locSetConsent(barcode: String!, kind: String!, on: Boolean!): scena_LocPayload!
+  # Adds a friend's code. The answer is the same for every well-formed code: it never says whose it is.
+  scena_locAddFriend(barcode: String!, code: String!): scena_LocPayload!
+  scena_locRemoveFriend(barcode: String!, code: String!): scena_LocPayload!
+  # Demo switch: pretend to have walked out through the fence (or back in).
+  scena_locSimOutside(barcode: String!, outside: Boolean!): scena_LocPayload!
+  # The demo clock as a festival day (YYYY-MM-DD, 8 to 12 July 2026) and a minute of it (720 to 1799 from that day's midnight, so 01:30 of the night after is 1530). No day: the real hour.
+  scena_setDemoClock(day: String, minute: Int): scena_ClockPayload!
+  scena_setDepartmentEnabled(id: String!, enabled: Boolean!): scena_DepartmentPayload!
+  # Sends a message: a reply (`threadId`) or a new thread to a department and/or a post, about an object (`objectKind` problema, loc, contract, factura or post, with `objectId`). Plain text, at most 2000 characters. `mentions` are post ids picked from the list. A post session writes only as its own post.
+  scena_sendMessage(fromPostId: String!, text: String!, threadId: String, toDepartmentId: String, toPostId: String, objectKind: String, objectId: String, subject: String, mentions: [String!]): scena_JSON
+  # The explicit read: opens a thread as read for this reader only. The only way a „last seen” is written besides scena_markAllRead.
+  scena_markThreadRead(threadId: String!, box: String, boxId: String): scena_JSON
+  scena_markAllRead(box: String, boxId: String): scena_JSON
+  # Hands a task to a department, with a term (ISO). It opens a thread and shows in the receiver's „Ce cere atenție”.
+  scena_createHandoff(fromPostId: String!, toDepartmentId: String!, subject: String!, detail: String, due: String!, objectKind: String, objectId: String): scena_JSON
+  # Assigns a task to one post; only that post confirms receipt.
+  scena_assignTask(fromPostId: String!, toPostId: String!, subject: String!, detail: String, due: String!, objectKind: String, objectId: String): scena_JSON
+  # step: primeste, in_lucru, inchide or refuza (with a reason). Only the recipient, as its own post.
+  scena_advanceHandoff(id: String!, step: String!, byPostId: String!, reason: String): scena_JSON
+  # Studio (a simulated engine: no model is trained, no media is made, nothing leaves the app). Step one for an artist: the consent, in a record of its own (act, version of the text on the screen).
+  scena_studioConsent(act: String!, version: String!): scena_JSON
+  # Step two: three files described by name, size and SHA-256 hash. The images themselves are never sent.
+  scena_studioScan(act: String!, files: [scena_StudioFileInput!]!): scena_JSON
+  # Withdraws the consent, always: the model is marked withdrawn, clips that are not approved (and those only scheduled) stop.
+  scena_studioWithdraw(act: String!): scena_JSON
+  # The organiser approves or rejects a scan (a rejection needs a reason). A recorded decision.
+  scena_studioDecideScan(id: String!, approve: Boolean!, reason: String): scena_JSON
+  # A content creator asks for a mock-up clip of an artist whose model is ready. format: tiktok or instagram.
+  scena_studioRequestClip(modelId: String!, track: String!, format: String!, style: String!, text: String!): scena_JSON
+  # Sends a draft for approval: a task assigned to the head of Social Media.
+  scena_studioSendClip(id: String!): scena_JSON
+  # The head of Social Media approves or rejects a clip (a rejection needs a reason, which goes back in the thread). A recorded decision.
+  scena_studioDecideClip(id: String!, approve: Boolean!, reason: String): scena_JSON
+  # „Programează publicarea”: a record and a journal entry. No account is reached.
+  scena_studioScheduleClip(id: String!, at: String!): scena_JSON
+  # Attaches an approved clip to a campaign as official source material: a link between records.
+  scena_studioAttachClip(id: String!, campaignId: String!): scena_JSON
+  # Registrul deciziilor. SELF_APPROVAL when the decider proposed it, NOT_ENTITLED when the decider is neither above the proposer nor named by the procedure.
+  scena_proposeDecision(what: String!, where_work_point_id: String!, proposed_by_post_id: String!, based_on: String, options: [scena_DecisionOptionInput!]!, informed_post_ids: [String!], tasks: [String!], procedure_id: String): scena_DecisionPayload!
+  scena_decide(id: String!, decided_by_post_id: String!, chosen: String!, why: String!, changed: String, tasks: [String!], informed_post_ids: [String!]): scena_DecisionPayload!
+  scena_supersede(id: String!, proposed_by_post_id: String!, decided_by_post_id: String!, chosen: String!, why: String!, what: String, based_on: String, options: [scena_DecisionOptionInput!], changed: String, tasks: [String!], informed_post_ids: [String!]): scena_SupersedePayload!
+  eps_createEmptyCart: String!
+  eps_addProductsToCart(cartId: String!, cartItems: [eps_CartItemInput!]!, context: scena_ContextInput): eps_CartPayload!
+  eps_updateCartItems(cartId: String!, uid: String!, quantity: Float!): eps_CartPayload!
+  eps_removeItemFromCart(cartId: String!, uid: String!): eps_CartPayload!
+  eps_setGuestEmailOnCart(cartId: String!, email: String!): eps_CartPayload!
+  eps_applyCouponToCart(cartId: String!, code: String!): eps_CartPayload!
+  eps_placeRedirectPaymentOrder(cartId: String!, context: scena_ContextInput): eps_PlaceOrderPayload!
+  # installmentsCount is a Float on purpose, like quantity: bad values must come back as user_errors.
+  setInstallmentsOnCart(cartId: String!, installmentsCount: Float!): SetInstallmentsPayload!
+  # Simulated: nothing is charged.
+  payInstallmentNow(planId: String!): PayInstallmentPayload!
+  scena_uploadDocument(name: String!, text: String!, dataset: String!): scena_UploadPayload!
+  scena_confirmRule(id: String!): scena_RulePayload!
+  scena_rejectRule(id: String!): scena_RulePayload!
+  scena_previewRuleChange(id: String!, newValue: String!): scena_Preview!
+  scena_changeRule(id: String!, newValue: String!): scena_RulePayload!
+  scena_ask(barcode: String!, question: String!): scena_AskPayload!
+  scena_closeCase(id: String!): scena_CasePayload!
+  scena_createCampaign(input: scena_CampaignInput!): scena_CampaignPayload!
+  scena_updateCampaignRules(campaignId: String!, input: scena_CampaignPatch!): scena_CampaignPayload!
+  scena_joinCampaign(campaignId: String!, email: String!, display_name: String!, birth_year: Int!, accepts_label_rule: Boolean!): scena_JoinPayload!
+  # platform: youtube, tiktok or instagram. handle: a name with or without @, or a link to the profile or channel.
+  scena_connectAccount(campaignId: String!, fanId: String!, platform: String!, handle: String!): scena_AccountPayload!
+  scena_registerClip(campaignId: String!, accountId: String!, url: String!): scena_ClipPayload!
+  # One reading of every connected account. Nothing in the app calls this on a timer; GET /api/cron/clipuri does it for all live campaigns.
+  scena_syncCampaign(campaignId: String!): scena_SyncPayload!
+  # decision: clear or remove.
+  scena_reviewClip(clipId: String!, decision: String!, by: String): scena_ClipPayload!
+  # With a sku the answer holds the id of a new cart (the group's quantity) to send the fan to; without one the offer is booked.
+  scena_acceptOffer(id: String!): scena_AcceptOfferPayload!
+  scena_declineOffer(id: String!): scena_OfferPayload!
+  # Only the gaps given are changed. weight is a Float on purpose, like quantity: bad values come back as user_errors.
+  scena_setPriorities(priorities: [scena_PriorityInput!]!): scena_PrioritiesPayload!
+  # Numbers are Floats on purpose, like quantity: bad values come back as user_errors.
+  scena_startLaunch(admitPerTick: Float): scena_LaunchPayload!
+  scena_stopLaunch: scena_LaunchPayload!
+  scena_joinQueue(sessionId: String!): scena_QueuePayload!
+  # One tick: lets in the next people from the queue (one from the slow queue every third tick).
+  scena_admitNext: scena_AdmitPayload!
+  scena_setRiskRule(id: String!, points: Float, params: [scena_ParamInput!]): scena_RiskRulePayload!
+  scena_setThresholds(verificare: Float!, coadaLenta: Float!): scena_ThresholdsPayload!
+  # A human clears a fan: risk back to 0, offers and leaderboard place back.
+  scena_clearRisk(fanId: String!): scena_ClearPayload!
+  # Invented people and bots ("Boți simulați de noi"), through the real functions. The launch must be on.
+  scena_simulateLaunch(humans: Float!, bots: Float!, seed: Float!): scena_SimulationPayload!
+  # What moving a slot would touch, like scena_previewRuleChange: nothing is written.
+  scena_previewMove(slotId: String!, newStartsAt: String!): scena_ImpactPayload!
+  scena_applyMove(slotId: String!, newStartsAt: String!): scena_MovePayload!
+  scena_setTaskStatus(id: String!, status: String!): scena_TaskPayload!
+  # Reads the pasted regulation, ticket list and product list. Nothing is published. produse may be empty.
+  scena_prepareLaunch(organizer: String!, event: String!, storeCode: String!, regulament: String!, bilete: String!, produse: String): scena_LaunchDraftPayload!
+  # Refused with NOT_READY, one error per open checklist item, until a person has settled every point.
+  scena_publishLaunch(id: String!): scena_LaunchDraftPayload!
+  # The artist (or the label or the manager) tells the organiser. kind: intarziere (minutes) or anulare (reason: transport, sanatate, tehnic, altul).
+  scena_reportFromArtist(act: String!, kind: String!, minutes: Int, reason: String, note: String): scena_ReportPayload!
+  # The organiser picks an option and ticks what the one-day ticket holders may choose (alta_zi, beneficiu, rambursare). A cancellation needs at least one.
+  scena_decideIncident(reportId: String!, option: String!, fanChoices: [String!]!): scena_DecidePayload!
+  # A ticket's owner answers the notice. rambursare only opens a support case for a person.
+  scena_chooseFanOption(barcode: String!, choice: String!, detail: String): scena_ChoicePayload!
+  scena_takeTeamTask(id: String!): scena_TeamTaskPayload!
+  scena_finishTeamTask(id: String!): scena_TeamTaskPayload!
+  # mode: automat or manual. Only one run at a time. Organiser only.
+  scena_startScenario(id: String!, mode: String!): scena_RunPayload!
+  scena_nextScenarioStep: scena_RunPayload!
+  scena_stopScenario: scena_RunPayload!
+}
+
+# Who is buying. card_fingerprint is an invented opaque string, never a card number. The shop passes the
+# session and device cookies, the admission token and, after the simulated extra step, the 6-digit code.
+input scena_ContextInput {
+  session_id: String
+  device_id: String
+  card_fingerprint: String
+  queue_token: String
+  verification_code: String
+}
+
+# quantity is a Float on purpose: 0, -1 and 1.5 must reach the domain and come back as user_errors, not as a GraphQL validation error.
+input eps_CartItemInput {
+  sku: String!
+  quantity: Float!
+}
+
+type eps_UserError {
+  code: String!
+  message: String!
+}
+
+type eps_CartPayload {
+  cart: eps_Cart
+  user_errors: [eps_UserError!]!
+}
+
+type eps_PlaceOrderPayload {
+  order: eps_Order
+  redirect_url: String
+  user_errors: [eps_UserError!]!
+}
+
+type eps_Order {
+  order_number: String!
+  email: String!
+  grand_total: eps_Money!
+  coupon_owner: String
+  placed_at: String!
+  synthetic: Boolean!
+}
+
+type eps_Money {
+  value: Float!
+  currency: String!
+}
+
+type eps_Cart {
+  id: String!
+  email: String
+  total_quantity: Int!
+  applied_coupons: [eps_AppliedCoupon!]!
+  items: [eps_CartItem!]!
+  prices: eps_CartPrices!
+}
+
+type eps_AppliedCoupon {
+  code: String!
+}
+
+type eps_CartItem {
+  uid: String!
+  quantity: Int!
+  product: Product!
+}
+
+type eps_CartPrices {
+  grand_total: eps_Money!
+  booking_fee: Float!
+  platform_fee: Float!
+  installment_fee: Float!
+}
+
+type Product {
+  product_id: Int!
+  sku: String!
+  name: String!
+  sort_order: Int!
+  ticket_group: String
+  price: Float
+  fee_type: String!
+  fee_amount: Float!
+  stock: Int!
+  stock_synthetic: Boolean!
+  nr_of_days: Int
+  special_from_date: String
+  special_to_date: String
+  access_right_date_start: String
+  access_right_date_end: String
+  installments_enabled: Boolean!
+  installments_max_count: Int
+  installments_last_payment_date: String
+  source: String!
+  read_at: String!
+}
+
+type StoreConfig {
+  website_name: String!
+  base_currency_code: String!
+  enableTickets: Boolean!
+  enableRefund: Boolean!
+}
+
+type Ticket {
+  entity_id: Int!
+  barcode: String!
+  order_increment_id: String!
+  customer_email: String!
+  name: String!
+  mapping_name: String!
+  status: String!
+  checkin_done: Boolean!
+  checkin_deadline: String
+  checkin_fee_amount: Float!
+  allow_personalization: Boolean!
+  personalize_deadline: String
+  allow_checkin: Boolean!
+  can_download: Boolean!
+  available_upgrades: [TicketUpgrade!]!
+  synthetic: Boolean!
+}
+
+type TicketUpgrade {
+  to_mapping: String!
+  to_product_name: String!
+  upgrade_price: Float!
+}
+
+type InstallmentOptions {
+  available: Boolean!
+  max_installments: Int!
+  options: [InstallmentOption!]!
+}
+
+type InstallmentOption {
+  count: Int!
+  installment_amount: Float!
+  schedule: [InstallmentScheduleItem!]!
+}
+
+type InstallmentScheduleItem {
+  installment_number: Int!
+  amount: Float!
+  due_date: String!
+}
+
+type WristbandTransaction {
+  vendor: String!
+  amount: Float!
+  action: String!
+  date: String!
+  time: String!
+}
+
+type InstallmentPayment {
+  payment_id: String!
+  installment_number: Int!
+  amount: Float!
+  due_date: String!
+  status: String!
+  paid_at: String
+}
+
+type InstallmentPlan {
+  plan_id: String!
+  order_increment_id: String!
+  customer_email: String!
+  total_amount: Float!
+  installments_count: Int!
+  paid_count: Int!
+  status: String!
+  payments: [InstallmentPayment!]!
+}
+
+type SetInstallmentsPayload {
+  success: Boolean!
+  installments_count: Int
+  first_installment_amount: Float
+  schedule: [InstallmentScheduleItem!]!
+  user_errors: [eps_UserError!]!
+}
+
+type PayInstallmentPayload {
+  success: Boolean!
+  plan: InstallmentPlan
+  user_errors: [eps_UserError!]!
+}
+
+type scena_UserError {
+  code: String!
+  message: String!
+}
+
+type scena_Document {
+  id: String!
+  name: String!
+  dataset: String!
+  uploaded_at: String!
+  rule_count: Int!
+}
+
+# status is "pending" while confirmed_by is null, "confirmed" otherwise.
+type scena_Rule {
+  id: String!
+  key: String!
+  statement: String!
+  value: String!
+  valid_from: String
+  valid_to: String
+  document: String!
+  source_sentence: String!
+  confirmed_by: String
+  status: String!
+  applies_to_skus: [String!]!
+}
+
+type scena_ConflictRule {
+  id: String!
+  value: String!
+  document: String!
+  source_sentence: String!
+  valid_from: String
+  valid_to: String
+  confirmed: Boolean!
+}
+
+type scena_Conflict {
+  id: String!
+  key: String!
+  rules: [scena_ConflictRule!]!
+}
+
+type scena_RejectedCandidate {
+  key: String!
+  reason: String!
+  source_sentence: String!
+}
+
+type scena_UploadPayload {
+  document: scena_Document
+  accepted: [scena_Rule!]!
+  rejected: [scena_RejectedCandidate!]!
+  user_errors: [scena_UserError!]!
+}
+
+type scena_RulePayload {
+  rule: scena_Rule
+  user_errors: [scena_UserError!]!
+}
+
+type scena_Preview {
+  tickets_affected: Int!
+  orders_affected: Int!
+  user_errors: [scena_UserError!]!
+}
+
+# A fact has either a source document and sentence or a ticket field.
+type scena_Fact {
+  label: String!
+  value: String!
+  source_document: String
+  source_sentence: String
+  ticket_field: String
+}
+
+type scena_Answer {
+  intent: String!
+  facts: [scena_Fact!]!
+  text: String!
+  escalated: Boolean!
+  escalation_reason: String
+  case_id: String
+}
+
+type scena_AskPayload {
+  answer: scena_Answer
+  user_errors: [scena_UserError!]!
+}
+
+type scena_SupportCase {
+  id: String!
+  barcode: String!
+  question: String!
+  intent: String!
+  facts: [scena_Fact!]!
+  status: String!
+  reason: String!
+  created_at: String!
+  closed_at: String
+}
+
+type scena_CasePayload {
+  support_case: scena_SupportCase
+  user_errors: [scena_UserError!]!
+}
+
+type scena_IntentCount {
+  intent: String!
+  count: Int!
+}
+
+# ---------- Clipuri ----------
+
+type scena_Material {
+  id: String!
+  title: String!
+  url: String!
+  kind: String!
+}
+
+type scena_Prize {
+  place_from: Int!
+  place_to: Int!
+  benefit_id: String!
+  label: String!
+}
+
+type scena_CampaignRules {
+  platforms: [String!]!
+  hashtags: [String!]!
+  starts_at: String!
+  ends_at: String!
+  min_views_per_clip: Int!
+  min_age: Int!
+}
+
+type scena_Campaign {
+  id: String!
+  event_name: String!
+  organizer: String!
+  title: String!
+  materials: [scena_Material!]!
+  allow_fan_footage: Boolean!
+  rules: scena_CampaignRules!
+  prizes: [scena_Prize!]!
+  status: String!
+  participant_count: Int!
+  # The time of the latest reading of any clip, or null before the first.
+  last_read_at: String
+  # True when any participant's account reads from the simulated provider.
+  uses_simulated: Boolean!
+}
+
+input scena_StudioFileInput {
+  name: String!
+  size: Int!
+  hash: String!
+}
+
+input scena_MaterialInput {
+  title: String!
+  url: String!
+  kind: String!
+}
+
+input scena_PrizeInput {
+  place_from: Int!
+  place_to: Int!
+  benefit_id: String!
+}
+
+# A plain date (2026-11-15) or a full ISO time.
+input scena_CampaignInput {
+  event_name: String!
+  organizer: String!
+  title: String!
+  materials: [scena_MaterialInput!]
+  allow_fan_footage: Boolean
+  platforms: [String!]!
+  hashtags: [String!]!
+  starts_at: String!
+  ends_at: String!
+  min_views_per_clip: Int!
+  prizes: [scena_PrizeInput!]
+  status: String
+}
+
+# Only the fields given are changed. Clips already read are checked again against the new rules.
+input scena_CampaignPatch {
+  materials: [scena_MaterialInput!]
+  allow_fan_footage: Boolean
+  platforms: [String!]
+  hashtags: [String!]
+  starts_at: String
+  ends_at: String
+  min_views_per_clip: Int
+  prizes: [scena_PrizeInput!]
+  status: String
+}
+
+type scena_CampaignPayload {
+  campaign: scena_Campaign
+  user_errors: [scena_UserError!]!
+}
+
+type scena_Participant {
+  campaign_id: String!
+  fan_id: String!
+  display_name: String!
+  # The personal code; a coupon in the twin that only tracks sales.
+  code: String!
+  joined_at: String!
+}
+
+type scena_JoinPayload {
+  participant: scena_Participant
+  user_errors: [scena_UserError!]!
+}
+
+type scena_Account {
+  id: String!
+  fan_id: String!
+  platform: String!
+  handle: String!
+  external_id: String!
+  provider: String!
+  verified: Boolean!
+  connected_at: String!
+}
+
+type scena_AccountPayload {
+  account: scena_Account
+  user_errors: [scena_UserError!]!
+}
+
+type scena_Eligibility {
+  ok: Boolean!
+  reasons: [String!]!
+}
+
+type scena_Clip {
+  id: String!
+  campaign_id: String!
+  account_id: String!
+  platform: String!
+  external_id: String!
+  url: String!
+  caption: String!
+  published_at: String
+  eligibility: scena_Eligibility!
+  moderation: String!
+}
+
+type scena_ClipPayload {
+  clip: scena_Clip
+  user_errors: [scena_UserError!]!
+}
+
+type scena_SyncPayload {
+  clips: Int
+  snapshots: Int
+  flagged: Int
+  user_errors: [scena_UserError!]!
+}
+
+type scena_LeaderboardRow {
+  rank: Int!
+  fan_id: String!
+  display_name: String!
+  total_views: Int!
+  eligible_clips: Int!
+  accounts: Int!
+  growth_last_sync: Int!
+  tickets_brought: Int!
+  prize: String
+}
+
+type scena_ClipView {
+  id: String!
+  external_id: String!
+  url: String!
+  platform: String!
+  handle: String!
+  caption: String!
+  published_at: String
+  views: Int!
+  likes: Int!
+  comments: Int!
+  growth: Int!
+  eligible: Boolean!
+  # Romanian sentences.
+  reasons: [String!]!
+  moderation: String!
+  unread: Boolean!
+  simulated: Boolean!
+}
+
+type scena_ParticipantPage {
+  campaign_id: String!
+  fan_id: String!
+  display_name: String!
+  rank: Int
+  total_views: Int!
+  eligible_clips: Int!
+  code: String!
+  tickets_brought: Int!
+  prize: String
+  accounts: [scena_Account!]!
+  clips: [scena_ClipView!]!
+  simulated: Boolean!
+}
+
+# ---------- Recomandări ----------
+
+# gap: transport, cazare, fast_lane or upgrade. status: shown, accepted or declined. Prices in RON; group_price is the price for the whole quantity.
+type scena_Offer {
+  id: String!
+  fan_id: String!
+  gap: String!
+  benefit_id: String
+  sku: String
+  title: String!
+  quantity: Int!
+  unit_price: Float
+  group_price: Float
+  reason: String!
+  status: String!
+  created_at: String!
+  decided_at: String
+}
+
+type scena_OfferPayload {
+  offer: scena_Offer
+  user_errors: [scena_UserError!]!
+}
+
+type scena_AcceptOfferPayload {
+  offer: scena_Offer
+  cart_id: String
+  user_errors: [scena_UserError!]!
+}
+
+type scena_Priority {
+  gap: String!
+  weight: Int!
+  note: String!
+  active: Boolean!
+}
+
+input scena_PriorityInput {
+  gap: String!
+  weight: Float!
+  note: String!
+  active: Boolean!
+}
+
+type scena_PrioritiesPayload {
+  priorities: [scena_Priority!]!
+  user_errors: [scena_UserError!]!
+}
+
+type scena_OfferStat {
+  gap: String!
+  shown: Int!
+  accepted: Int!
+  declined: Int!
+}
+
+type scena_Launch {
+  active: Boolean!
+  admit_per_tick: Int!
+  started_at: String
+}
+
+type scena_LaunchPayload {
+  launch: scena_Launch!
+  user_errors: [scena_UserError!]!
+}
+
+type scena_QueueStatus {
+  position: Int!
+  ahead: Int!
+  admitted: Boolean!
+  token: String
+  # absent, waiting, admitted or expired
+  state: String!
+  # normal or slow
+  lane: String
+}
+
+type scena_QueuePayload {
+  status: scena_QueueStatus!
+  user_errors: [scena_UserError!]!
+}
+
+type scena_AdmitPayload {
+  admitted: Int!
+  launch: scena_Launch!
+}
+
+type scena_Param {
+  key: String!
+  value: Int!
+}
+
+input scena_ParamInput {
+  key: String!
+  value: Float!
+}
+
+type scena_RiskRule {
+  id: String!
+  label: String!
+  points: Int!
+  params: [scena_Param!]!
+  sentence: String!
+}
+
+type scena_RiskRulePayload {
+  rule: scena_RiskRule
+  user_errors: [scena_UserError!]!
+}
+
+type scena_Thresholds {
+  verificare: Int!
+  coada_lenta: Int!
+}
+
+type scena_ThresholdsPayload {
+  thresholds: scena_Thresholds!
+  user_errors: [scena_UserError!]!
+}
+
+type scena_NetworkMember {
+  fan_id: String
+  email: String
+  label: String!
+}
+
+type scena_NetworkLink {
+  type: String!
+  value_hint: String!
+}
+
+type scena_Network {
+  id: String!
+  members: [scena_NetworkMember!]!
+  links: [scena_NetworkLink!]!
+  orders: Int!
+  tickets: Int!
+  attempts: Int!
+  explanation: String!
+  # Claude's wording when a key is set and every number in it is a known fact; otherwise the explanation.
+  summary: String!
+}
+
+type scena_StoppedCount {
+  rule: String!
+  label: String!
+  count: Int!
+}
+
+type scena_DecisionCounts {
+  trece: Int!
+  verificare: Int!
+  coada_lenta: Int!
+}
+
+type scena_LaunchStats {
+  in_queue: Int!
+  admitted: Int!
+  sold_tickets: Int!
+  stopped: [scena_StoppedCount!]!
+  by_decision: scena_DecisionCounts!
+}
+
+type scena_StoppedReason {
+  rule: String!
+  label: String!
+  points: Int!
+  text: String!
+}
+
+type scena_StoppedAttempt {
+  cart_id: String!
+  at: String!
+  buyer: String!
+  fan_id: String
+  score: Int!
+  decision: String!
+  reasons: [scena_StoppedReason!]!
+  status: String!
+  simulated: Boolean!
+}
+
+type scena_ClearPayload {
+  fan_id: String
+  risk_score: Int
+  user_errors: [scena_UserError!]!
+}
+
+type scena_AverageScore {
+  humans: Int!
+  bots: Int!
+}
+
+type scena_Simulation {
+  humans: Int!
+  bots: Int!
+  admitted: Int!
+  ticks: Int!
+  attempts: Int!
+  by_decision: scena_DecisionCounts!
+  orders: Int!
+  tickets: Int!
+  average_score: scena_AverageScore!
+  label: String!
+}
+
+type scena_SimulationPayload {
+  simulation: scena_Simulation
+  user_errors: [scena_UserError!]!
+}
+
+type scena_Slot {
+  id: String!
+  event: String!
+  day: String!
+  stage: String!
+  act: String!
+  starts_at: String!
+  ends_at: String!
+}
+
+type scena_Supplier {
+  id: String!
+  name: String!
+  kind: String!
+}
+
+type scena_Transport {
+  id: String!
+  label: String!
+  from: String!
+  departs_at: String!
+  serves_slot_id: String
+  supplier_id: String!
+}
+
+type scena_TaskSource {
+  rule_id: String
+  document: String
+  slot_id: String
+  source_sentence: String
+}
+
+type scena_Task {
+  id: String!
+  title: String!
+  owner: String!
+  due_at: String!
+  source: scena_TaskSource!
+  status: String!
+}
+
+type scena_Programme {
+  days: [String!]!
+  slots: [scena_Slot!]!
+  suppliers: [scena_Supplier!]!
+  transports: [scena_Transport!]!
+}
+
+type scena_Impact {
+  slot: scena_Slot!
+  shift_minutes: Int!
+  transports: [scena_Transport!]!
+  tasks: [scena_Task!]!
+  day_tickets: Int!
+  fans: [String!]!
+  materials: [String!]!
+  # „Atinge 2 transporturi, 3 sarcini și 5 bilete de o zi.”
+  sentence: String!
+}
+
+type scena_ImpactPayload {
+  impact: scena_Impact
+  user_errors: [scena_UserError!]!
+}
+
+type scena_MovePayload {
+  slot: scena_Slot
+  impact: scena_Impact
+  notified: Int!
+  fans_notified: Int!
+  user_errors: [scena_UserError!]!
+}
+
+type scena_TaskPayload {
+  task: scena_Task
+  user_errors: [scena_UserError!]!
+}
+
+type scena_Notification {
+  id: String!
+  fan_id: String!
+  barcode: String!
+  text: String!
+  created_at: String!
+  read: Boolean!
+}
+
+type scena_LaunchProduct {
+  line: Int!
+  sku: String!
+  name: String!
+  # RON, like the twin's own money fields.
+  price: Float!
+  fee: Float!
+  stock: Int!
+  nr_of_days: Int!
+  installments_max_count: Int
+  starts_on: String!
+}
+
+type scena_LaunchBenefit {
+  line: Int!
+  name: String!
+  kind: String!
+  value: Float!
+  stock: Int!
+}
+
+type scena_LineError {
+  line: Int!
+  message: String!
+}
+
+type scena_ChecklistItem {
+  key: String!
+  label: String!
+  done: Boolean!
+  detail: String!
+}
+
+type scena_LaunchDraft {
+  id: String!
+  organizer: String!
+  event: String!
+  store_code: String!
+  products: [scena_LaunchProduct!]!
+  benefits: [scena_LaunchBenefit!]!
+  ticket_errors: [scena_LineError!]!
+  product_errors: [scena_LineError!]!
+  document_name: String!
+  rule_ids: [String!]!
+  ticket_limit: Int!
+  # "regulament" or "implicit" (the standard 6).
+  ticket_limit_source: String!
+  conflicts: [scena_Conflict!]!
+  checklist: [scena_ChecklistItem!]!
+  ready: Boolean!
+  pending_rules: [scena_Rule!]!
+  # "pregatit" or "publicat".
+  status: String!
+  created_at: String!
+  published_at: String
+}
+
+type scena_LaunchDraftPayload {
+  draft: scena_LaunchDraft
+  user_errors: [scena_UserError!]!
+}
+
+type scena_LiveEvent {
+  seq: Int!
+  at: String!
+  type: String!
+  title: String!
+  detail: String!
+  href: String!
+  # The work point of the ground layout the event is about (the organiser's events only).
+  work_point_id: String
+  # Every work point the event touches, when it touches more than one.
+  work_point_ids: [String!]
+}
+
+type scena_Live {
+  seq: Int!
+  events: [scena_LiveEvent!]!
+  # Something relevant happened, even if it is not worth a notification.
+  changed: Boolean!
+  # Set when the session may not read what was asked (another role, another act, another person's ticket).
+  error: String
+}
+
+type scena_Decision {
+  option: String!
+  option_kind: String!
+  option_label: String!
+  fan_choices: [String!]!
+  by: String!
+  at: String!
+  tickets_notified: Int!
+}
+
+type scena_Report {
+  id: String!
+  act: String!
+  act_name: String!
+  slot_id: String!
+  kind: String!
+  minutes: Int
+  reason: String
+  note: String!
+  created_at: String!
+  status: String!
+  decision: scena_Decision
+}
+
+type scena_ReportPayload {
+  report: scena_Report
+  user_errors: [scena_UserError!]!
+}
+
+type scena_TeamTask {
+  id: String!
+  report_id: String!
+  team: String!
+  title: String!
+  status: String!
+  taken_by: String
+  created_at: String!
+  done_at: String
+}
+
+type scena_TeamTaskPayload {
+  task: scena_TeamTask
+  user_errors: [scena_UserError!]!
+}
+
+type scena_OptionView {
+  id: String!
+  kind: String!
+  label: String!
+  new_starts_at: String
+  replacement: String
+  sentence: String!
+  transports: Int!
+  tasks: Int!
+  day_tickets: Int!
+  materials: Int!
+}
+
+type scena_ChoiceCounts {
+  notified: Int!
+  alta_zi: Int!
+  beneficiu: Int!
+  rambursare: Int!
+  fara_alegere: Int!
+}
+
+type scena_IncidentView {
+  report: scena_Report!
+  options: [scena_OptionView!]!
+  counts: scena_ChoiceCounts!
+  tasks: [scena_TeamTask!]!
+}
+
+type scena_DecidePayload {
+  report: scena_Report
+  tasks: [scena_TeamTask!]!
+  notified: Int!
+  user_errors: [scena_UserError!]!
+}
+
+type scena_ChoicePayload {
+  choice: String
+  case_id: String
+  user_errors: [scena_UserError!]!
+}
+
+type scena_ScenarioStep {
+  at_seconds: Int!
+  label: String!
+}
+
+type scena_Scenario {
+  id: String!
+  title: String!
+  summary: String!
+  steps: [scena_ScenarioStep!]!
+  # Why it cannot start now, or null.
+  blocked: String
+}
+
+type scena_ScenarioRun {
+  scenario_id: String!
+  started_at: String!
+  done_steps: Int!
+  mode: String!
+  status: String!
+}
+
+type scena_RunPayload {
+  run: scena_ScenarioRun
+  user_errors: [scena_UserError!]!
+}
+
+type scena_WallPane {
+  id: String!
+  role: String!
+  title: String!
+  href: String!
+}
+
+type scena_WallScenario {
+  id: String!
+  title: String!
+  summary: String!
+  steps: Int!
+}
+
+type scena_WallCurrent {
+  label: String!
+  actor: String!
+  caption: String!
+  # The choice a person makes in this step and the options, in plain words; null when nobody decides.
+  decision: String
+  watch: [String!]!
+}
+
+type scena_WallNext {
+  label: String!
+  actor: String!
+  caption: String!
+}
+
+type scena_Wall {
+  layout: String!
+  run: scena_ScenarioRun
+  scenario: scena_WallScenario
+  step_index: Int!
+  current: scena_WallCurrent
+  next: scena_WallNext
+  panes: [scena_WallPane!]!
+  done: Boolean!
+  # An evacuation in force, exercise or not; null when there is none.
+  evacuation: scena_WallEvacuation
+}
+
+type scena_WallEvacuation {
+  zone: String!
+  exercise: Boolean!
+  minutes: Int!
+}
+
+type scena_Direction {
+  id: String!
+  nr: Int!
+  name: String!
+  head_title: String!
+  mandate: String!
+  posts: Int!
+  departments: [scena_TreeDepartment!]!
+}
+
+type scena_DirectionInfo {
+  id: String!
+  nr: Int!
+  name: String!
+  head_title: String!
+  mandate: String!
+}
+
+type scena_TreeDepartment {
+  id: String!
+  direction_id: String!
+  code: String!
+  name: String!
+  head_title: String!
+  reports_to: String!
+  enabled: Boolean!
+  subdepartments: Int!
+  posts: Int!
+}
+
+type scena_Department {
+  id: String!
+  direction_id: String!
+  code: String!
+  name: String!
+  head_title: String!
+  reports_to: String!
+  enabled: Boolean!
+}
+
+type scena_SubDepartment {
+  id: String!
+  department_id: String!
+  name: String!
+  lead_title: String!
+  post_a: String!
+  post_b: String!
+  deployment: String!
+  units: Int!
+  escalates_when: String!
+  escalation_target: String!
+}
+
+# One place in the structure, not a person. holder, substitute, employer and shift are invented (synthetic).
+type scena_Post {
+  id: String!
+  title: String!
+  boss_id: String
+  reports_to: String!
+  direction_id: String!
+  department_id: String
+  subdepartment_id: String
+  level: String!
+  work_point_id: String!
+  responsibility: String!
+  reports_when: String!
+  escalate_situation: String!
+  escalate_to: String!
+  holder: String!
+  substitute: String
+  employer: String!
+  shift: String!
+  synthetic: Boolean!
+}
+
+type scena_WorkPoint {
+  id: String!
+  kind: String!
+  name: String!
+  display_name: String!
+  x: Float!
+  z: Float!
+}
+
+type scena_PostRow {
+  post: scena_Post!
+  work_point: scena_WorkPoint!
+}
+
+type scena_TeamRow {
+  sub: scena_SubDepartment!
+  lead: scena_PostRow
+  posts: [scena_PostRow!]!
+}
+
+type scena_DepartmentView {
+  department: scena_Department!
+  direction: scena_DirectionInfo
+  head: scena_PostRow
+  subdepartments: [scena_TeamRow!]!
+  posts: [scena_PostRow!]!
+  on_duty: [scena_PostRow!]!
+  tasks: [scena_Task!]!
+  decisions: [scena_Decision!]!
+}
+
+type scena_Escalation {
+  situation: String!
+  to: String!
+  reports_when: String!
+}
+
+type scena_PostView {
+  post: scena_Post!
+  direction: scena_DirectionInfo
+  department: scena_Department
+  subdepartment: scena_SubDepartment
+  work_point: scena_WorkPoint
+  chain: [scena_Post!]!
+  reports: [scena_Post!]!
+  escalation: scena_Escalation!
+  decisions: [scena_Decision!]!
+}
+
+type scena_Badge {
+  signals: Int!
+  tasks: Int!
+  total: Int!
+}
+
+type scena_DepartmentPosts {
+  department: scena_Department
+  posts: [scena_Post!]!
+}
+
+type scena_StageProgramme {
+  slots: [scena_Slot!]!
+  today: [scena_Slot!]!
+  current: scena_Slot
+  next: scena_Slot
+}
+
+type scena_PointSignal {
+  id: String!
+  title: String!
+  detail: String!
+  severity: Int!
+  href: String!
+}
+
+type scena_PointEvent {
+  id: String!
+  at: String!
+  type: String!
+  title: String!
+  detail: String!
+}
+
+type scena_PointDocument {
+  id: String!
+  name: String!
+}
+
+type scena_WorkPointView {
+  work_point: scena_WorkPoint!
+  groups: [scena_DepartmentPosts!]!
+  posts_total: Int!
+  on_duty: [scena_Post!]!
+  programme: scena_StageProgramme
+  transports: [scena_Transport!]!
+  tasks: [scena_Task!]!
+  signals: [scena_PointSignal!]!
+  decisions: [scena_Decision!]!
+  events: [scena_PointEvent!]!
+  documents: [scena_PointDocument!]!
+  badge: scena_Badge!
+}
+
+type scena_DecisionOption {
+  label: String!
+  consequence: String!
+}
+
+input scena_DecisionOptionInput {
+  label: String!
+  consequence: String!
+}
+
+# Never deleted and never edited: a later decision replaces it (supersedes_id), and superseded_by_id says which one did.
+type scena_Decision {
+  id: String!
+  what: String!
+  where_work_point_id: String!
+  proposed_by_post_id: String!
+  based_on: String!
+  options: [scena_DecisionOption!]!
+  decided_by_post_id: String
+  chosen: String
+  why: String
+  informed_post_ids: [String!]!
+  tasks: [String!]!
+  changed: String!
+  created_at: String!
+  decided_at: String
+  supersedes_id: String
+  superseded_by_id: String
+  procedure_id: String
+}
+
+type scena_MapWorkPoint {
+  id: String!
+  kind: String!
+  name: String!
+  display_name: String!
+  x: Float!
+  z: Float!
+  signals: Int!
+  tasks: Int!
+  total: Int!
+  on_duty: Int!
+  posts: Int!
+}
+
+type scena_MapPerson {
+  post_id: String!
+  holder: String!
+  title: String!
+  department_id: String!
+  department_code: String!
+  department_name: String!
+  work_point_id: String!
+  lit: Boolean!
+}
+
+type scena_MapDepartment {
+  id: String!
+  code: String!
+  name: String!
+  on_ground: Int!
+}
+
+type scena_MapCount {
+  work_point_id: String!
+  display_name: String!
+  count: Int!
+}
+
+type scena_Map {
+  at: String!
+  work_points: [scena_MapWorkPoint!]!
+  people: [scena_MapPerson!]!
+  departments: [scena_MapDepartment!]!
+  department_id: String
+  department_name: String
+  by_work_point: [scena_MapCount!]!
+  central_posts: Int!
+}
+
+type scena_SearchResult {
+  text: String!
+  posts: [scena_Post!]!
+  departments: [scena_Department!]!
+  truncated: Boolean!
+}
+
+type scena_WorkPointPayload {
+  work_point: scena_WorkPoint
+  user_errors: [scena_UserError!]!
+}
+
+type scena_DepartmentPayload {
+  department: scena_Department
+  user_errors: [scena_UserError!]!
+}
+
+type scena_DecisionPayload {
+  decision: scena_Decision
+  user_errors: [scena_UserError!]!
+}
+
+type scena_SupersedePayload {
+  previous: scena_Decision
+  next: scena_Decision
+  user_errors: [scena_UserError!]!
+}
+
+scalar scena_JSON
+
+type scena_TerenPayload {
+  ok: Boolean!
+  data: scena_JSON
+  user_errors: [scena_UserError!]!
+}
+
+type scena_ControlPayload {
+  ok: Boolean!
+  decision_id: String
+  task_ids: [String!]!
+  user_errors: [scena_UserError!]!
+}
+
+type scena_LocPayload {
+  ok: Boolean!
+  message: String
+  user_errors: [scena_UserError!]!
+}
+
+type scena_SettlePayload {
+  settled: Int!
+  user_errors: [scena_UserError!]!
+}
+
+type scena_SourcePayload {
+  ok: Boolean!
+  source: String
+  user_errors: [scena_UserError!]!
+}
+
+type scena_ClockPayload {
+  ok: Boolean!
+  offset_minutes: Int
+  user_errors: [scena_UserError!]!
+}
