@@ -1,0 +1,46 @@
+/* the card class (ds.css) draws position: relative with a higher specificity; the tour card is always fixed to the screen */
+:root:root .tour-card.ds-card { position: fixed; }
+
+/* The guided tour: a ring around the element a step points at, and a small card docked in a screen corner that never covers it. */
+.tour-ring {
+  position: fixed;
+  z-index: var(--ds-z-popover);
+  pointer-events: none;
+  border-radius: var(--ds-r-ctl, 12px);
+  border: 2px solid var(--ds-brand);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--ds-brand) 22%, transparent), var(--ds-shadow-2);
+  opacity: 0;
+  transition: opacity var(--ds-dur-base) var(--ds-ease-out), top var(--ds-dur-move) var(--ds-ease-smooth), left var(--ds-dur-move) var(--ds-ease-smooth), width var(--ds-dur-move) var(--ds-ease-smooth), height var(--ds-dur-move) var(--ds-ease-smooth);
+}
+.tour-ring[data-on='true'] { opacity: 1; }
+
+.tour-card {
+  position: fixed;
+  z-index: var(--ds-z-banner);
+  width: min(22rem, calc(100vw - 2rem));
+  padding: 0.9rem 1rem 0.8rem;
+  display: grid;
+  gap: 0.5rem;
+  animation: tour-in var(--ds-dur-sheet) var(--ds-ease-out) both;
+}
+.tour-card[data-dock='bottom-left'] { left: 1rem; bottom: 2.9rem; }
+.tour-card[data-dock$='left'] { left: calc(var(--ds-sidebar-w, 0px) + 1rem); }
+:root[data-control-room]:has(.control-room[data-full='true']) .tour-card[data-dock$='left'] { left: 1rem; }
+.tour-card[data-dock='bottom-right'] { right: 1rem; bottom: 2.9rem; }
+.tour-card[data-dock='top-left'] { top: 4.2rem; }
+.tour-card[data-dock='top-right'] { right: 1rem; top: 4.2rem; }
+@media (max-width: 640px) {
+  .tour-card { left: 0.5rem !important; right: 0.5rem !important; width: auto; bottom: 2.9rem; top: auto !important; }
+}
+.tour-bar { height: 3px; border-radius: var(--ds-r-pill, 999px); background: var(--ds-sunken); overflow: hidden; }
+.tour-bar > span { display: block; height: 100%; background: var(--ds-brand); transform-origin: left; transition: transform var(--ds-dur-move) var(--ds-ease-smooth); }
+.tour-note { color: var(--ds-ink-2); }
+.tour-warn { color: var(--ds-scarlet-ink); }
+.tour-foot { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+.tour-auto { display: inline-flex; align-items: center; gap: 0.35rem; cursor: pointer; }
+
+@keyframes tour-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .tour-card { animation: none; }
+  .tour-ring, .tour-bar > span { transition: none; }
+}
