@@ -1,0 +1,193 @@
+import Link from 'next/link'
+import type { Lang } from '../../lib/i18n/lang'
+import { SHOP_LANDING } from '../../lib/start'
+import { campaigns, picture, products } from '../../domain/frontrow/catalog'
+import { LangSwitch } from '../lang-switch'
+import type { StoryData } from './data'
+import { Arrow, ArtistMessage, GateStory, ScrollMotion, StudioSample, TeamTree } from './scenes'
+
+function Mark() {
+  return (
+    <svg className="orb-mark" viewBox="0 0 56 48" aria-hidden="true" fill="none" stroke="currentColor">
+      <circle cx="28" cy="24" r="17" strokeWidth="5" />
+      <ellipse cx="28" cy="24" rx="29" ry="7.5" transform="rotate(-31 28 24)" strokeWidth="2" />
+      <circle cx="49" cy="10" r="3.1" fill="currentColor" />
+    </svg>
+  )
+}
+
+function Intro({ ro }: { ro: boolean }) {
+  return (
+    <section className="orb-chapter orb-grid orb-intro" id="poveste">
+      <div className="orb-print" data-reveal="">
+        <div className="orb-poster" aria-hidden="true">
+          <span>2013</span><span>2019</span>
+        </div>
+        <div className="orb-pass">
+          <span className="orb-mono">All access</span>
+          <strong>Andru Botezatu</strong>
+          <span>{ro ? 'Organizator · QM Digital' : 'Organiser · QM Digital'}</span>
+          <i aria-hidden="true" />
+        </div>
+      </div>
+      <div data-reveal="">
+        <p className="orb-kicker">01 / QM Digital</p>
+        <h2>{ro ? 'Povestea mea' : 'My story'}</h2>
+        <p className="orb-lead">{ro ? 'Sunt Andru Botezatu, antreprenor în serie și arhitect de ecosisteme AI. Am fondat ' : 'I’m Andru Botezatu, serial entrepreneur and AI ecosystem architect. I founded '}<a className="orb-company" href="https://apexqm.capital" target="_blank" rel="noopener noreferrer">apexqm.capital</a>{ro ? ' în Dubai Silicon Oasis, unde construim sisteme AI la comandă pentru companii mari.' : ' in Dubai Silicon Oasis, where we build custom AI systems for large companies.'}</p>
+        <p>{ro ? 'Am văzut cât de greu e să ții un festival sincronizat când informația e împrăștiată. De aici a pornit ideea unei platforme care aduce totul la un loc.' : 'I saw how hard it was to keep a festival in sync when information was scattered. That’s where the idea of bringing it all together began.'}</p>
+        <details className="orb-more">
+          <summary>{ro ? 'De la Space Guild Events la Madagascar' : 'From Space Guild Events to Madagascar'}</summary>
+          <p>{ro ? 'La Space Guild Events am coordonat echipe de până la 90 de oameni la peste 120 de evenimente underground, mai ales RoMinimal, în România, Italia, Franța, Germania și Regatul Unit. Agenția lucra fără exclusivitate, iar la Space Guild Records am semnat cu 21 de artiști, printre care Axel F (Crazy Frog), Dubphone, Kirik și Alia Paliant. Sunt rezident în Madagascar, unde am și un mic call center online pentru țări francofone.' : 'At Space Guild Events I led teams of up to 90 across over 120 underground events, mainly RoMinimal, in Romania, Italy, France, Germany and the UK. The agency worked without exclusivity, and I signed 21 artists at Space Guild Records, including Axel F (Crazy Frog), Dubphone, Kirik and Alia Paliant. I’m a resident of Madagascar, where I also run a small online call centre for French-speaking markets.'}</p>
+        </details>
+        <details className="orb-more">
+          <summary>{ro ? 'Cum am botezat QM Digital' : 'How I named QM Digital'}</summary>
+          <p>{ro ? 'QM vine de la Quantavious Maximus, numele pe care i l-am dat primului meu agent pe 30 noiembrie 2022. Folosesc ChatGPT din ziua lansării și estimez că m-am numărat printre primii 0,1% dintre utilizatorii săi la nivel global. Pentru mine, a fi AI native înseamnă să pornesc de la principii de bază, să pun ipotezele la îndoială și să testez ce construiesc.' : 'QM stands for Quantavious Maximus, the name I gave my first agent on 30 November 2022. I’ve used ChatGPT since launch day and estimate I was among the first 0.1% of users worldwide. Being AI native means reasoning from first principles, questioning assumptions and testing what I build.'}</p>
+        </details>
+        <p className="orb-signature">QM Digital <span>/</span> Andru Botezatu &amp; Luca Georgescu</p>
+      </div>
+    </section>
+  )
+}
+
+function FanStory({ lang }: { lang: Lang }) {
+  const ro = lang === 'ro'
+  const rewards = [
+    { item: products[9], en: 'FrontRow hoodie' },
+    { item: products[6], en: 'VIP concert upgrade' },
+    { item: products[2], en: 'One day at NIBIRU' },
+    { item: products[4], en: 'Concert backstage access' },
+  ]
+  return (
+    <section className="orb-chapter" id="frontrow">
+      <div className="orb-grid">
+        <div data-reveal="">
+          <p className="orb-kicker">06 / FrontRow · Jackpot UGC</p>
+          <h2>Free Marketing Machine</h2>
+          <p className="orb-lead">{ro ? 'Organizatorul lansează misiuni video în FrontRow și alege ce vor filma și publica fanii. Cu Jackpot UGC, o piesă devine material pentru clipuri care duc festivalul în comunitățile lor.' : 'Organisers set video missions in FrontRow and decide what fans should film and share. With Jackpot UGC, a track gives fans material for clips that reach their own communities.'}</p>
+          <p>{ro ? 'După verificarea postării, fanii câștigă puncte, urcă în clasament și le schimbă pe experiențe și premii la festival.' : 'Verified posts earn points that move fans up the leaderboard and unlock festival experiences and rewards.'}</p>
+        </div>
+        <Link prefetch={false} href="/frontrow/misiuni" className="orb-mission" data-reveal="">
+          <div className="orb-clip orb-clip-left" aria-hidden="true" />
+          <div className="orb-clip orb-clip-right" aria-hidden="true" />
+          <div className="orb-clip orb-clip-main">
+            <span className="orb-mono">FrontRow / {ro ? 'Misiune' : 'Mission'}</span>
+            <div>
+              <strong>{ro ? 'Folosește piesa nouă în clipul tău.' : 'Use the new track in your video.'}</strong>
+              <span>+{campaigns[0].points} {ro ? 'puncte de bază' : 'base points'} <Arrow /></span>
+            </div>
+          </div>
+        </Link>
+      </div>
+      <div className="orb-shop-title">
+        <h3>{ro ? 'Ce poți lua cu punctele tale' : 'What your points can get you'}</h3>
+        <Link className="orb-link" prefetch={false} href="/frontrow/shop">FrontRow Shop <Arrow /></Link>
+      </div>
+      <ul className="orb-rewards" data-reveal="">
+        {rewards.map(({ item, en }) => (
+          <li key={item.photo}>
+            <div style={{ backgroundImage: 'url(' + picture(item.photo, 400) + ')' }} />
+            <strong>{ro ? item.name : en}</strong>
+            <span>{item.cost.toLocaleString(ro ? 'ro-RO' : 'en-GB')} {ro ? 'puncte' : 'points'}{item.crew ? ' · Crew' : ''}</span>
+          </li>
+        ))}
+      </ul>
+      <div className="orb-links">
+        <Link prefetch={false} href="/consola/studio/jackpot/montaj">{ro ? 'Montaj UGC' : 'UGC editor'} <Arrow /></Link>
+        <Link prefetch={false} href="/frontrow/clasament">{ro ? 'Clasament' : 'Leaderboard'} <Arrow /></Link>
+      </div>
+    </section>
+  )
+}
+
+function Challenges({ ro }: { ro: boolean }) {
+  const challenges = [
+    ['Fans & Audience', ro ? 'FrontRow și Jackpot UGC transformă publicul în creatori.' : 'FrontRow and Jackpot UGC turn fans into creators.', '/frontrow'],
+    ['Tools for Artists & Talents', ro ? 'Artistul aprobă cum apar imaginea și mesajul lui.' : 'Artists approve the use of their portrait and message.', '/consola/mesaj-artist'],
+    ['Brand Partnerships', ro ? 'Partenerii văd activările și veniturile asociate.' : 'Partners see activations and related revenue.', '/consola/parteneri'],
+    ['Live & Festivals', ro ? 'Event Control arată cine preia o problemă din teren.' : 'Event Control shows who owns an issue on site.', '/control'],
+    ['Content & Production', ro ? 'Echipa produce imagini, video și audio în Studio.' : 'Teams produce images, video and audio in Studio.', '/consola/studio/fani'],
+  ]
+  return (
+    <section id="hackstage" className="orb-chapter orb-challenges">
+      <div data-reveal="">
+        <p className="orb-kicker">07 / Backstage AI</p>
+        <h2>{ro ? 'Cinci provocări, cinci soluții.' : 'Five challenges, five solutions.'}</h2>
+        <p>{ro ? 'Formatul ne invita să alegem o singură direcție. Noi am ales să abordăm toate cele cinci provocări și să construim o soluție dedicată pentru fiecare.' : 'The format invited us to choose one direction. We took on all five challenges and built a dedicated solution for each.'}</p>
+      </div>
+      <ol data-reveal="">
+        {challenges.map(([name, text, href], i) => (
+          <li key={name}><Link prefetch={false} href={href}>
+            <span className="orb-mono">{String(i + 1).padStart(2, '0')}</span>
+            <span><strong>{name}</strong><small>{text}</small></span><Arrow />
+          </Link></li>
+        ))}
+      </ol>
+    </section>
+  )
+}
+
+export function OrbitStory({ lang, data }: { lang: Lang; data: StoryData }) {
+  const ro = lang === 'ro'
+  return (
+    <main className="orb" id="orbit" lang={lang} data-testid="orbit-story">
+      <ScrollMotion />
+      <header className="orb-header">
+        <a className="orb-brand" href="#orbit"><Mark />ORBIT <span>NIBIRU</span></a>
+        <nav aria-label={ro ? 'Capitole' : 'Chapters'}>
+          <a href="#poveste">{ro ? 'Despre noi' : 'About us'}</a>
+          <a href="#control">Event Control</a>
+          <a href="#studio">Studio AI</a>
+          <a href="#frontrow">FrontRow</a>
+        </nav>
+        <div className="orb-actions">
+          <LangSwitch className="orb-lang" />
+          <Link className="orb-shortcut" href={SHOP_LANDING} data-testid="orbit-skip">{ro ? 'Bilete' : 'Tickets'} <Arrow /></Link>
+        </div>
+        <div className="orb-progress" aria-hidden="true" />
+      </header>
+
+      <section className="orb-hero">
+        <div className="orb-sky" aria-hidden="true" />
+        <div className="orb-hero-body">
+          <p className="orb-kicker">QM Digital <span>/</span> Hackstage AI 2026</p>
+          <h1>{ro ? 'Ai vândut biletul.' : 'Ticket sold.'}<br /><em>{ro ? 'Ce urmează?' : 'What’s next?'}</em></h1>
+          <p>{ro ? 'Orbit Nibiru conectează platforma ta de ticketing cu echipele din teren, artiștii și fanii. Coordonezi festivalul și transformi fiecare bilet într-o experiență personală.' : 'Orbit Nibiru connects your ticketing platform to crews, artists and fans. Run the festival and make every ticket feel personal.'}</p>
+          <a className="orb-cta" href="#poveste">{ro ? 'Descoperă Orbit' : 'Discover Orbit'} <Arrow down /></a>
+        </div>
+        <div className="orb-stats">
+          <a href="#echipa"><b>{data.departmentCount}</b>{ro ? 'departamente' : 'departments'}</a>
+          <a href="#studio"><b>{data.workflows}</b>{ro ? 'fluxuri AI' : 'AI workflows'}</a>
+          <a href="#hackstage"><b>5<span>+1</span></b>{ro ? 'provocări și Jackpot' : 'challenges & Jackpot'}</a>
+          <a className="orb-scroll" href="#poveste"><span className="orb-mono">{ro ? 'Derulează' : 'Scroll'}</span><Arrow down /></a>
+        </div>
+      </section>
+      <Intro ro={ro} />
+      <GateStory ro={ro} />
+      <StudioSample ro={ro} data={data} />
+      <TeamTree ro={ro} data={data} />
+      <ArtistMessage ro={ro} />
+      <FanStory lang={lang} />
+      <Challenges ro={ro} />
+      <section className="orb-future" id="viitor">
+        <div data-reveal="">
+          <p className="orb-kicker">08 / <span className="orb-soon">Coming Soon</span></p>
+          <h2>{ro ? 'Venituri noi cu bilete VR.' : 'New revenue from VR tickets.'}</h2>
+          <p>{ro ? 'Cine nu poate ajunge la festival va putea cumpăra un bilet virtual mai accesibil și va urmări concertul de acasă, cu o cască VR. Organizatorul va putea vinde locuri virtuale dincolo de capacitatea fizică a festivalului.' : 'Fans who can’t attend in person will be able to buy a more affordable virtual ticket and join from home with a VR headset. Organisers will be able to sell beyond the venue’s physical capacity.'}</p>
+          <p>{ro ? 'Tot în plan sunt alegerea scenei în 360° și asistentul Studio AI care va transforma un interviu scurt într-un workflow personalizat.' : 'Also planned are 360° stage selection and a Studio AI assistant that will turn a short interview into a custom workflow.'}</p>
+        </div>
+      </section>
+      <section className="orb-finish" id="bilete" data-reveal="">
+        <p className="orb-kicker">{ro ? '09 / Demonstrație · Date de test' : '09 / Demo · Sample data'}</p>
+        <h2>{ro ? 'Totul începe cu un bilet.' : 'It all starts with a ticket.'}</h2>
+        <p>{ro ? 'În magazinul de bilete, deschide „Intră în cont”. Pentru Event Control, selectează Organizator.' : 'Explore the Beach, Please! ticket shop. Then open “Log in” and select “Organiser” for Event Control.'}</p>
+        <Link className="orb-cta" href={SHOP_LANDING} data-testid="orbit-tickets">{ro ? 'Intră în platformă' : 'Enter the platform'} <Arrow /></Link>
+      </section>
+      <footer className="orb-footer">
+        <a className="orb-brand" href="#orbit"><Mark />ORBIT <span>NIBIRU</span></a>
+        <Link href="/ghid" prefetch={false}>{ro ? 'Ghid de testare' : 'Testing guide'}</Link>
+        <Link href="/start" prefetch={false}>{ro ? 'Tur ghidat' : 'Guided tour'}</Link>
+        <a href="#orbit">{ro ? 'Sus ↑' : 'Top ↑'}</a>
+      </footer>
+    </main>
+  )
+}
