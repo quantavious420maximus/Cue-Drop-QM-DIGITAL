@@ -1,0 +1,17 @@
+{
+  "regions": [
+    "fra1"
+  ],
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "crons": [
+    {
+      "path": "/api/cron/creatie",
+      "schedule": "* * * * *"
+    },
+    {
+      "path": "/api/cron/artisti",
+      "schedule": "* * * * *"
+    }
+  ]
+}
