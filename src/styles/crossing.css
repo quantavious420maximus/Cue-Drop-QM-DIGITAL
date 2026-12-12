@@ -1,0 +1,69 @@
+/* Orbit Nibiru • The Crossing Point. Palette and interaction states live in tokens.css. */
+.crossing-brand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 9.5rem;
+  max-width: 100%;
+  flex: none;
+  vertical-align: middle;
+}
+.crossing-brand img { width: 100%; height: auto; }
+.crossing-brand img:first-child:not(:only-child) { width: 28.15%; }
+.crossing-brand img + img { width: 66.28%; }
+.crossing-credit { display: inline-flex; align-items: center; gap: .75rem; min-height: 44px; }
+.crossing-credit .crossing-brand { width: 7rem; }
+.ds-sidebar-brand .crossing-brand { width: 8.875rem; }
+.ds-sitehead-home .crossing-brand { width: 8rem; }
+.signin-card .crossing-brand { margin-bottom: 1.25rem; width: 10.5rem; }
+.fr-cover .crossing-credit {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  padding: .375rem .75rem;
+  background: var(--ds-mat-chrome);
+  border-radius: .75rem;
+}
+.ds-sidebar .ds-nav-item[aria-current="page"] svg { color: currentColor; }
+
+/* Keep the orbital symbol at a readable size when space is limited. */
+@media (min-width: 768px) {
+  .ds-sidebar[data-compact="true"] .crossing-brand { width: 2.5rem; }
+  .ds-sidebar[data-compact="true"] .crossing-brand img:first-child { width: 100%; }
+  .ds-sidebar[data-compact="true"] .crossing-brand img + img { display: none; }
+  .ds-sidebar[data-compact="true"] .ds-sidebar-brand { padding: 0; }
+}
+@media (max-width: 639px) {
+  .ds-sitehead-home .crossing-brand { width: 2rem; }
+  .ds-sitehead-home .crossing-brand img:first-child { width: 100%; }
+  .ds-sitehead-home .crossing-brand img + img { display: none; }
+  .ds-sitehead { column-gap: .5rem; padding-inline: .75rem; }
+}
+
+/* The calm horizon stays in the navigation, away from charts and the 3D canvas. */
+@media not (prefers-reduced-transparency: reduce) {
+  .ds-shellbar, .ds-sitehead, .signin, .control-room[data-full="true"] .room-head {
+    background-image: linear-gradient(90deg, #0b0b0d 10%, #0b0b0d70 60%, #0b0b0de0),
+      url('/crossing/planet.svg');
+    background-position: center, center 33%;
+    background-size: cover;
+  }
+  .signin {
+    background-image: linear-gradient(90deg,#0b0b0dbb,transparent), url('/crossing/horizon.webp');
+    background-position: center, 60% center;
+  }
+  .ds-shellbar { border-bottom: 1px solid var(--ds-line); }
+  @media (max-width: 767px) {
+    .ds-sidebar {
+      background-image: linear-gradient(90deg, #0b0b0d, #0b0b0d55), url('/crossing/planet.svg');
+      background-size: cover;
+      background-position: center 33%;
+    }
+  }
+}
+
+@media (prefers-contrast: more), (forced-colors: active) {
+  .ds-shellbar, .ds-sitehead, .signin, .ds-sidebar, .control-room[data-full="true"] .room-head {
+    background-image: none;
+  }
+}

@@ -1,0 +1,1281 @@
+{
+ "leadership": [
+  {
+   "title": "Director general",
+   "answers_for": "răspunde de tot grupul și de toate evenimentele; hotărăște peste pragurile celorlalți"
+  },
+  {
+   "title": "Director de eveniment",
+   "answers_for": "conduce un eveniment anume; hotărăște mutări, anulări și ce li se oferă fanilor"
+  },
+  {
+   "title": "Director de direcție",
+   "answers_for": "conduce una dintre cele cinci direcții; hotărăște între departamentele ei"
+  },
+  {
+   "title": "Ofițer de serviciu",
+   "answers_for": "ține „Ce arde azi” în zilele de eveniment; trimite fiecare semnal la departamentul potrivit"
+  }
+ ],
+ "divisions": [
+  {
+   "id": 0,
+   "name": "Program și artiști",
+   "covers": "cine urcă pe scenă și când"
+  },
+  {
+   "id": 1,
+   "name": "Producție și teren",
+   "covers": "tot ce se construiește și se mișcă"
+  },
+  {
+   "id": 2,
+   "name": "Public și vânzări",
+   "covers": "omul care cumpără și vine"
+  },
+  {
+   "id": 3,
+   "name": "Comunicare și conținut",
+   "covers": "ce se vede în afară"
+  },
+  {
+   "id": 4,
+   "name": "Administrativ",
+   "covers": "bani, reguli, oameni"
+  }
+ ],
+ "departments": [
+  {
+   "division": 0,
+   "name": "Relația cu artiștii",
+   "head_title": "Director artistic",
+   "purpose": "Legătura cu artistul, managerul și casa de discuri.",
+   "subdepartments": [
+    {
+     "name": "Booking",
+     "coordinator_title": "Coordonator de booking",
+     "member_title": "Agent de booking",
+     "responsibilities": [
+      "cine cântă și în ce condiții",
+      "contractul și onorariul"
+     ]
+    },
+    {
+     "name": "Însoțirea artiștilor",
+     "coordinator_title": "Coordonator de artiști",
+     "member_title": "Responsabil de artist",
+     "responsibilities": [
+      "primește anunțurile artistului",
+      "întârzieri și absențe"
+     ]
+    },
+    {
+     "name": "Ospitalitate",
+     "coordinator_title": "Coordonator de ospitalitate",
+     "member_title": "Gazdă de backstage",
+     "responsibilities": [
+      "backstage și cerințele artistului",
+      "cazarea și masa artiștilor"
+     ]
+    },
+    {
+     "name": "Scanări și modele",
+     "coordinator_title": "Responsabil de scanări",
+     "member_title": "Operator de scanări",
+     "responsibilities": [
+      "verifică scanarea primită",
+      "o aprobă sau o respinge cu motiv",
+      "urmărește antrenarea modelului"
+     ]
+    }
+   ]
+  },
+  {
+   "division": 0,
+   "name": "Programare",
+   "head_title": "Director de program",
+   "purpose": "Programul întregului eveniment, pe toate scenele.",
+   "subdepartments": [
+    {
+     "name": "Program și orare",
+     "coordinator_title": "Manager de program",
+     "member_title": "Planificator de program",
+     "responsibilities": [
+      "programul pe zile și scene",
+      "să nu se suprapună nimic"
+     ]
+    },
+    {
+     "name": "Schimbări de program",
+     "coordinator_title": "Coordonator de schimbări",
+     "member_title": "Operator de program",
+     "responsibilities": [
+      "mutări și înlocuiri",
+      "arată ce atinge fiecare schimbare"
+     ]
+    }
+   ]
+  },
+  {
+   "division": 0,
+   "name": "Experiențe și activări",
+   "head_title": "Director de experiențe",
+   "purpose": "Tot ce face publicul în afara concertelor.",
+   "subdepartments": [
+    {
+     "name": "Parc de distracții",
+     "coordinator_title": "Coordonator de atracții",
+     "member_title": "Operator de atracție",
+     "responsibilities": [
+      "roata, caruselele, atracțiile",
+      "siguranța fiecărei atracții"
+     ]
+    },
+    {
+     "name": "Activări de sponsori",
+     "coordinator_title": "Coordonator de activări",
+     "member_title": "Responsabil de stand de sponsor",
+     "responsibilities": [
+      "zonele sponsorilor",
+      "ce s-a promis fiecărui sponsor, pe teren"
+     ]
+    },
+    {
+     "name": "Sport și jocuri",
+     "coordinator_title": "Coordonator de sport",
+     "member_title": "Animator",
+     "responsibilities": [
+      "terenuri și jocuri",
+      "programul activităților"
+     ]
+    }
+   ]
+  },
+  {
+   "division": 1,
+   "name": "Producție",
+   "head_title": "Director de producție",
+   "purpose": "Construiește evenimentul pe teren.",
+   "subdepartments": [
+    {
+     "name": "Scene",
+     "coordinator_title": "Manager general de scene",
+     "member_title": "Manager de scenă",
+     "responsibilities": [
+      "câte un manager pe fiecare scenă",
+      "montaj, repetiții, schimbări între artiști"
+     ]
+    },
+    {
+     "name": "Amenajare teren",
+     "coordinator_title": "Șef de șantier",
+     "member_title": "Montator",
+     "responsibilities": [
+      "garduri, corturi, pavilioane",
+      "montaj și demontaj"
+     ]
+    },
+    {
+     "name": "Energie și utilități",
+     "coordinator_title": "Șef de utilități",
+     "member_title": "Electrician de teren",
+     "responsibilities": [
+      "curent, apă, internet",
+      "generatoare și rezerve"
+     ]
+    },
+    {
+     "name": "Furnizori",
+     "coordinator_title": "Responsabil de furnizori",
+     "member_title": "Agent de aprovizionare",
+     "responsibilities": [
+      "furnizori și livrări",
+      "sarcini din contracte"
+     ]
+    }
+   ]
+  },
+  {
+   "division": 1,
+   "name": "Tehnic",
+   "head_title": "Director tehnic",
+   "purpose": "Sunetul, lumina și imaginea, pe fiecare scenă.",
+   "subdepartments": [
+    {
+     "name": "Sunet",
+     "coordinator_title": "Șef de sunet",
+     "member_title": "Inginer de sunet",
+     "responsibilities": [
+      "sistemele de sunet ale scenelor",
+      "mixaj pentru public și pentru artiști"
+     ]
+    },
+    {
+     "name": "Lumini",
+     "coordinator_title": "Șef de lumini",
+     "member_title": "Operator de lumini",
+     "responsibilities": [
+      "instalația de lumini",
+      "spectacolul de lumini al fiecărui artist"
+     ]
+    },
+    {
+     "name": "Video și ecrane",
+     "coordinator_title": "Șef video",
+     "member_title": "Operator video",
+     "responsibilities": [
+      "ecrane și proiecții",
+      "conținutul de pe ecrane"
+     ]
+    },
+    {
+     "name": "Backline și scenă",
+     "coordinator_title": "Șef de backline",
+     "member_title": "Tehnician de scenă",
+     "responsibilities": [
+      "instrumente și echipamente pe scenă",
+      "schimbările dintre artiști"
+     ]
+    },
+    {
+     "name": "Transmisie",
+     "coordinator_title": "Regizor de emisie",
+     "member_title": "Operator de cameră",
+     "responsibilities": [
+      "filmare și transmisie live",
+      "materialul brut pentru content"
+     ]
+    }
+   ]
+  },
+  {
+   "division": 1,
+   "name": "Logistică",
+   "head_title": "Director de logistică",
+   "purpose": "Oameni și lucruri, dintr-un loc în altul.",
+   "subdepartments": [
+    {
+     "name": "Transport public",
+     "coordinator_title": "Coordonator de transport",
+     "member_title": "Dispecer",
+     "responsibilities": [
+      "autocare și curse pentru public",
+      "orarul curselor"
+     ]
+    },
+    {
+     "name": "Transport artiști",
+     "coordinator_title": "Coordonator de curse",
+     "member_title": "Șofer de artist",
+     "responsibilities": [
+      "aeroport, hotel, scenă",
+      "drumul fiecărui artist"
+     ]
+    },
+    {
+     "name": "Depozit",
+     "coordinator_title": "Șef de depozit",
+     "member_title": "Gestionar",
+     "responsibilities": [
+      "materiale și echipamente",
+      "ce intră și ce iese"
+     ]
+    },
+    {
+     "name": "Acreditări",
+     "coordinator_title": "Coordonator de acreditări",
+     "member_title": "Operator de acreditări",
+     "responsibilities": [
+      "ecusoane și zone de acces",
+      "echipă, presă, invitați"
+     ]
+    },
+    {
+     "name": "Parcare și trafic",
+     "coordinator_title": "Coordonator de trafic",
+     "member_title": "Agent de parcare",
+     "responsibilities": [
+      "parcări și fluxul de mașini",
+      "drumurile de acces"
+     ]
+    }
+   ]
+  },
+  {
+   "division": 1,
+   "name": "Siguranță și acces",
+   "head_title": "Director de siguranță",
+   "purpose": "Nimeni nu pățește nimic. Poate opri orice.",
+   "subdepartments": [
+    {
+     "name": "Porți și control acces",
+     "coordinator_title": "Coordonator de acces",
+     "member_title": "Operator de acces",
+     "responsibilities": [
+      "porți și scanarea biletelor",
+      "fluxul de oameni"
+     ]
+    },
+    {
+     "name": "Securitate",
+     "coordinator_title": "Șef de securitate",
+     "member_title": "Agent de securitate",
+     "responsibilities": [
+      "paza scenelor și a publicului",
+      "incidente"
+     ]
+    },
+    {
+     "name": "Medical",
+     "coordinator_title": "Coordonator medical",
+     "member_title": "Paramedic",
+     "responsibilities": [
+      "puncte de prim ajutor",
+      "intervenții"
+     ]
+    },
+    {
+     "name": "Situații de urgență",
+     "coordinator_title": "Coordonator de urgență",
+     "member_title": "Operator de dispecerat",
+     "responsibilities": [
+      "evacuare, vreme, incendiu",
+      "legătura cu autoritățile"
+     ]
+    }
+   ]
+  },
+  {
+   "division": 1,
+   "name": "Camping și cazare",
+   "head_title": "Manager de cazare",
+   "purpose": "Unde doarme publicul.",
+   "subdepartments": [
+    {
+     "name": "Camping",
+     "coordinator_title": "Coordonator de camping",
+     "member_title": "Gazdă de camping",
+     "responsibilities": [
+      "locuri de cort și rulote",
+      "reguli de camping"
+     ]
+    },
+    {
+     "name": "Cazare premium",
+     "coordinator_title": "Coordonator de glamping",
+     "member_title": "Recepționer",
+     "responsibilities": [
+      "glamping, cabane, case mici",
+      "primirea oaspeților"
+     ]
+    }
+   ]
+  },
+  {
+   "division": 1,
+   "name": "Baruri și cashless",
+   "head_title": "Director de vânzări la fața locului",
+   "purpose": "Tot ce se cumpără în incintă.",
+   "subdepartments": [
+    {
+     "name": "Baruri și mâncare",
+     "coordinator_title": "Manager de baruri",
+     "member_title": "Șef de bar",
+     "responsibilities": [
+      "baruri și zone de mâncare",
+      "stocuri și prețuri"
+     ]
+    },
+    {
+     "name": "Cashless",
+     "coordinator_title": "Coordonator de cashless",
+     "member_title": "Operator de alimentare",
+     "responsibilities": [
+      "brățări și alimentări",
+      "returul soldului"
+     ]
+    },
+    {
+     "name": "Comercianți",
+     "coordinator_title": "Coordonator de comercianți",
+     "member_title": "Responsabil de stand",
+     "responsibilities": [
+      "standuri și vânzători",
+      "decontarea cu ei"
+     ]
+    },
+    {
+     "name": "Merch",
+     "coordinator_title": "Manager de merch",
+     "member_title": "Vânzător de merch",
+     "responsibilities": [
+      "magazinul oficial",
+      "stoc și prețuri"
+     ]
+    }
+   ]
+  },
+  {
+   "division": 1,
+   "name": "Curățenie și mediu",
+   "head_title": "Director de curățenie",
+   "purpose": "Festivalul curat, în timpul lui și după.",
+   "subdepartments": [
+    {
+     "name": "Curățenie de zi",
+     "coordinator_title": "Coordonator de curățenie",
+     "member_title": "Agent de curățenie",
+     "responsibilities": [
+      "scene, alei și zone de public",
+      "echipe pe ture"
+     ]
+    },
+    {
+     "name": "Toalete și sanitare",
+     "coordinator_title": "Coordonator sanitar",
+     "member_title": "Operator sanitar",
+     "responsibilities": [
+      "toalete și dușuri",
+      "aprovizionare și golire"
+     ]
+    },
+    {
+     "name": "Deșeuri și reciclare",
+     "coordinator_title": "Coordonator de deșeuri",
+     "member_title": "Operator de colectare",
+     "responsibilities": [
+      "colectare și sortare",
+      "sistemul de garanție-returnare"
+     ]
+    },
+    {
+     "name": "Refacerea terenului",
+     "coordinator_title": "Șef de refacere",
+     "member_title": "Lucrător de teren",
+     "responsibilities": [
+      "curățenia de după eveniment",
+      "predarea terenului"
+     ]
+    }
+   ]
+  },
+  {
+   "division": 1,
+   "name": "IT și rețele",
+   "head_title": "Director IT",
+   "purpose": "Tot ce are un fir sau un ecran în spate.",
+   "subdepartments": [
+    {
+     "name": "Rețea și internet",
+     "coordinator_title": "Șef de rețea",
+     "member_title": "Tehnician de rețea",
+     "responsibilities": [
+      "internetul din incintă",
+      "legăturile dintre puncte"
+     ]
+    },
+    {
+     "name": "Case și scanere",
+     "coordinator_title": "Coordonator de echipamente",
+     "member_title": "Tehnician de echipamente",
+     "responsibilities": [
+      "scanere de bilete, case, puncte de alimentare",
+      "înlocuiri pe loc"
+     ]
+    },
+    {
+     "name": "Platformă și date",
+     "coordinator_title": "Responsabil de platformă",
+     "member_title": "Administrator de platformă",
+     "responsibilities": [
+      "conturi și roluri",
+      "copii de siguranță"
+     ]
+    }
+   ]
+  },
+  {
+   "division": 2,
+   "name": "Ticketing și vânzări",
+   "head_title": "Director de vânzări",
+   "purpose": "Tot ce ține de vânzarea biletului.",
+   "subdepartments": [
+    {
+     "name": "Catalog și prețuri",
+     "coordinator_title": "Manager de catalog",
+     "member_title": "Operator de catalog",
+     "responsibilities": [
+      "bilete, faze de preț, taxe",
+      "stoc și suplimente",
+      "publică un eveniment nou"
+     ]
+    },
+    {
+     "name": "Lansări",
+     "coordinator_title": "Manager de lansare",
+     "member_title": "Operator de coadă",
+     "responsibilities": [
+      "pornește și oprește lansarea",
+      "ritmul de admitere din coadă"
+     ]
+    },
+    {
+     "name": "Plăți și rate",
+     "coordinator_title": "Responsabil de plăți",
+     "member_title": "Specialist de rate",
+     "responsibilities": [
+      "planuri de rate și scadențe",
+      "plăți întârziate"
+     ]
+    },
+    {
+     "name": "Protecție la lansare",
+     "coordinator_title": "Analist-șef de risc",
+     "member_title": "Operator de verificare",
+     "responsibilities": [
+      "regulile de scor și pragurile",
+      "rețele de conturi",
+      "deblochează un cont oprit"
+     ]
+    }
+   ]
+  },
+  {
+   "division": 2,
+   "name": "Suport",
+   "head_title": "Manager de suport",
+   "purpose": "Vocea organizatorului către cumpărător.",
+   "subdepartments": [
+    {
+     "name": "Linia întâi",
+     "coordinator_title": "Coordonator de linie",
+     "member_title": "Agent de suport",
+     "responsibilities": [
+      "răspunde la întrebări, cu sursa",
+      "trimite mai departe ce nu poate rezolva"
+     ]
+    },
+    {
+     "name": "Cazuri și rambursări",
+     "coordinator_title": "Coordonator de cazuri",
+     "member_title": "Specialist de cazuri",
+     "responsibilities": [
+      "cereri de rambursare",
+      "bilete pierdute, transferuri"
+     ]
+    },
+    {
+     "name": "Puncte de rezolvare",
+     "coordinator_title": "Coordonator de teren",
+     "member_title": "Operator de punct",
+     "responsibilities": [
+      "rezolvă pe loc, la eveniment",
+      "anunțuri către fanii atinși"
+     ]
+    },
+    {
+     "name": "Informații și obiecte pierdute",
+     "coordinator_title": "Coordonator de informații",
+     "member_title": "Operator de informații",
+     "responsibilities": [
+      "puncte de informare",
+      "obiecte pierdute și găsite"
+     ]
+    },
+    {
+     "name": "Accesibilitate",
+     "coordinator_title": "Coordonator de accesibilitate",
+     "member_title": "Însoțitor",
+     "responsibilities": [
+      "persoane cu dizabilități",
+      "trasee și locuri dedicate"
+     ]
+    }
+   ]
+  },
+  {
+   "division": 2,
+   "name": "VIP și protocol",
+   "head_title": "Director de protocol",
+   "purpose": "Invitații și publicul cu acces special.",
+   "subdepartments": [
+    {
+     "name": "Zona VIP",
+     "coordinator_title": "Manager VIP",
+     "member_title": "Gazdă VIP",
+     "responsibilities": [
+      "zonele VIP și serviciile lor",
+      "accesul special"
+     ]
+    },
+    {
+     "name": "Invitați și protocol",
+     "coordinator_title": "Coordonator de protocol",
+     "member_title": "Ofițer de protocol",
+     "responsibilities": [
+      "invitați, parteneri, oficiali",
+      "liste și primire"
+     ]
+    }
+   ]
+  },
+  {
+   "division": 3,
+   "name": "Marketing și parteneriate",
+   "head_title": "Director de marketing",
+   "purpose": "Ce se oferă și cui.",
+   "subdepartments": [
+    {
+     "name": "Oferte",
+     "coordinator_title": "Manager de oferte",
+     "member_title": "Specialist de oferte",
+     "responsibilities": [
+      "prioritățile săptămânii",
+      "stocul care nu se vinde"
+     ]
+    },
+    {
+     "name": "Parteneriate",
+     "coordinator_title": "Manager de parteneriate",
+     "member_title": "Responsabil de sponsor",
+     "responsibilities": [
+      "sponsori și ce li s-a promis",
+      "ce intră în catalogul de premii"
+     ]
+    },
+    {
+     "name": "Analiză",
+     "coordinator_title": "Analist-șef",
+     "member_title": "Analist de marketing",
+     "responsibilities": [
+      "ce a mers și ce nu",
+      "cifre din jurnal, nu estimări"
+     ]
+    }
+   ]
+  },
+  {
+   "division": 3,
+   "name": "Social media",
+   "head_title": "Șef de social media",
+   "purpose": "Ce ajunge în public și cum.",
+   "subdepartments": [
+    {
+     "name": "Publicare",
+     "coordinator_title": "Manager de canal",
+     "member_title": "Programator de postări",
+     "responsibilities": [
+      "aprobarea finală o dă șeful",
+      "programează și publică"
+     ]
+    },
+    {
+     "name": "Campanii cu fanii",
+     "coordinator_title": "Manager de campanie",
+     "member_title": "Moderator de clipuri",
+     "responsibilities": [
+      "reguli și premii",
+      "clipuri de verificat",
+      "clasamentul"
+     ]
+    },
+    {
+     "name": "Comunitate",
+     "coordinator_title": "Coordonator de comunitate",
+     "member_title": "Community manager",
+     "responsibilities": [
+      "răspunde în comentarii",
+      "semnalează ce se aprinde"
+     ]
+    }
+   ]
+  },
+  {
+   "division": 3,
+   "name": "Content creation",
+   "head_title": "Director de creație",
+   "purpose": "Face conținutul, cu modelele artiștilor.",
+   "subdepartments": [
+    {
+     "name": "Creație video",
+     "coordinator_title": "Coordonator de creație",
+     "member_title": "Creator de conținut",
+     "responsibilities": [
+      "scrie cererea: piesă, stil, format",
+      "alege variantele bune"
+     ]
+    },
+    {
+     "name": "Editare",
+     "coordinator_title": "Coordonator de editare",
+     "member_title": "Editor video",
+     "responsibilities": [
+      "editează prin instrucțiuni sau în editor",
+      "subtitrare și format"
+     ]
+    },
+    {
+     "name": "Bibliotecă",
+     "coordinator_title": "Responsabil de bibliotecă",
+     "member_title": "Arhivar de conținut",
+     "responsibilities": [
+      "ține clipurile, pe artist și piesă",
+      "eticheta „generat cu AI”"
+     ]
+    }
+   ]
+  },
+  {
+   "division": 3,
+   "name": "Presă și relații publice",
+   "head_title": "Director de comunicare",
+   "purpose": "Ce spune organizatorul, oficial.",
+   "subdepartments": [
+    {
+     "name": "Presă",
+     "coordinator_title": "Coordonator de presă",
+     "member_title": "Ofițer de presă",
+     "responsibilities": [
+      "jurnaliști și acreditări de presă",
+      "comunicate"
+     ]
+    },
+    {
+     "name": "Comunicare de criză",
+     "coordinator_title": "Purtător de cuvânt",
+     "member_title": "Redactor de comunicate",
+     "responsibilities": [
+      "mesajul oficial la un incident",
+      "același text pe toate canalele"
+     ]
+    }
+   ]
+  },
+  {
+   "division": 4,
+   "name": "Financiar-contabil",
+   "head_title": "Director financiar",
+   "purpose": "Banii întregului eveniment.",
+   "subdepartments": [
+    {
+     "name": "Facturi și plăți",
+     "coordinator_title": "Contabil-șef",
+     "member_title": "Contabil",
+     "responsibilities": [
+      "verifică facturile urcate de departamente",
+      "programează plățile"
+     ]
+    },
+    {
+     "name": "Bugete",
+     "coordinator_title": "Controlor de buget",
+     "member_title": "Analist de buget",
+     "responsibilities": [
+      "bugetul fiecărui departament și al fiecărei scene",
+      "depășiri"
+     ]
+    },
+    {
+     "name": "Decontări",
+     "coordinator_title": "Coordonator de decontări",
+     "member_title": "Specialist de decontări",
+     "responsibilities": [
+      "artiști, furnizori, comercianți",
+      "ce s-a promis și ce s-a plătit"
+     ]
+    },
+    {
+     "name": "Raportare",
+     "coordinator_title": "Responsabil de raportare",
+     "member_title": "Analist financiar",
+     "responsibilities": [
+      "rezultatul pe eveniment, scenă și departament",
+      "export către contabilitate"
+     ]
+    }
+   ]
+  },
+  {
+   "division": 4,
+   "name": "Juridic",
+   "head_title": "Consilier juridic șef",
+   "purpose": "Regulile după care merge totul.",
+   "subdepartments": [
+    {
+     "name": "Regulamente",
+     "coordinator_title": "Jurist coordonator de regulamente",
+     "member_title": "Jurist de regulamente",
+     "responsibilities": [
+      "scoate regulile din documente",
+      "rezolvă contradicțiile"
+     ]
+    },
+    {
+     "name": "Contracte",
+     "coordinator_title": "Jurist coordonator de contracte",
+     "member_title": "Jurist de contracte",
+     "responsibilities": [
+      "contracte cu artiști și furnizori",
+      "termenele care devin sarcini"
+     ]
+    },
+    {
+     "name": "Acorduri și date",
+     "coordinator_title": "Responsabil de acorduri",
+     "member_title": "Specialist de acorduri",
+     "responsibilities": [
+      "acordul artistului pentru modelul lui",
+      "retrageri de acord și ștergeri"
+     ]
+    }
+   ]
+  },
+  {
+   "division": 4,
+   "name": "Personal și voluntari",
+   "head_title": "Director de personal",
+   "purpose": "Oamenii care fac evenimentul.",
+   "subdepartments": [
+    {
+     "name": "Ture",
+     "coordinator_title": "Coordonator de ture",
+     "member_title": "Planificator de ture",
+     "responsibilities": [
+      "cine lucrează unde și când",
+      "înlocuiri"
+     ]
+    },
+    {
+     "name": "Voluntari",
+     "coordinator_title": "Coordonator de voluntari",
+     "member_title": "Șef de echipă",
+     "responsibilities": [
+      "recrutare și repartizare",
+      "beneficiile voluntarilor"
+     ]
+    },
+    {
+     "name": "Instruire",
+     "coordinator_title": "Responsabil de instruire",
+     "member_title": "Instructor",
+     "responsibilities": [
+      "instruirea pe roluri",
+      "reguli de siguranță"
+     ]
+    }
+   ]
+  },
+  {
+   "division": 4,
+   "name": "Autorizații și autorități",
+   "head_title": "Director de conformitate",
+   "purpose": "Ca evenimentul să aibă voie să existe.",
+   "subdepartments": [
+    {
+     "name": "Avize și autorizații",
+     "coordinator_title": "Coordonator de avize",
+     "member_title": "Specialist de avize",
+     "responsibilities": [
+      "dosarul de avize al evenimentului",
+      "termene și reînnoiri"
+     ]
+    },
+    {
+     "name": "Relația cu autoritățile",
+     "coordinator_title": "Coordonator de relații",
+     "member_title": "Ofițer de legătură",
+     "responsibilities": [
+      "primărie, poliție, pompieri, sănătate publică",
+      "controale"
+     ]
+    },
+    {
+     "name": "Comunitatea locală",
+     "coordinator_title": "Responsabil de comunitate",
+     "member_title": "Agent de comunitate",
+     "responsibilities": [
+      "vecini, zgomot, trafic",
+      "sesizări"
+     ]
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "decision": "Oprirea unei scene din motive de siguranță",
+   "proposes": "Șef de securitate",
+   "decides": "Director de siguranță",
+   "above_threshold": "nu urcă: se aplică pe loc",
+   "informed": "Conducere, Tehnic, Suport",
+   "executes": "Manager de scenă"
+  },
+  {
+   "decision": "Mutarea sau anularea unui concert",
+   "proposes": "Responsabil de artist",
+   "decides": "Director de eveniment",
+   "above_threshold": "Director general",
+   "informed": "Programare, Suport, Social media",
+   "executes": "Manager de scenă"
+  },
+  {
+   "decision": "Ce li se oferă fanilor atinși",
+   "proposes": "Manager de suport",
+   "decides": "Director de eveniment",
+   "above_threshold": "Director general",
+   "informed": "Juridic, Financiar",
+   "executes": "Coordonator de teren"
+  },
+  {
+   "decision": "Aprobarea unei facturi",
+   "proposes": "membrul care a urcat-o",
+   "decides": "Șeful departamentului",
+   "above_threshold": "Director financiar",
+   "informed": "Bugete",
+   "executes": "Contabil"
+  },
+  {
+   "decision": "Depășirea bugetului unui departament",
+   "proposes": "Șeful departamentului",
+   "decides": "Director financiar",
+   "above_threshold": "Director general",
+   "informed": "Conducere",
+   "executes": "Controlor de buget"
+  },
+  {
+   "decision": "Aprobarea scanării unui artist",
+   "proposes": "artistul (trimite scanarea)",
+   "decides": "Responsabil de scanări",
+   "above_threshold": "Director artistic",
+   "informed": "Juridic, Content creation",
+   "executes": "motorul (antrenare automată)"
+  },
+  {
+   "decision": "Publicarea unui clip generat",
+   "proposes": "Creator de conținut",
+   "decides": "Șef de social media",
+   "above_threshold": "Director general",
+   "informed": "artistul, Juridic",
+   "executes": "Programator de postări"
+  },
+  {
+   "decision": "Schimbarea unei reguli sau a unei taxe",
+   "proposes": "Jurist de regulamente",
+   "decides": "Consilier juridic șef",
+   "above_threshold": "Director general",
+   "informed": "Suport, Ticketing",
+   "executes": "Manager de catalog"
+  },
+  {
+   "decision": "Pornirea unei lansări",
+   "proposes": "Manager de lansare",
+   "decides": "Director de vânzări",
+   "above_threshold": "Director de eveniment",
+   "informed": "Suport, Social media",
+   "executes": "Operator de coadă"
+  },
+  {
+   "decision": "Deblocarea unui cont oprit",
+   "proposes": "Operator de verificare",
+   "decides": "Analist-șef de risc",
+   "above_threshold": "Director de vânzări",
+   "informed": "Suport",
+   "executes": "Operator de verificare"
+  },
+  {
+   "decision": "O cerere de rambursare",
+   "proposes": "Agent de suport",
+   "decides": "Coordonator de cazuri",
+   "above_threshold": "Manager de suport",
+   "informed": "Financiar",
+   "executes": "Specialist de cazuri"
+  },
+  {
+   "decision": "Mesajul oficial la un incident",
+   "proposes": "Redactor de comunicate",
+   "decides": "Purtător de cuvânt",
+   "above_threshold": "Director de eveniment",
+   "informed": "Social media, Suport",
+   "executes": "Manager de canal"
+  },
+  {
+   "decision": "Închiderea unei zone pentru curățenie sau reparații",
+   "proposes": "Coordonator de curățenie",
+   "decides": "Director de curățenie",
+   "above_threshold": "Director de eveniment",
+   "informed": "Siguranță și acces, Suport",
+   "executes": "Agent de curățenie"
+  },
+  {
+   "decision": "Depunerea unui aviz sau răspunsul la un control",
+   "proposes": "Specialist de avize",
+   "decides": "Director de conformitate",
+   "above_threshold": "Director general",
+   "informed": "Juridic, Conducere",
+   "executes": "Ofițer de legătură"
+  },
+  {
+   "decision": "Publicarea unui eveniment nou",
+   "proposes": "Manager de catalog",
+   "decides": "Director de vânzări",
+   "above_threshold": "Director general",
+   "informed": "toate departamentele",
+   "executes": "Manager de catalog"
+  },
+  {
+   "decision": "Retragerea acordului unui artist",
+   "proposes": "artistul",
+   "decides": "se aplică imediat, fără aprobare",
+   "above_threshold": "nu e cazul",
+   "informed": "Juridic, Content creation, Social media",
+   "executes": "motorul (ștergerea modelului)"
+  }
+ ],
+ "templates": [
+  {
+   "name": "Festival mare, mai multe scene",
+   "places": "4 scene sau mai multe, camping, porți",
+   "departments": "toate cele 17",
+   "note": "șablonul de pornire pentru Beach, Please!"
+  },
+  {
+   "name": "Stațiune de sezon",
+   "places": "locații permanente în loc de scene: arenă, promenadă, terase",
+   "departments": "toate, fără Camping; Programare lucrează pe luni, nu pe zile",
+   "note": "șablonul pentru NIBIRU"
+  },
+  {
+   "name": "Concert de o seară, o scenă",
+   "places": "o scenă, o intrare",
+   "departments": "Relația cu artiștii, Producție, Tehnic, Siguranță și acces, Ticketing, Suport, Social media, Financiar",
+   "note": "restul rămân oprite"
+  },
+  {
+   "name": "Seară de muzică clasică, amfiteatru",
+   "places": "o sală cu locuri numerotate",
+   "departments": "Program și artiști, Sală și public, Tehnic (acustică), Ticketing, Comunicare, Financiar",
+   "note": "alte titluri: Inspector de orchestră, Regizor de sală, Plasator"
+  },
+  {
+   "name": "Turneu",
+   "places": "același spectacol, mai multe orașe",
+   "departments": "o echipă care călătorește plus o echipă locală pe oraș",
+   "note": "fiecare oraș e o „scenă” cu numele lui"
+  }
+ ],
+ "stage_team": [
+  {
+   "role": "Manager de scenă",
+   "department": "Producție"
+  },
+  {
+   "role": "Inginer de sunet",
+   "department": "Tehnic"
+  },
+  {
+   "role": "Operator de lumini",
+   "department": "Tehnic"
+  },
+  {
+   "role": "Operator video",
+   "department": "Tehnic"
+  },
+  {
+   "role": "Tehnician de scenă",
+   "department": "Tehnic"
+  },
+  {
+   "role": "Responsabil de artist",
+   "department": "Relația cu artiștii"
+  },
+  {
+   "role": "Agent de securitate",
+   "department": "Siguranță și acces"
+  },
+  {
+   "role": "Operator de cameră",
+   "department": "Tehnic"
+  }
+ ],
+ "places_bp_2026": {
+  "source": "https://beach-please.ro/map (public 2026 festival map image, read 2026-11-26)",
+  "image": "brand/maps/bp-festival-map-2026.png",
+  "image_size": [
+   3898,
+   2074
+  ],
+  "note": "x and y are percentages of the image, estimated by eye from the public map; they must be adjustable by dragging",
+  "items": [
+   {
+    "id": "scena-a",
+    "kind": "scena",
+    "name": "Beach, Please! Stage",
+    "x": 51.2,
+    "y": 78.1
+   },
+   {
+    "id": "scena-b",
+    "kind": "scena",
+    "name": "Essence Stage",
+    "x": 83.1,
+    "y": 34.2
+   },
+   {
+    "id": "scena-c",
+    "kind": "scena",
+    "name": "Nibiru Arena",
+    "x": 67.0,
+    "y": 79.6
+   },
+   {
+    "id": "scena-d",
+    "kind": "scena",
+    "name": "The Fool Stand-up Comedy",
+    "x": 76.2,
+    "y": 64.0
+   },
+   {
+    "id": "intrare-nord",
+    "kind": "intrare",
+    "name": "Intrarea de nord, cu Fast Lane",
+    "x": 40.8,
+    "y": 22.3
+   },
+   {
+    "id": "intrare-sud",
+    "kind": "intrare",
+    "name": "Intrarea de sud-est, cu Fast Lane",
+    "x": 87.5,
+    "y": 87.6
+   },
+   {
+    "id": "camping",
+    "kind": "camping",
+    "name": "Camping",
+    "x": 55.0,
+    "y": 10.4
+   },
+   {
+    "id": "parcare",
+    "kind": "transport",
+    "name": "Parcare",
+    "x": 16.7,
+    "y": 9.4
+   },
+   {
+    "id": "autocare",
+    "kind": "transport",
+    "name": "Stația de autocare",
+    "x": 29.4,
+    "y": 19.9
+   },
+   {
+    "id": "heliport",
+    "kind": "transport",
+    "name": "Heliport",
+    "x": 20.4,
+    "y": 18.8
+   },
+   {
+    "id": "spital",
+    "kind": "medical",
+    "name": "Spital de campanie",
+    "x": 42.4,
+    "y": 47.5
+   },
+   {
+    "id": "vip",
+    "kind": "vip",
+    "name": "Zona VIP",
+    "x": 43.9,
+    "y": 62.7
+   },
+   {
+    "id": "food-corner",
+    "kind": "mancare",
+    "name": "Food Corner",
+    "x": 70.0,
+    "y": 42.8
+   },
+   {
+    "id": "fashion-street",
+    "kind": "comert",
+    "name": "Fashion Street",
+    "x": 78.9,
+    "y": 52.2
+   },
+   {
+    "id": "cafea-bar",
+    "kind": "bar",
+    "name": "Coffee / Bar",
+    "x": 62.0,
+    "y": 36.0
+   },
+   {
+    "id": "top-up-1",
+    "kind": "cashless",
+    "name": "Punct de alimentare brățări 1",
+    "x": 49.0,
+    "y": 33.0
+   },
+   {
+    "id": "top-up-2",
+    "kind": "cashless",
+    "name": "Punct de alimentare brățări 2",
+    "x": 72.5,
+    "y": 72.0
+   },
+   {
+    "id": "check-in",
+    "kind": "acces",
+    "name": "Check-in și bilete",
+    "x": 44.5,
+    "y": 27.0
+   },
+   {
+    "id": "experiente",
+    "kind": "experiente",
+    "name": "HYPE Play și parcul de distracții",
+    "x": 76.5,
+    "y": 78.5
+   },
+   {
+    "id": "sport",
+    "kind": "experiente",
+    "name": "Zona de sport",
+    "x": 61.0,
+    "y": 41.0
+   }
+  ],
+  "legend_public": {
+   "stages": [
+    "Beach, Please! Stage",
+    "Essence Stage",
+    "Nibiru Arena",
+    "The Fool Stand-up Comedy"
+   ],
+   "facilities": [
+    "Bar",
+    "Toilet",
+    "Tickets",
+    "Check-in",
+    "Hospital",
+    "Doctors Caravan",
+    "Top-up",
+    "Info",
+    "Deposit-return system",
+    "ATM",
+    "VIP zone"
+   ],
+   "groups": [
+    "Experiences",
+    "Sports",
+    "Music spots",
+    "Food Corner",
+    "Coffee / Bar",
+    "Fashion Street",
+    "Partners"
+   ]
+  }
+ }
+}

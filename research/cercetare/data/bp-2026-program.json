@@ -1,0 +1,1537 @@
+{
+ "edition": "2026",
+ "dates": [
+  "2026-07-08",
+  "2026-07-09",
+  "2026-07-10",
+  "2026-07-11",
+  "2026-07-12"
+ ],
+ "gates": {
+  "open": null,
+  "close": null,
+  "source": null
+ },
+ "sets": [
+  {
+   "day": "2026-07-08",
+   "stage": "Essence Stage",
+   "artist": "Dulka",
+   "start": "18:00",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-08",
+   "stage": "Essence Stage",
+   "artist": "Iorga",
+   "start": "18:40",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-08",
+   "stage": "Essence Stage",
+   "artist": "Vanilla",
+   "start": "19:30",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-08",
+   "stage": "Essence Stage",
+   "artist": "DJ Na-No",
+   "start": "20:10",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-08",
+   "stage": "Essence Stage",
+   "artist": "Lazy Ed",
+   "start": "20:55",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-08",
+   "stage": "Essence Stage",
+   "artist": "DJ Lucian",
+   "start": "21:35",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-08",
+   "stage": "Essence Stage",
+   "artist": "Killa Fonic",
+   "start": "22:20",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-08",
+   "stage": "Essence Stage",
+   "artist": "Șatra Benz",
+   "start": "23:15",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-08",
+   "stage": "Essence Stage",
+   "artist": "Albert Nbn",
+   "start": "00:10",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-08",
+   "stage": "Essence Stage",
+   "artist": "DJ Lucky",
+   "start": "01:05",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-08",
+   "stage": "Essence Stage",
+   "artist": "Petre Ștefan",
+   "start": "02:05",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-08",
+   "stage": "Essence Stage",
+   "artist": "Rava & Friends",
+   "start": "02:55",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Main Stage",
+   "artist": "Vanilla",
+   "start": "18:00",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Main Stage",
+   "artist": "ApolloRed1",
+   "start": "18:40",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Main Stage",
+   "artist": "Prettifun",
+   "start": "19:30",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Main Stage",
+   "artist": "Xaviersobased",
+   "start": "20:30",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Main Stage",
+   "artist": "Surprise Performance",
+   "start": "21:10",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Main Stage",
+   "artist": "Erika Isac",
+   "start": "21:35",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Main Stage",
+   "artist": "Surprise Performance",
+   "start": "22:00",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Main Stage",
+   "artist": "Alex Velea",
+   "start": "22:25",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Main Stage",
+   "artist": "Nemzzz",
+   "start": "23:20",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Main Stage",
+   "artist": "Playboi Carti",
+   "start": "01:20",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Main Stage",
+   "artist": "Albert Nbn",
+   "start": "02:40",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Main Stage",
+   "artist": "Badd G",
+   "start": "03:20",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Main Stage",
+   "artist": "Yny Sebi",
+   "start": "03:40",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Main Stage",
+   "artist": "IDK",
+   "start": "04:20",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Essence Stage",
+   "artist": "Hriscu",
+   "start": "17:00",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Essence Stage",
+   "artist": "DJ Oldskull",
+   "start": "17:45",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Essence Stage",
+   "artist": "Roza",
+   "start": "18:55",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Essence Stage",
+   "artist": "Ryaa",
+   "start": "19:40",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Essence Stage",
+   "artist": "Gheboasa",
+   "start": "20:25",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Essence Stage",
+   "artist": "Dzws & Lucavits",
+   "start": "21:20",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Essence Stage",
+   "artist": "Vanilla",
+   "start": "22:15",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Essence Stage",
+   "artist": "Petre Ștefan",
+   "start": "23:05",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Essence Stage",
+   "artist": "DJ Cash",
+   "start": "00:15",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Essence Stage",
+   "artist": "Tussin",
+   "start": "01:30",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Essence Stage",
+   "artist": "La Familia",
+   "start": "02:30",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Essence Stage",
+   "artist": "OG Eastbull",
+   "start": "03:45",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Nibiru Arena",
+   "artist": "DJ Woody",
+   "start": "20:00",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Nibiru Arena",
+   "artist": "U-Gin",
+   "start": "21:10",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Nibiru Arena",
+   "artist": "Mentol",
+   "start": "22:20",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Nibiru Arena",
+   "artist": "Serr",
+   "start": "23:30",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Nibiru Arena",
+   "artist": "Arias",
+   "start": "00:40",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Nibiru Arena",
+   "artist": "Nano",
+   "start": "01:50",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Nibiru Arena",
+   "artist": "Moonsound",
+   "start": "03:00",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": "Nibiru Arena",
+   "artist": "DJ Andi",
+   "start": "04:10",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Main Stage",
+   "artist": "Calinacho",
+   "start": "18:00",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Main Stage",
+   "artist": "DJ Na-No",
+   "start": "18:30",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Main Stage",
+   "artist": "Marko Glass & Bvcovia",
+   "start": "19:15",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Main Stage",
+   "artist": "Rich Amiri",
+   "start": "20:15",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Main Stage",
+   "artist": "Jeleel",
+   "start": "21:15",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Main Stage",
+   "artist": "Surprise Performance",
+   "start": "21:55",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Main Stage",
+   "artist": "Puya",
+   "start": "22:25",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Main Stage",
+   "artist": "Ski Mask The Slump God",
+   "start": "23:35",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Main Stage",
+   "artist": "Yeat",
+   "start": "01:00",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Main Stage",
+   "artist": "Ian x Azteca",
+   "start": "02:30",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Main Stage",
+   "artist": "Oscar",
+   "start": "03:30",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Main Stage",
+   "artist": "Rava",
+   "start": "04:20",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Essence Stage",
+   "artist": "Bad & Boujee",
+   "start": "17:00",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Essence Stage",
+   "artist": "Dizo",
+   "start": "18:30",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Essence Stage",
+   "artist": "Serotone",
+   "start": "19:10",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Essence Stage",
+   "artist": "Churro × Forcas",
+   "start": "19:55",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Essence Stage",
+   "artist": "Arkan",
+   "start": "20:35",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Essence Stage",
+   "artist": "Badd G",
+   "start": "21:20",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Essence Stage",
+   "artist": "Calinacho",
+   "start": "22:25",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Essence Stage",
+   "artist": "DJ Na-No",
+   "start": "23:20",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Essence Stage",
+   "artist": "Remy Lewbel",
+   "start": "00:20",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Essence Stage",
+   "artist": "Robi",
+   "start": "01:00",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Essence Stage",
+   "artist": "IDK",
+   "start": "02:00",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Essence Stage",
+   "artist": "Killa Fonic",
+   "start": "03:10",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Essence Stage",
+   "artist": "New Era",
+   "start": "04:20",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Essence Stage",
+   "artist": "Close Vibe",
+   "start": "04:45",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": "Nibiru Arena",
+   "artist": "Hip-Hop Takeovers",
+   "start": "20:00",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Main Stage",
+   "artist": "Adelin MM",
+   "start": "18:00",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Main Stage",
+   "artist": "Amuly",
+   "start": "18:50",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Main Stage",
+   "artist": "Babasha",
+   "start": "19:40",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Main Stage",
+   "artist": "Inna",
+   "start": "21:00",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Main Stage",
+   "artist": "B.U.G. Mafia",
+   "start": "22:05",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Main Stage",
+   "artist": "Quavo",
+   "start": "23:25",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Main Stage",
+   "artist": "Future",
+   "start": "01:20",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Main Stage",
+   "artist": "Che",
+   "start": "02:50",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Main Stage",
+   "artist": "Nine Vicious",
+   "start": "03:50",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Main Stage",
+   "artist": "Azteca",
+   "start": "04:35",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Essence Stage",
+   "artist": "Balkan",
+   "start": "17:00",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Essence Stage",
+   "artist": "Devu",
+   "start": "17:30",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Essence Stage",
+   "artist": "DJ Nasa",
+   "start": "18:40",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Essence Stage",
+   "artist": "Cezar Gună",
+   "start": "19:40",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Essence Stage",
+   "artist": "Tomi Marfă",
+   "start": "20:20",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Essence Stage",
+   "artist": "Deliric × Silent Strike",
+   "start": "21:10",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Essence Stage",
+   "artist": "Vlad Flueraru",
+   "start": "22:15",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Essence Stage",
+   "artist": "Vlad Dobrescu",
+   "start": "23:15",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Essence Stage",
+   "artist": "Doc",
+   "start": "00:15",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Essence Stage",
+   "artist": "Maximilian",
+   "start": "01:25",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Essence Stage",
+   "artist": "Ian",
+   "start": "02:40",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Essence Stage",
+   "artist": "Tony One",
+   "start": "04:00",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Nibiru Arena",
+   "artist": "Lucas",
+   "start": "20:00",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Nibiru Arena",
+   "artist": "Sebasttian",
+   "start": "21:10",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Nibiru Arena",
+   "artist": "Manuel Riva",
+   "start": "22:20",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Nibiru Arena",
+   "artist": "N'Amour DJ",
+   "start": "23:30",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Nibiru Arena",
+   "artist": "Dansen",
+   "start": "00:40",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Nibiru Arena",
+   "artist": "Lucian Barbelescu",
+   "start": "01:50",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Nibiru Arena",
+   "artist": "Andrew Maze",
+   "start": "03:00",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-11",
+   "stage": "Nibiru Arena",
+   "artist": "DJ Vinorei",
+   "start": "04:10",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Main Stage",
+   "artist": "Ursaru & Madatorricelli",
+   "start": "18:00",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Main Stage",
+   "artist": "M.G.L.",
+   "start": "18:40",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Main Stage",
+   "artist": "DJ Moon (Ken Carson DJ)",
+   "start": "19:25",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Main Stage",
+   "artist": "Surprise Performance",
+   "start": "20:10",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Main Stage",
+   "artist": "Noua Unșpe",
+   "start": "20:40",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Main Stage",
+   "artist": "Sofaygo",
+   "start": "21:30",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Main Stage",
+   "artist": "Tyla",
+   "start": "23:05",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Main Stage",
+   "artist": "Don Toliver",
+   "start": "01:05",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Main Stage",
+   "artist": "Homixide Gang",
+   "start": "02:35",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Main Stage",
+   "artist": "Petre Ștefan",
+   "start": "03:35",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Main Stage",
+   "artist": "Surprise Performance",
+   "start": "04:15",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Main Stage",
+   "artist": "Ian",
+   "start": "04:35",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Essence Stage",
+   "artist": "DJ Undoo",
+   "start": "17:00",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Essence Stage",
+   "artist": "Supernova",
+   "start": "18:40",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Essence Stage",
+   "artist": "Tania",
+   "start": "20:20",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Essence Stage",
+   "artist": "Hvnds",
+   "start": "21:20",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Essence Stage",
+   "artist": "M.G.L.",
+   "start": "22:20",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Essence Stage",
+   "artist": "Adelin MM",
+   "start": "23:10",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Essence Stage",
+   "artist": "Ursaru & Madatorricelli",
+   "start": "23:55",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Essence Stage",
+   "artist": "Blanco",
+   "start": "00:35",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Essence Stage",
+   "artist": "Candyboii",
+   "start": "01:20",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Essence Stage",
+   "artist": "Azteca × Sârba & Ray",
+   "start": "02:10",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Essence Stage",
+   "artist": "Rava & Friends",
+   "start": "03:10",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Essence Stage",
+   "artist": "Albert Nbn",
+   "start": "04:10",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Nibiru Arena",
+   "artist": "Bergh C",
+   "start": "20:00",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Nibiru Arena",
+   "artist": "Lexi",
+   "start": "21:10",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Nibiru Arena",
+   "artist": "Andrew Dum",
+   "start": "22:20",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Nibiru Arena",
+   "artist": "Alb Who",
+   "start": "23:30",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Nibiru Arena",
+   "artist": "Hriso",
+   "start": "01:40",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Nibiru Arena",
+   "artist": "Daniel Lupas",
+   "start": "03:20",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": "Nibiru Arena",
+   "artist": "Tania Nova",
+   "start": "04:25",
+   "end": null,
+   "headliner": null,
+   "source": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli"
+  },
+  {
+   "day": "2026-07-08",
+   "stage": null,
+   "artist": "Roza",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://stirileprotv.ro/divers/beach-please-2026-programul-pe-zile-reguli-de-access-si-tot-ce-trebuie-sa-stii-despre-festival.html"
+  },
+  {
+   "day": "2026-07-08",
+   "stage": null,
+   "artist": "Ursaru",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://stirileprotv.ro/divers/beach-please-2026-programul-pe-zile-reguli-de-access-si-tot-ce-trebuie-sa-stii-despre-festival.html"
+  },
+  {
+   "day": "2026-07-08",
+   "stage": null,
+   "artist": "Madatorricelli",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://stirileprotv.ro/divers/beach-please-2026-programul-pe-zile-reguli-de-access-si-tot-ce-trebuie-sa-stii-despre-festival.html"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": null,
+   "artist": "DJ NASA",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://stirileprotv.ro/divers/beach-please-2026-programul-pe-zile-reguli-de-access-si-tot-ce-trebuie-sa-stii-despre-festival.html"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": null,
+   "artist": "Deyu",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://stirileprotv.ro/divers/beach-please-2026-programul-pe-zile-reguli-de-access-si-tot-ce-trebuie-sa-stii-despre-festival.html"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": null,
+   "artist": "DOC",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://stirileprotv.ro/divers/beach-please-2026-programul-pe-zile-reguli-de-access-si-tot-ce-trebuie-sa-stii-despre-festival.html"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": null,
+   "artist": "Ian",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://stirileprotv.ro/divers/beach-please-2026-programul-pe-zile-reguli-de-access-si-tot-ce-trebuie-sa-stii-despre-festival.html"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": null,
+   "artist": "Lucas",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://stirileprotv.ro/divers/beach-please-2026-programul-pe-zile-reguli-de-access-si-tot-ce-trebuie-sa-stii-despre-festival.html"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": null,
+   "artist": "Lucian Bărbulescu",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://stirileprotv.ro/divers/beach-please-2026-programul-pe-zile-reguli-de-access-si-tot-ce-trebuie-sa-stii-despre-festival.html"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": null,
+   "artist": "Maximilian",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://stirileprotv.ro/divers/beach-please-2026-programul-pe-zile-reguli-de-access-si-tot-ce-trebuie-sa-stii-despre-festival.html"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": null,
+   "artist": "Tomi Marfă",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://stirileprotv.ro/divers/beach-please-2026-programul-pe-zile-reguli-de-access-si-tot-ce-trebuie-sa-stii-despre-festival.html"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": null,
+   "artist": "Tony One",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://stirileprotv.ro/divers/beach-please-2026-programul-pe-zile-reguli-de-access-si-tot-ce-trebuie-sa-stii-despre-festival.html"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": null,
+   "artist": "Vlad Dobrescu",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://stirileprotv.ro/divers/beach-please-2026-programul-pe-zile-reguli-de-access-si-tot-ce-trebuie-sa-stii-despre-festival.html"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": null,
+   "artist": "Vlad Flueraru",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://stirileprotv.ro/divers/beach-please-2026-programul-pe-zile-reguli-de-access-si-tot-ce-trebuie-sa-stii-despre-festival.html"
+  },
+  {
+   "day": "2026-07-09",
+   "stage": null,
+   "artist": "NAmour",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://stirileprotv.ro/divers/beach-please-2026-programul-pe-zile-reguli-de-access-si-tot-ce-trebuie-sa-stii-despre-festival.html"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": null,
+   "artist": "Tyga",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://stirileprotv.ro/divers/beach-please-2026-programul-pe-zile-reguli-de-access-si-tot-ce-trebuie-sa-stii-despre-festival.html"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": null,
+   "artist": "Che",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://stirileprotv.ro/divers/beach-please-2026-programul-pe-zile-reguli-de-access-si-tot-ce-trebuie-sa-stii-despre-festival.html"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": null,
+   "artist": "Nine Vicious",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://stirileprotv.ro/divers/beach-please-2026-programul-pe-zile-reguli-de-access-si-tot-ce-trebuie-sa-stii-despre-festival.html"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": null,
+   "artist": "BIA",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://stirileprotv.ro/divers/beach-please-2026-programul-pe-zile-reguli-de-access-si-tot-ce-trebuie-sa-stii-despre-festival.html"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": null,
+   "artist": "BIA",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://www.romaniaexperience.com/?p=6873"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": null,
+   "artist": "Albert NBN",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://stirileprotv.ro/divers/beach-please-2026-programul-pe-zile-reguli-de-access-si-tot-ce-trebuie-sa-stii-despre-festival.html"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": null,
+   "artist": "Manuel Riva",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://stirileprotv.ro/divers/beach-please-2026-programul-pe-zile-reguli-de-access-si-tot-ce-trebuie-sa-stii-despre-festival.html"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": null,
+   "artist": "Rares",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://stirileprotv.ro/divers/beach-please-2026-programul-pe-zile-reguli-de-access-si-tot-ce-trebuie-sa-stii-despre-festival.html"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": null,
+   "artist": "Rares",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://www.romaniaexperience.com/?p=6873"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": null,
+   "artist": "Șatra B.E.N.Z.",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://stirileprotv.ro/divers/beach-please-2026-programul-pe-zile-reguli-de-access-si-tot-ce-trebuie-sa-stii-despre-festival.html"
+  },
+  {
+   "day": "2026-07-12",
+   "stage": null,
+   "artist": "Șatra B.E.N.Z.",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://www.romaniaexperience.com/?p=6873"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": null,
+   "artist": "Ian",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://www.romaniaexperience.com/?p=6873"
+  },
+  {
+   "day": "2026-07-10",
+   "stage": null,
+   "artist": "Mgk666",
+   "start": null,
+   "end": null,
+   "headliner": null,
+   "source": "https://www.romaniaexperience.com/?p=6873"
+  }
+ ],
+ "conflicts": [
+  "Stage label: euronews.ro calls the main stage 'Main Stage' (recorded verbatim); the official map name is 'Beach, Please! Stage'. Mapping is the caller's decision, not inferred here.",
+  "Day 0 (8 Jul): euronews says 'Main Stage: no concert announced' and Nibiru Arena has no program; ProTV lists Dulka, Iorga, Vanilla etc. for 8 Jul without stage. No contradiction, only less detail.",
+  "Spelling variants between sources (kept as euronews spells them): Gheboasa/Gheboasă, Sebasttian, Hriso vs Hrisq, Hvnds vs Hxg (euronews itself flags this internal list-vs-timetable mismatch), Deyu (ProTV) vs Devu (euronews timetable), Lucian Barbelescu vs Lucian Bărbulescu, Alb Who vs ALBWHO, DJ Na-No/Nano.",
+  "Artist-day disagreements: ProTV lists Tyga on 10 Jul, which is absent from euronews timetable and romaniaexperience (recorded with stage null). ProTV lists Arias, Mentol, Moonsound, DJ Andi, DJ Woody on 9 Jul (euronews puts them on Nibiru Arena, consistent). ProTV lists Roza on 8 Jul, euronews timetable puts Roza on 9 Jul Essence; romaniaexperience lists Ihateroza on 9 Jul.",
+  "romaniaexperience lists DJ Nano on 10 Jul and euronews timetable has DJ Na-No on 10 Jul (consistent); ProTV lists DJ Nano on 8 Jul and euronews has DJ Na-No on 8 Jul Essence (consistent). Wikipedia lists Sheck Wes among 2026 artists; no day/stage given, not present in euronews timetable, not added as a set.",
+  "romaniaexperience says its schedule is preliminary (day only, no times) and its map is from the previous edition; euronews timetable is the only source with stages and times.",
+  "euronews timetable lists only start times; durations/end times and gate hours are not stated anywhere. Surprise Performance slots are unnamed. 'Hip-Hop Takeovers' on Nibiru Arena 10 Jul 20:00 is a program item with no artists named.",
+  "ProTV puts on 9 Jul several artists that euronews timetable places on 11 Jul (DJ NASA, Doc, Lucas, Maximilian, Tomi Marfa, Tony One, Vlad Dobrescu, Vlad Flueraru, Lucian Barbulescu, N'Amour) and Che/Nine Vicious on 10 Jul (euronews and romaniaexperience: 11 Jul); ProTV Albert NBN 10 Jul, Manuel Riva 12 Jul, Rares/Satra Benz 12 Jul (not in euronews timetable) also unmatched. Those entries have stage null/time null and source = the listing page. romaniaexperience 11 Jul agrees with euronews."
+ ],
+ "edition2027": [
+  {
+   "artist": "(no artists announced) '+ many more to be announced'; edition dated 7-11 July 2027",
+   "source": "https://beach-please.ro/"
+  }
+ ],
+ "sourcesTried": [
+  {
+   "url": "https://beach-please.ro/",
+   "result": "Already switched to 2027 edition (7-11 July 2027), no artists named, no 2026 program, no lineup/program links"
+  },
+  {
+   "url": "https://beach-please.ro/guide",
+   "result": "2027 edition guide, no gate hours, no program"
+  },
+  {
+   "url": "https://stirileprotv.ro/divers/beach-please-2026-programul-pe-zile-reguli-de-access-si-tot-ce-trebuie-sa-stii-despre-festival.html",
+   "result": "Artists per day, no stages, no times, no gate hours"
+  },
+  {
+   "url": "https://www.euronews.ro/articole/beach-please-2026-bilete-line-up-program-pe-zile-check-in-reguli",
+   "result": "FULL timetable per day per stage (Main Stage, Essence Stage, Nibiru Arena) with start times only; no gate hours, no end times; Main Stage/Nibiru Arena noted empty on 8 Jul"
+  },
+  {
+   "url": "https://www.romaniaexperience.com/?p=6873",
+   "result": "Artists per day, partial ('+ many more'), no stages/times/gates; says preliminary"
+  },
+  {
+   "url": "https://www.setlist.fm/festivals/beach-please-53d64b15.html",
+   "result": "2026 listing (8-12 Jul) only, no line-up/times"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Beach,_Please!_Festival",
+   "result": "2026 headliner table (Playboi Carti, Future, Tyla, Don Toliver, Quavo, Yeat, Che, Sofaygo, Nemzzz, Homixide Gang, Sheck Wes, Jeleel, Rich Amiri, Ski Mask, Apollored1, Prettifun, Xaviersobased); no stages/times"
+  },
+  {
+   "url": "https://www.frontstagefestivals.com/festival/beach-please-festival-2026",
+   "result": "DNS failure (ENOTFOUND)"
+  },
+  {
+   "url": "web search: Beach Please 2026 program pe zile ore scene porti deschidere",
+   "result": "No gate hours found; confirmed 3 stages by press"
+  },
+  {
+   "url": "https://www.stiripesurse.ro/video-beach-please-2026-program-artisti-reguli-de-acces-nibiru_3902045",
+   "result": "Dates and headliners only, no times"
+  },
+  {
+   "url": "https://zilesinopti.ro/2026/07/07/start-beach-please-2026/",
+   "result": "3 stages named, bus/shuttle times only, no gate hours"
+  }
+ ]
+}

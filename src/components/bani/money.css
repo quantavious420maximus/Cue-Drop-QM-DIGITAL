@@ -1,0 +1,41 @@
+/* The money pages: Venituri, Parteneri, Raport. Numbers first, then the tables, then the words. Printable. */
+.money { display: grid; gap: 1.25rem; }
+.money-head-tags { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+.money-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 27rem), 1fr)); align-items: start; }
+.money-card { display: grid; gap: 0.75rem; padding: 1.1rem 1.15rem 1.15rem; break-inside: avoid; }
+.money-exports { display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; font-size: 0.8125rem; color: var(--ds-ink-3); }
+.money-bars { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); align-items: end; gap: 0.3rem; height: 10rem; }
+.money-bar { display: flex; flex-direction: column; justify-content: flex-end; height: 100%; gap: 1px; min-width: 0; }
+.money-bar-a, .money-bar-b { min-height: 1px; }
+.money-bar-a { background: var(--ds-brand); border-radius: var(--ds-r-xs) var(--ds-r-xs) 0 0; }
+.money-bar-b { background: color-mix(in srgb, var(--ds-brand) 45%, var(--ds-surface)); }
+.money-bar-labels { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 0.3rem; font-size: 0.6875rem; color: var(--ds-ink-3); text-align: center; font-variant-numeric: tabular-nums; }
+.money-legend { display: flex; gap: 1rem; font-size: 0.75rem; color: var(--ds-ink-3); }
+.money-dot { display: inline-block; width: 0.55rem; height: 0.55rem; border-radius: var(--ds-r-pill); margin-right: 0.35rem; }
+.money-dot[data-k='a'] { background: var(--ds-brand); }
+.money-dot[data-k='b'] { background: color-mix(in srgb, var(--ds-brand) 45%, var(--ds-surface)); }
+.money-advice { display: grid; gap: 0.6rem; }
+.money-advice[data-done='true'] { opacity: 0.65; }
+.money-figures { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: 0.4rem 1rem; margin: 0; }
+.money-figures dt { font-size: 0.75rem; color: var(--ds-ink-3); }
+.money-figures dd { margin: 0; font-size: 1rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.money-delta[data-up='true'] { color: var(--ds-ok-ink); }
+.money-delta[data-up='false'] { color: var(--ds-scarlet-ink); }
+.money-summary { display: grid; gap: 0.6rem; padding: 1.1rem 1.25rem; font-size: 0.9375rem; line-height: 1.375rem; color: var(--ds-ink-2); }
+.money-summary > p { max-width: 68ch; }
+.money-summary > p:first-child { color: var(--ds-ink); }
+.money-summary[data-source='claude'] { border-color: color-mix(in srgb, var(--ds-brand) 40%, transparent); }
+.money-note { padding: 0.5rem 0.8rem; border-radius: var(--ds-r-ctl); background: var(--ds-brand-tint); color: var(--ds-brand-ink); font-size: 0.8125rem; }
+.money-lessons { display: grid; gap: 0.35rem; padding-left: 1.1rem; list-style: disc; font-size: 0.9375rem; }
+.money-foot { font-size: 0.8125rem; color: var(--ds-ink-3); }
+
+@media print {
+  @page { size: A4; margin: 14mm; }
+  nav, [data-hide-in-pane], .no-print, [data-testid='live-dot'] { display: none !important; }
+  body { background: var(--ds-surface); }
+  .money { gap: 0.8rem; }
+  .money-card, .money-summary { box-shadow: none; }
+  .money-summary { padding: 0; border: 0; }
+  .money-bars { height: 7rem; }
+  .ds-card { break-inside: avoid; }
+}

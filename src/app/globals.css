@@ -1,0 +1,104 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+@import "../styles/ds.css";
+@import "../styles/crossing.css";
+
+/*
+ * One look for the whole app: the design system of tokens.css. <body data-ui="apple"> (layout.tsx) turns on the mapping of the
+ * older variable names (--bg, --fg, --accent ...) to the tokens, so a component written against either set is drawn the same.
+ */
+@font-face { font-family: "Anton"; font-style: normal; font-weight: 400; font-display: swap; src: url(../../public/studio/creatie/fonts/anton-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Anton"; font-style: normal; font-weight: 400; font-display: swap; src: url(../../public/studio/creatie/fonts/anton-latin-ext.woff2) format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+.cue-poster, .bp-shop {
+  --fs-poster: 'Anton';
+  --font-bp-display: 'Anton';
+}
+
+@theme inline {
+  --font-sans: var(--ds-font-ui);
+  --font-heading: var(--ds-font-display);
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  /* what is fixed at the bottom of the screen: the demo banner and, on a phone inside the console, the tab bar on top of it */
+  --ds-chrome-bottom: var(--ds-banner-h);
+  padding-bottom: var(--ds-chrome-bottom);
+}
+
+/* on a phone the console's tab bar sits on top of the banner */
+@media (max-width: 767.98px) {
+  body:has(.ds-tabbar) {
+    --ds-chrome-bottom: calc(var(--ds-banner-h) + var(--ds-tabbar-h));
+  }
+  html[data-control-room] body:has(.control-room[data-full='true']) {
+    --ds-chrome-bottom: var(--ds-banner-h);
+  }
+}
+
+/* Inside a pane of the director's wall (see src/lib/pane.ts): layout only, the wall shows the header and the demo banner once. */
+html[data-pane] [data-hide-in-pane] {
+  display: none !important;
+}
+
+html[data-pane] body {
+  padding-bottom: 0;
+}
+
+/* The wall pulses a pane once when the step that changes it has landed. */
+@keyframes wall-pulse {
+  0% { box-shadow: inset 0 0 0 4px var(--accent), inset 0 0 40px 8px var(--accent); opacity: 1; }
+  100% { box-shadow: inset 0 0 0 0 transparent, inset 0 0 0 0 transparent; opacity: 0; }
+}
+
+.wall-pulse {
+  animation: wall-pulse 1.4s ease-out 1 forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wall-pulse { animation: none; opacity: 0; }
+}
+
+/* A work point of the ground map pulses while a live event is about it. */
+@keyframes point-pulse {
+  0% { opacity: 1; filter: drop-shadow(0 0 0 var(--accent)); }
+  50% { opacity: 0.55; filter: drop-shadow(0 0 1.6px var(--accent)); }
+  100% { opacity: 1; filter: drop-shadow(0 0 0 var(--accent)); }
+}
+
+.point-pulse {
+  animation: point-pulse 0.9s ease-in-out 3;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .point-pulse { animation: none; filter: drop-shadow(0 0 1.2px var(--accent)); }
+}
+
+/* Studio: the mock-up clips are abstract motion drawn in SVG; nothing here is a photo or a video. */
+@keyframes studio-pulse {
+  0%, 100% { transform: scale(0.8); opacity: 0.65; }
+  50% { transform: scale(1.12); opacity: 1; }
+}
+@keyframes studio-drift {
+  from { transform: translateX(-10px); }
+  to { transform: translateX(10px); }
+}
+@keyframes studio-spin {
+  to { transform: rotate(360deg); }
+}
+.studio-anim {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.studio-pulse { animation: studio-pulse 2.4s ease-in-out infinite; }
+.studio-drift { animation: studio-drift 3s ease-in-out infinite alternate; }
+.studio-spin { animation: studio-spin 14s linear infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .studio-pulse, .studio-drift, .studio-spin { animation: none; }
+}

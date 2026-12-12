@@ -1,0 +1,354 @@
+/*
+ * The landing page (/despre). Every colour, radius, shadow, duration and curve is a token of src/styles/tokens.css:
+ * the page takes whatever look the app has. Motion is scroll-driven CSS only (no script), and only where the browser
+ * supports it and the visitor has not asked for less motion.
+ */
+
+/* the page draws its own bar: the site header of the other public pages steps aside here */
+body:has(.dsp) .ds-sitehead { display: none; }
+html:has(.dsp) { scroll-padding-top: 5rem; }
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.dsp) { scroll-behavior: smooth; }
+}
+
+.dsp {
+  --dsp-gutter: clamp(1rem, 4vw, 2.5rem);
+  --dsp-poster: 'Anton', var(--ds-font-display);
+  flex: 1;
+  width: 100%;
+  color: var(--ds-ink);
+  background:
+    radial-gradient(60rem 34rem at 78% -6rem, color-mix(in srgb, var(--ds-brand) 16%, transparent), transparent 70%),
+    radial-gradient(40rem 26rem at 0% 18rem, color-mix(in srgb, var(--ds-brand) 6%, transparent), transparent 70%),
+    var(--ds-canvas);
+  overflow-x: clip;
+}
+
+.dsp-wrap { width: 100%; max-width: 76rem; margin-inline: auto; padding-inline: var(--dsp-gutter); }
+
+.dsp-skip {
+  position: fixed; top: 0.5rem; left: 0.5rem; z-index: var(--ds-z-banner);
+  padding: 0.7rem 1rem; border-radius: var(--ds-r-ctl); background: var(--ds-raised); color: var(--ds-ink);
+  transform: translateY(-200%);
+}
+.dsp-skip:focus-visible { transform: none; }
+
+/* the scroll progress: one thin line that fills as the page is read */
+.dsp-progress {
+  position: fixed; inset: 0 0 auto 0; height: 3px; z-index: var(--ds-z-popover);
+  background: var(--ds-brand); transform-origin: 0 50%; transform: scaleX(0);
+}
+@keyframes dsp-fill { to { transform: scaleX(1); } }
+@supports (animation-timeline: scroll()) {
+  .dsp-progress { animation: dsp-fill linear both; animation-timeline: scroll(root); }
+}
+
+/* ------------------------------------------------------------------ the bar */
+.dsp-bar {
+  position: sticky; top: 0; z-index: var(--ds-z-bar);
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center; gap: 0.5rem 1rem;
+  padding: 0.6rem var(--dsp-gutter);
+  background: var(--ds-mat-chrome); -webkit-backdrop-filter: var(--ds-mat-blur); backdrop-filter: var(--ds-mat-blur);
+  border-bottom: 1px solid var(--ds-line);
+}
+.dsp-brand { display: inline-flex; align-items: center; gap: 0.55rem; font-weight: 650; font-size: 1.0625rem; letter-spacing: -0.02em; color: var(--ds-ink); text-decoration: none; }
+.dsp-brand-mark {
+  width: 1.15rem; height: 1.15rem; border-radius: var(--ds-r-pill); flex: none;
+  background: var(--ds-brand); box-shadow: 0 0 0 4px color-mix(in srgb, var(--ds-brand) 22%, transparent);
+}
+.dsp-nav { display: flex; gap: 0.1rem; justify-content: center; min-width: 0; }
+.dsp-nav a {
+  display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.45rem 0.6rem; border-radius: var(--ds-r-ctl); white-space: nowrap;
+  font-size: 0.8125rem; font-weight: 500; color: var(--ds-ink-2); text-decoration: none;
+  transition: color var(--ds-dur-fast) var(--ds-ease-standard), background-color var(--ds-dur-fast) var(--ds-ease-standard);
+}
+/* the numbers say it out loud: the page is read in this order */
+.dsp-nav a span { font-family: var(--ds-font-mono); font-size: 0.6875rem; color: var(--ds-brand-ink); }
+.dsp-nav a:hover { color: var(--ds-ink); background: var(--ds-hover); }
+
+@media (max-width: 1279.98px) {
+  .dsp-bar { grid-template-columns: minmax(0, 1fr) auto auto; }
+  .dsp-nav {
+    grid-column: 1 / -1; grid-row: 2; justify-content: flex-start; overflow-x: auto; scrollbar-width: none;
+    margin-inline: calc(var(--dsp-gutter) * -1); padding-inline: var(--dsp-gutter);
+  }
+  .dsp-nav::-webkit-scrollbar { display: none; }
+  .dsp-nav a { min-height: var(--ds-touch); }
+  html:has(.dsp) { scroll-padding-top: 8rem; }
+}
+@media (max-width: 479.98px) {
+  .dsp-bar-cta { display: none; }
+}
+
+/* ------------------------------------------------------------------ type */
+.dsp h1, .dsp h2 { font-weight: 650; letter-spacing: -0.028em; text-wrap: balance; }
+.dsp h1 { font-size: clamp(2.1rem, 2.4vw + 1.2rem, 3.6rem); line-height: 1.06; }
+.dsp h2 { font-size: clamp(1.75rem, 2.2vw + 1rem, 3rem); line-height: 1.08; max-width: 22ch; }
+.dsp h3 { font-size: 1.0625rem; line-height: 1.375rem; font-weight: 600; letter-spacing: -0.012em; }
+.dsp-name { color: var(--ds-brand); }
+
+.dsp-eyebrow, .dsp-kicker {
+  font-family: var(--ds-font-mono); font-size: 0.75rem; line-height: 1rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ds-brand-ink);
+}
+.dsp-kicker { display: flex; align-items: center; gap: 0.75rem; }
+.dsp-kicker-nr { padding: 0.2rem 0.45rem; border-radius: var(--ds-r-xs); background: var(--ds-brand-tint); color: var(--ds-brand-ink); }
+.dsp-lead { max-width: 46rem; font-size: clamp(1rem, 0.5vw + 0.9rem, 1.1875rem); line-height: 1.55; color: var(--ds-ink-2); text-wrap: pretty; }
+.dsp-note { font-size: 0.8125rem; line-height: 1.25rem; color: var(--ds-ink-3); }
+
+/* the big numbers have one shape from one end of the page to the other */
+.dsp-big {
+  font-family: var(--dsp-poster); font-weight: 400; font-variant-numeric: tabular-nums;
+  font-size: clamp(3.25rem, 6vw + 1rem, 6rem); line-height: 0.95; letter-spacing: 0.01em; color: var(--ds-ink);
+}
+
+/* ------------------------------------------------------------------ sections */
+.dsp-section { padding-block: clamp(4rem, 11vh, 7rem); border-top: 1px solid var(--ds-line); }
+.dsp-section > .dsp-wrap { display: grid; gap: clamp(1.75rem, 4vh, 2.75rem); }
+.dsp-head { display: grid; gap: 1rem; }
+
+/* ------------------------------------------------------------------ the app, shown: a window that names the screen */
+.dsp-screen {
+  margin: 0; overflow: hidden; border-radius: var(--ds-r-card); border: 1px solid var(--ds-card-border);
+  background: var(--ds-screen); box-shadow: var(--ds-shadow-3);
+}
+.dsp-screen-bar { display: flex; align-items: center; gap: 0.75rem; padding: 0.55rem 0.85rem; background: var(--ds-surface); border-bottom: 1px solid var(--ds-card-border); }
+.dsp-screen-dots { display: inline-flex; gap: 0.35rem; }
+.dsp-screen-dots i { width: 0.55rem; height: 0.55rem; border-radius: var(--ds-r-pill); background: var(--ds-raised); border: 1px solid var(--ds-line-strong); }
+.dsp-screen-where { font-family: var(--ds-font-mono); font-size: 0.75rem; line-height: 1rem; color: var(--ds-ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dsp-screen img { display: block; width: 100%; height: auto; }
+
+.dsp-shown { display: grid; gap: 1.1rem; }
+
+/* what the capture shows: numbered, in plain lines, right under it */
+.dsp-points { display: grid; gap: 0.75rem; }
+.dsp-points-title { font-size: 0.75rem; line-height: 1rem; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; color: var(--ds-ink-3); }
+.dsp-points ol { display: grid; gap: 0.6rem 1.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); list-style: none; margin: 0; padding: 0; }
+.dsp-points li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.65rem; align-items: start; font-size: 0.9375rem; line-height: 1.45rem; color: var(--ds-ink-2); }
+.dsp-points li span {
+  display: grid; place-items: center; width: 1.45rem; height: 1.45rem; border-radius: var(--ds-r-pill);
+  background: var(--ds-brand-tint-2); color: var(--ds-brand-ink); font-size: 0.75rem; font-weight: 700; font-variant-numeric: tabular-nums;
+}
+.dsp-points-text { max-width: 44rem; font-size: 0.9375rem; line-height: 1.5rem; color: var(--ds-ink-2); }
+
+/* several screens of one module, one at a time: radio buttons, so the keyboard moves between them with the arrow keys */
+.dsp-switch { position: relative; display: grid; gap: 1.1rem; }
+.dsp-switch-input { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.dsp-switch-tabs { display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0.3rem; border-radius: var(--ds-r-card); background: var(--ds-sunken); border: 1px solid var(--ds-line); justify-self: start; max-width: 100%; }
+.dsp-switch-tabs label {
+  display: inline-flex; align-items: center; min-height: var(--ds-touch); padding: 0.45rem 0.95rem; border-radius: var(--ds-r-ctl); cursor: pointer;
+  font-size: 0.875rem; line-height: 1.25rem; font-weight: 600; color: var(--ds-ink-2); border: 1px solid transparent;
+  transition: color var(--ds-dur-fast) var(--ds-ease-standard), background-color var(--ds-dur-fast) var(--ds-ease-standard);
+}
+.dsp-switch-tabs label:hover { color: var(--ds-ink); background: var(--ds-hover); }
+.dsp-switch-panel { display: none; gap: 1.1rem; }
+.dsp-switch-input[data-i='0']:checked ~ .dsp-switch-panel[data-i='0'],
+.dsp-switch-input[data-i='1']:checked ~ .dsp-switch-panel[data-i='1'],
+.dsp-switch-input[data-i='2']:checked ~ .dsp-switch-panel[data-i='2'],
+.dsp-switch-input[data-i='3']:checked ~ .dsp-switch-panel[data-i='3'] { display: grid; }
+.dsp-switch-input[data-i='0']:checked ~ .dsp-switch-tabs label[data-i='0'],
+.dsp-switch-input[data-i='1']:checked ~ .dsp-switch-tabs label[data-i='1'],
+.dsp-switch-input[data-i='2']:checked ~ .dsp-switch-tabs label[data-i='2'],
+.dsp-switch-input[data-i='3']:checked ~ .dsp-switch-tabs label[data-i='3'] { background: var(--ds-brand-tint-2); color: var(--ds-brand-ink); border-color: color-mix(in srgb, var(--ds-brand) 55%, transparent); }
+.dsp-switch-input[data-i='0']:focus-visible ~ .dsp-switch-tabs label[data-i='0'],
+.dsp-switch-input[data-i='1']:focus-visible ~ .dsp-switch-tabs label[data-i='1'],
+.dsp-switch-input[data-i='2']:focus-visible ~ .dsp-switch-tabs label[data-i='2'],
+.dsp-switch-input[data-i='3']:focus-visible ~ .dsp-switch-tabs label[data-i='3'] { box-shadow: var(--ds-ring); }
+
+/* a phone: the fan's side of the app */
+.dsp-phone { margin: 0; overflow: hidden; border-radius: 1.6rem; border: 4px solid var(--ds-raised); background: var(--ds-screen); box-shadow: var(--ds-shadow-3); }
+.dsp-phone img { display: block; width: 100%; height: auto; }
+
+/* ------------------------------------------------------------------ hero */
+.dsp-hero { padding-block: clamp(2.5rem, 7vh, 5rem) clamp(3rem, 8vh, 6rem); }
+.dsp-hero-grid { display: grid; gap: clamp(2rem, 5vw, 3.5rem); align-items: center; }
+.dsp-hero-text { display: grid; gap: 1.25rem; justify-items: start; }
+.dsp-hero-lead { max-width: 36rem; font-size: clamp(1.0625rem, 0.6vw + 0.95rem, 1.3125rem); line-height: 1.5; color: var(--ds-ink); text-wrap: pretty; }
+.dsp-hero-result { max-width: 34rem; font-size: 1rem; line-height: 1.55; color: var(--ds-ink-3); padding-left: 0.9rem; border-left: 2px solid var(--ds-brand); }
+.dsp-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.5rem; }
+.dsp-hero-visual { position: relative; display: grid; gap: 0.75rem; }
+/* the organiser's screen and the fan's phone, together: the two ends of the same product */
+.dsp-hero-phone { position: absolute; left: -1.25rem; bottom: 1.5rem; width: clamp(6.5rem, 14vw, 11rem); border-radius: 1.2rem; border-width: 3px; }
+.dsp-hero-visual .dsp-note { padding-left: clamp(6.5rem, 14vw, 11rem); }
+@media (max-width: 639.98px) {
+  .dsp-hero-phone { left: auto; right: 0.5rem; bottom: 2.5rem; }
+  .dsp-hero-visual .dsp-note { padding-left: 0; padding-right: 7rem; }
+}
+@media (min-width: 1024px) {
+  .dsp-hero { min-height: calc(100svh - 3.25rem); display: grid; align-items: center; }
+  .dsp-hero-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+  /* the capture runs past the column, toward the edge of the screen: the app is bigger than the page about it */
+  .dsp-hero-visual { margin-right: calc(var(--dsp-gutter) * -1 - 4vw); }
+}
+
+/* ------------------------------------------------------------------ 1. who built it */
+.dsp-who { display: grid; gap: 1px; background: var(--ds-line); border: 1px solid var(--ds-card-border); border-radius: var(--ds-r-card); overflow: hidden; }
+.dsp-who-card { display: grid; gap: 0.6rem; align-content: start; padding: clamp(1.25rem, 2.5vw, 2rem); background: var(--ds-surface); }
+.dsp-who-card h3 { color: var(--ds-brand-ink); }
+.dsp-who-card p:last-child { font-size: 0.9375rem; line-height: 1.5rem; color: var(--ds-ink-2); }
+.dsp-sum { font-size: clamp(1.125rem, 1vw + 0.9rem, 1.5rem); line-height: 1.35; font-weight: 600; letter-spacing: -0.015em; max-width: 40rem; }
+@media (min-width: 860px) {
+  .dsp-who { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* ------------------------------------------------------------------ 2. the layer and the five challenges */
+.dsp-layer { display: grid; gap: 0.45rem; }
+.dsp-layer-label { font-size: 0.75rem; line-height: 1rem; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; color: var(--ds-ink-3); margin-bottom: 0.3rem; }
+.dsp-layer-top, .dsp-layer-base { display: grid; gap: 0.6rem 1.5rem; align-items: center; padding: 1rem 1.25rem; border-radius: var(--ds-r-card); }
+.dsp-layer-top { background: var(--ds-brand-tint); border: 1px solid color-mix(in srgb, var(--ds-brand) 55%, transparent); }
+.dsp-layer-top strong { color: var(--ds-brand-ink); font-size: 1.0625rem; }
+.dsp-layer-top ul { display: flex; flex-wrap: wrap; gap: 0.4rem; list-style: none; margin: 0; padding: 0; }
+.dsp-layer-top li { padding: 0.35rem 0.7rem; border-radius: var(--ds-r-pill); background: var(--ds-canvas); border: 1px solid var(--ds-card-border); font-size: 0.8125rem; line-height: 1.125rem; color: var(--ds-ink); }
+.dsp-layer-base { background: var(--ds-sunken); border: 1px dashed var(--ds-line-strong); color: var(--ds-ink-2); }
+.dsp-layer-base span { font-size: 0.875rem; color: var(--ds-ink-3); }
+@media (min-width: 860px) {
+  .dsp-layer-top, .dsp-layer-base { grid-template-columns: 14rem minmax(0, 1fr); }
+}
+
+.dsp-challenges { display: grid; gap: 0.75rem; list-style: none; padding: 0; margin: 0; }
+.dsp-challenge {
+  position: relative; display: grid; gap: 0.6rem; align-content: start; grid-template-rows: auto auto 1fr auto;
+  padding: 1.15rem; border-radius: var(--ds-r-card); border: 1px solid var(--ds-card-border); background: var(--ds-sheen), var(--ds-surface);
+}
+.dsp-challenge-nr { font-family: var(--dsp-poster); font-size: 2.5rem; line-height: 1; color: var(--ds-brand); }
+.dsp-challenge-goal { font-size: 0.875rem; line-height: 1.375rem; color: var(--ds-ink-3); }
+.dsp-challenge-mod {
+  display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; min-height: var(--ds-touch);
+  margin: 0.4rem -0.4rem -0.4rem; padding: 0.55rem 0.7rem; border-radius: var(--ds-r-ctl);
+  background: var(--ds-brand-tint); color: var(--ds-brand-ink); font-size: 0.875rem; line-height: 1.25rem; font-weight: 600; text-decoration: none;
+  transition: background-color var(--ds-dur-fast) var(--ds-ease-standard);
+}
+.dsp-challenge-mod:hover { background: var(--ds-brand-tint-2); }
+.dsp-challenge-mod svg { width: 1rem; height: 1rem; flex: none; }
+@media (min-width: 640px) { .dsp-challenges { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .dsp-challenges { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+
+/* ------------------------------------------------------------------ 3. Event Control */
+.dsp-statblock { display: grid; gap: 1.25rem; }
+.dsp-statblock-title { font-size: 0.75rem; line-height: 1rem; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; color: var(--ds-ink-3); }
+.dsp-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 0; margin: 0; }
+.dsp-stats > div { display: grid; gap: 0.5rem; padding-inline: clamp(0.75rem, 2vw, 1.75rem); border-left: 1px solid var(--ds-line-strong); }
+.dsp-stats dd { margin: 0; }
+.dsp-stats dt { font-size: 0.9375rem; line-height: 1.3125rem; color: var(--ds-ink-2); }
+@media (min-width: 860px) { .dsp-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* ------------------------------------------------------------------ 4. for the artist */
+.dsp-steps { display: grid; gap: 1rem; list-style: none; margin: 0; padding: 0; }
+.dsp-step { position: relative; display: grid; gap: 0.5rem; align-content: start; padding: 1.25rem; border-radius: var(--ds-r-card); border: 1px solid var(--ds-card-border); background: var(--ds-sheen), var(--ds-surface); }
+.dsp-step-art { display: grid; place-items: center; width: 3.5rem; height: 3.5rem; border-radius: var(--ds-r-pill); background: var(--ds-brand-tint); color: var(--ds-brand-ink); }
+.dsp-step-nr { position: absolute; top: 0.9rem; right: 1.1rem; font-family: var(--dsp-poster); font-size: 2.75rem; line-height: 1; color: color-mix(in srgb, var(--ds-ink-3) 38%, transparent); }
+.dsp-step p { font-size: 0.9375rem; line-height: 1.5rem; color: var(--ds-ink-2); }
+.dsp-icon { width: 1.6rem; height: 1.6rem; }
+@media (min-width: 860px) {
+  .dsp-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  /* the three steps happen in this order: a line carries the eye from one to the next */
+  .dsp-step:not(:last-child)::after { content: ''; position: absolute; top: 3rem; right: -1rem; width: 1rem; border-top: 2px solid var(--ds-brand); }
+}
+
+/* ------------------------------------------------------------------ 5. the studio */
+.dsp-studio { display: grid; gap: 1.5rem 3rem; align-items: start; padding: clamp(1.25rem, 2.5vw, 2rem); border-radius: var(--ds-r-card); border: 1px solid var(--ds-card-border); background: var(--ds-sheen), var(--ds-surface); }
+.dsp-studio-count, .dsp-studio-why { display: grid; gap: 0.6rem; align-content: start; }
+.dsp-big-label { font-size: 1.0625rem; line-height: 1.375rem; font-weight: 600; color: var(--ds-brand-ink); }
+.dsp-kinds { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; list-style: none; margin: 0.4rem 0 0; padding: 0.75rem 0 0; border-top: 1px solid var(--ds-line); font-size: 0.9375rem; color: var(--ds-ink-2); }
+.dsp-kinds b { color: var(--ds-ink); font-variant-numeric: tabular-nums; }
+.dsp-studio-why p { font-size: 1rem; line-height: 1.6rem; color: var(--ds-ink-2); max-width: 34rem; }
+@media (min-width: 860px) { .dsp-studio { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
+.dsp-gpus { display: grid; gap: 0.75rem; }
+.dsp-gpus ul, .dsp-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; margin: 0; padding: 0; }
+.dsp-gpus li, .dsp-chips li {
+  padding: 0.4rem 0.75rem; border-radius: var(--ds-r-pill); border: 1px solid var(--ds-card-border); background: var(--ds-raised);
+  font-size: 0.8125rem; line-height: 1.125rem; color: var(--ds-ink);
+}
+.dsp-gpus li { font-family: var(--ds-font-mono); font-size: 0.75rem; }
+
+/* ------------------------------------------------------------------ 6. the tree */
+.dsp-treeblock { display: grid; gap: 1rem; }
+.dsp-tree { display: grid; gap: 0.4rem; align-items: start; }
+@media (min-width: 1024px) { .dsp-tree { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.4rem 1rem; } }
+.dsp-branch { border: 1px solid var(--ds-card-border); border-radius: var(--ds-r-ctl); background: var(--ds-surface); }
+.dsp-branch[open] { border-color: color-mix(in srgb, var(--ds-brand) 55%, var(--ds-card-border)); }
+.dsp-tree summary { list-style: none; cursor: pointer; }
+.dsp-tree summary::-webkit-details-marker { display: none; }
+.dsp-branch > summary {
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center; gap: 0.25rem 0.85rem;
+  min-height: 3.25rem; padding: 0.6rem 0.9rem;
+}
+.dsp-branch > summary::after, .dsp-twig > summary::after {
+  content: ''; width: 0.5rem; height: 0.5rem; margin-left: 0.5rem; border-right: 2px solid var(--ds-ink-3); border-bottom: 2px solid var(--ds-ink-3);
+  transform: rotate(-45deg); transition: transform var(--ds-dur-move) var(--ds-ease-smooth);
+}
+.dsp-branch[open] > summary::after, .dsp-twig[open] > summary::after { transform: rotate(45deg); }
+.dsp-branch-nr { font-family: var(--ds-font-mono); font-size: 0.75rem; color: var(--ds-brand-ink); }
+.dsp-branch-name { font-weight: 600; font-size: 0.9375rem; line-height: 1.3125rem; }
+.dsp-branch-meta { font-size: 0.75rem; line-height: 1rem; color: var(--ds-ink-3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.dsp-branch-head { padding: 0 0.9rem 0.6rem 2.6rem; font-size: 0.8125rem; color: var(--ds-ink-3); }
+/* the departments hang from the division on one line, like the branches of a family tree */
+.dsp-twigs { display: grid; gap: 0.3rem; margin: 0 0.9rem 0.9rem 1.45rem; padding-left: 1.15rem; border-left: 1px solid var(--ds-line-strong); }
+.dsp-twig { position: relative; border-radius: var(--ds-r-ctl); background: var(--ds-sunken); }
+.dsp-twig::before { content: ''; position: absolute; left: -1.15rem; top: 1.35rem; width: 1.15rem; border-top: 1px solid var(--ds-line-strong); }
+.dsp-twig > summary { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0.1rem 0.5rem; min-height: 2.75rem; padding: 0.5rem 0.75rem; }
+.dsp-twig-name { font-size: 0.875rem; line-height: 1.25rem; font-weight: 600; }
+.dsp-twig-head { grid-column: 1; font-size: 0.75rem; line-height: 1rem; color: var(--ds-ink-3); }
+.dsp-twig > summary::after { grid-row: 1 / span 2; grid-column: 2; }
+.dsp-leaves { display: grid; gap: 0.5rem; list-style: none; margin: 0; padding: 0.25rem 0.75rem 0.75rem; }
+.dsp-leaves li { display: grid; gap: 0.15rem; padding: 0.6rem 0.75rem; border-radius: var(--ds-r-xs); background: var(--ds-surface); border-left: 2px solid var(--ds-brand); font-size: 0.8125rem; line-height: 1.125rem; color: var(--ds-ink-2); }
+.dsp-leaves strong { font-size: 0.875rem; color: var(--ds-ink); }
+.dsp-leaves em { font-style: normal; color: var(--ds-ink-3); }
+@media (max-width: 639.98px) {
+  .dsp-branch > summary { grid-template-columns: auto minmax(0, 1fr) auto; }
+  .dsp-branch-meta { grid-column: 2; grid-row: 2; white-space: normal; }
+  .dsp-branch > summary::after { grid-row: 1 / span 2; grid-column: 3; }
+}
+
+/* ------------------------------------------------------------------ 7. Front Row */
+.dsp-loop { display: grid; gap: 0.75rem; list-style: none; margin: 0; padding: 0; }
+.dsp-loop li { position: relative; display: grid; gap: 0.35rem; align-content: start; padding: 1.1rem; border-radius: var(--ds-r-card); border: 1px solid var(--ds-card-border); background: var(--ds-sheen), var(--ds-surface); }
+.dsp-loop .dsp-icon { color: var(--ds-brand); }
+.dsp-loop p { font-size: 0.875rem; line-height: 1.375rem; color: var(--ds-ink-3); }
+@media (min-width: 640px) { .dsp-loop { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) {
+  .dsp-loop { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  /* missions lead to points, points to the leaderboard, the leaderboard to prizes */
+  .dsp-loop li:not(:last-child)::after { content: ''; position: absolute; top: 1.85rem; right: -0.75rem; width: 0.75rem; border-top: 2px solid var(--ds-brand); }
+}
+
+/* three phones, in the order a fan goes through them */
+.dsp-phones { display: grid; gap: 2rem 1.5rem; justify-items: center; padding: clamp(1.25rem, 3vw, 2.5rem); border-radius: var(--ds-r-card); background: var(--ds-sunken); border: 1px solid var(--ds-line); }
+.dsp-phonecard { display: grid; gap: 1rem; margin: 0; width: 100%; max-width: 17rem; }
+.dsp-phonecard figcaption { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.1rem 0.65rem; align-items: center; }
+.dsp-phonecard strong { font-size: 1.0625rem; line-height: 1.375rem; }
+.dsp-phonecard figcaption span:last-child { grid-column: 2; font-size: 0.875rem; line-height: 1.375rem; color: var(--ds-ink-3); }
+.dsp-phone-nr { display: grid; place-items: center; width: 1.45rem; height: 1.45rem; border-radius: var(--ds-r-pill); background: var(--ds-brand-tint-2); color: var(--ds-brand-ink); font-size: 0.75rem; font-weight: 700; }
+@media (min-width: 860px) { .dsp-phones { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+.dsp-examples { display: grid; gap: 1.5rem; padding: 1.25rem; border-radius: var(--ds-r-card); background: var(--ds-surface); border: 1px solid var(--ds-card-border); }
+.dsp-examples > div { display: grid; gap: 0.75rem; align-content: start; }
+.dsp-examples h3 { font-size: 0.75rem; line-height: 1rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ds-ink-3); }
+.dsp-examples ul:not(.dsp-chips) { display: grid; gap: 0.5rem; list-style: none; margin: 0; padding: 0; font-size: 0.9375rem; line-height: 1.375rem; }
+.dsp-examples ul:not(.dsp-chips) li { padding-left: 0.85rem; border-left: 2px solid var(--ds-brand); }
+@media (min-width: 640px) { .dsp-examples { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* ------------------------------------------------------------------ 8. what comes next */
+.dsp-next { display: grid; gap: 1rem; }
+.dsp-next-card { position: relative; display: grid; gap: 0.6rem; align-content: start; padding: 1.4rem; border-radius: var(--ds-r-card); border: 1px solid var(--ds-card-border); background: var(--ds-sheen), var(--ds-surface); }
+.dsp-next-card .dsp-icon { width: 2rem; height: 2rem; color: var(--ds-brand); }
+.dsp-next-card p { font-size: 0.9375rem; line-height: 1.5rem; color: var(--ds-ink-2); }
+.dsp-next-card[data-empty] { background: none; border-style: dashed; }
+.dsp-next-card[data-empty] :is(h3, p, .dsp-icon) { color: var(--ds-ink-3); }
+/* planned is a warning-level word here: amber-toned state, never the brand fill */
+.dsp-badge { justify-self: start; padding: 0.2rem 0.55rem; border-radius: var(--ds-r-badge); background: var(--ds-warn-tint); color: var(--ds-warn-ink); font-size: 0.75rem; line-height: 1.125rem; font-weight: 600; }
+@media (min-width: 860px) { .dsp-next { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr); } }
+
+/* ------------------------------------------------------------------ the end */
+.dsp-end { padding-block: clamp(4.5rem, 14vh, 9rem); border-top: 1px solid var(--ds-line); text-align: center;
+  background: radial-gradient(46rem 22rem at 50% 100%, color-mix(in srgb, var(--ds-brand) 18%, transparent), transparent 70%); }
+.dsp-end .dsp-wrap { display: grid; gap: 1.75rem; justify-items: center; }
+.dsp-end h2 { max-width: none; }
+.dsp-foot { display: flex; align-items: center; justify-content: center; gap: 0.75rem; padding: 1.75rem var(--dsp-gutter) 2.5rem; border-top: 1px solid var(--ds-line); font-family: var(--ds-font-mono); font-size: 0.75rem; letter-spacing: 0.08em; color: var(--ds-ink-3); }
+
+/* ------------------------------------------------------------------ motion: a quiet rise as a block enters the screen */
+@keyframes dsp-rise { from { opacity: 0; transform: translateY(1.25rem); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .dsp-reveal { animation: dsp-rise linear both; animation-timeline: view(); animation-range: entry 0% entry 22%; }
+  }
+}

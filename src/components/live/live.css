@@ -1,0 +1,6 @@
+/* the connection pill by state (the base look is `.ds-conn` in ds.css). A failed poll is quiet: a hollow dot and the words. Old data is a warning: the warning tone, a sign and the words. */
+.ds-conn-text { font-variant-numeric: tabular-nums; }
+.ds-conn[data-online][data-state='reconnecting'] { background: var(--ds-sunken); color: var(--ds-ink-2); box-shadow: inset 0 0 0 1px var(--ds-card-border); }
+.ds-conn[data-online][data-state='reconnecting'] .ds-dot { background: transparent; box-shadow: inset 0 0 0 1.5px currentColor; }
+.ds-conn[data-online][data-state='stale'] { background: var(--ds-warn-tint); color: var(--ds-warn-ink); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ds-warn) 60%, transparent); }
+.ds-conn-sign { width: 0.875rem; height: 0.875rem; flex: none; }

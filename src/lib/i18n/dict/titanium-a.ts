@@ -1,0 +1,58 @@
+import { defineDict } from '../define'
+
+/**
+ * The few words the Titanium Dark look added to the pages of „Acum” (Event Control, Ce arde azi, Mesaje, Jurnal incidente, Decizii) and to
+ * their panels: headings of cards and of notes the old look did not have. Everything else on those pages keeps the string it had.
+ */
+export const titaniumA = defineDict({
+  ro: {
+    'tda.critical': 'Acțiune critică',
+    'tda.cancel': 'Anulează',
+    'tda.ann.check': 'Verifică destinatarii și conținutul',
+    'tda.ann.checkBody': 'Anunțul pleacă imediat ce apeși „Trimite anunțul”, către cine ai ales mai sus.',
+    'tda.qm.title': 'QM · Asistent operațional',
+    'tda.about': 'Despre această pagină',
+    'tda.sem.calc': 'Calculate pe loc',
+    'tda.sem.first': 'De rezolvat primele',
+    'tda.sem.next': 'După cele urgente',
+    'tda.sem.most': 'Cele mai multe semnale',
+    'tda.sem.sorted': 'Sortate după gravitate, cele mai grave primele.',
+    'tda.msg.threads': 'Conversații',
+    'tda.msg.unread': 'Mesaje necitite',
+    'tda.msg.handoffs': 'Cu predare',
+    'tda.jrn.all': 'Incidente în jurnal',
+    'tda.jrn.open': 'Deschise',
+    'tda.jrn.closed': 'Închise',
+    'tda.jrn.timeline': 'Cronologia incidentelor',
+    'tda.dec.shown': 'Decizii afișate',
+    'tda.dec.waiting': 'De hotărât',
+    'tda.dec.taken': 'Luate',
+    'tda.dec.replaced': 'Înlocuite',
+    'tda.dec.proposeSub': 'Propunerea intră în registru. Hotărârea o ia un om.',
+  },
+  en: {
+    'tda.critical': 'Critical action',
+    'tda.cancel': 'Cancel',
+    'tda.ann.check': 'Check the recipients and the content',
+    'tda.ann.checkBody': 'The announcement goes out as soon as you press “Send the announcement”, to whoever you chose above.',
+    'tda.qm.title': 'QM · Operations assistant',
+    'tda.about': 'About this page',
+    'tda.sem.calc': 'Worked out on the spot',
+    'tda.sem.first': 'To resolve first',
+    'tda.sem.next': 'After the urgent ones',
+    'tda.sem.most': 'The most signals',
+    'tda.sem.sorted': 'Sorted by severity, the most serious first.',
+    'tda.msg.threads': 'Threads',
+    'tda.msg.unread': 'Unread messages',
+    'tda.msg.handoffs': 'With handoff',
+    'tda.jrn.all': 'Incidents in the log',
+    'tda.jrn.open': 'Open',
+    'tda.jrn.closed': 'Closed',
+    'tda.jrn.timeline': 'Incident timeline',
+    'tda.dec.shown': 'Decisions shown',
+    'tda.dec.waiting': 'To decide',
+    'tda.dec.taken': 'Taken',
+    'tda.dec.replaced': 'Replaced',
+    'tda.dec.proposeSub': 'The proposal goes into the register. A person makes the decision.',
+  },
+})

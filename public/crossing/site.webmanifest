@@ -1,0 +1,13 @@
+{
+  "name": "Orbit Nibiru · The Crossing Point",
+  "short_name": "Orbit Nibiru",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b0b0d",
+  "theme_color": "#0b0b0d",
+  "icons": [
+    { "src": "/crossing/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/crossing/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
