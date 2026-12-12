@@ -1,0 +1,1094 @@
+{
+ "source": "src/domain/structura/layouts.ts",
+ "layout": "beach-please-2026",
+ "metres_per_unit": 5,
+ "points": [
+  {
+   "key": "Scenă 1",
+   "kind": "scena",
+   "name": "Beach, Please! Stage",
+   "x": 24,
+   "z": 79,
+   "facing": "n",
+   "size": "mare"
+  },
+  {
+   "key": "Scenă 2",
+   "kind": "scena",
+   "name": "Essence Stage",
+   "x": 88,
+   "z": 18,
+   "facing": "sw",
+   "size": "medie"
+  },
+  {
+   "key": "Scenă 3",
+   "kind": "scena",
+   "name": "Nibiru Arena",
+   "x": 55,
+   "z": 81,
+   "facing": "n",
+   "size": "mare"
+  },
+  {
+   "key": "Scenă 4",
+   "kind": "scena",
+   "name": "The Fool Stand-up Comedy",
+   "x": 74,
+   "z": 60,
+   "facing": "w",
+   "size": "acoperita"
+  },
+  {
+   "key": "Scenă 5",
+   "kind": "scena",
+   "name": "Eclipse Music Spot",
+   "x": 59,
+   "z": 33,
+   "facing": "s",
+   "size": "platforma"
+  },
+  {
+   "key": "Scenă 6",
+   "kind": "scena",
+   "name": "The Bus",
+   "x": 30,
+   "z": 40,
+   "facing": "s",
+   "size": "platforma"
+  },
+  {
+   "key": "Poartă 1",
+   "kind": "poarta",
+   "name": "Intrarea de nord-vest",
+   "x": 2,
+   "z": 1
+  },
+  {
+   "key": "Poartă 2",
+   "kind": "poarta",
+   "name": "Fast Lane nord-vest",
+   "x": 7,
+   "z": 5
+  },
+  {
+   "key": "Poartă 3",
+   "kind": "poarta",
+   "name": "Intrarea de sud-est",
+   "x": 96,
+   "z": 93
+  },
+  {
+   "key": "Poartă 4",
+   "kind": "poarta",
+   "name": "Fast Lane sud-est",
+   "x": 91,
+   "z": 90
+  },
+  {
+   "key": "Bar 1",
+   "kind": "bar",
+   "name": "Bar VIP",
+   "x": 14,
+   "z": 55
+  },
+  {
+   "key": "Bar 2",
+   "kind": "bar",
+   "name": "Bar 2",
+   "x": 36,
+   "z": 40
+  },
+  {
+   "key": "Bar 3",
+   "kind": "bar",
+   "name": "Bar 3",
+   "x": 48,
+   "z": 72
+  },
+  {
+   "key": "Bar 4",
+   "kind": "bar",
+   "name": "Bar 4",
+   "x": 64,
+   "z": 77
+  },
+  {
+   "key": "Bar 5",
+   "kind": "bar",
+   "name": "Bar 5",
+   "x": 39,
+   "z": 13
+  },
+  {
+   "key": "Bar 6",
+   "kind": "bar",
+   "name": "Bar 6",
+   "x": 72,
+   "z": 15
+  },
+  {
+   "key": "Bar 7",
+   "kind": "bar",
+   "name": "Bar 7",
+   "x": 89,
+   "z": 39
+  },
+  {
+   "key": "Bar 8",
+   "kind": "bar",
+   "name": "Coffee / Bar",
+   "x": 47,
+   "z": 44
+  },
+  {
+   "key": "Magazin 1",
+   "kind": "magazin",
+   "name": "Fashion Street 1",
+   "x": 27,
+   "z": 29
+  },
+  {
+   "key": "Magazin 2",
+   "kind": "magazin",
+   "name": "Fashion Street 2",
+   "x": 32,
+   "z": 29
+  },
+  {
+   "key": "Magazin 3",
+   "kind": "magazin",
+   "name": "Nibiru Merch Store",
+   "x": 58,
+   "z": 75
+  },
+  {
+   "key": "Punct info 1",
+   "kind": "punct_info",
+   "name": "Info",
+   "x": 93,
+   "z": 53
+  },
+  {
+   "key": "Punct info 2",
+   "kind": "punct_info",
+   "name": "Check-in și bilete",
+   "x": 92,
+   "z": 97
+  },
+  {
+   "key": "Punct info 3",
+   "kind": "punct_info",
+   "name": "Info sud",
+   "x": 50,
+   "z": 62
+  },
+  {
+   "key": "Punct info 4",
+   "kind": "punct_info",
+   "name": "Info est",
+   "x": 70,
+   "z": 52
+  },
+  {
+   "key": "Bloc sanitar 1",
+   "kind": "bloc_sanitar",
+   "name": "Bloc sanitar 1",
+   "x": 5,
+   "z": 20
+  },
+  {
+   "key": "Bloc sanitar 2",
+   "kind": "bloc_sanitar",
+   "name": "Bloc sanitar 2",
+   "x": 73,
+   "z": 12
+  },
+  {
+   "key": "Bloc sanitar 3",
+   "kind": "bloc_sanitar",
+   "name": "Bloc sanitar 3",
+   "x": 4,
+   "z": 56
+  },
+  {
+   "key": "Bloc sanitar 4",
+   "kind": "bloc_sanitar",
+   "name": "Bloc sanitar 4",
+   "x": 66,
+   "z": 72
+  },
+  {
+   "key": "Bloc sanitar 5",
+   "kind": "bloc_sanitar",
+   "name": "Bloc sanitar 5",
+   "x": 30,
+   "z": 50
+  },
+  {
+   "key": "Bloc sanitar 6",
+   "kind": "bloc_sanitar",
+   "name": "Bloc sanitar 6",
+   "x": 86,
+   "z": 40
+  },
+  {
+   "key": "Bloc sanitar 7",
+   "kind": "bloc_sanitar",
+   "name": "Bloc sanitar 7",
+   "x": 48,
+   "z": 90
+  },
+  {
+   "key": "Bloc sanitar 8",
+   "kind": "bloc_sanitar",
+   "name": "Bloc sanitar 8",
+   "x": 90,
+   "z": 70
+  },
+  {
+   "key": "Sector 1",
+   "kind": "sector",
+   "name": "Zona Beach, Please! Stage",
+   "x": 24,
+   "z": 68,
+   "rect": {
+    "x0": 4,
+    "z0": 55,
+    "x1": 40,
+    "z1": 92
+   }
+  },
+  {
+   "key": "Sector 2",
+   "kind": "sector",
+   "name": "Zona Nibiru Arena",
+   "x": 54,
+   "z": 72,
+   "rect": {
+    "x0": 40,
+    "z0": 58,
+    "x1": 68,
+    "z1": 92
+   }
+  },
+  {
+   "key": "Sector 3",
+   "kind": "sector",
+   "name": "Centru și Food Corner",
+   "x": 54,
+   "z": 36,
+   "rect": {
+    "x0": 34,
+    "z0": 10,
+    "x1": 72,
+    "z1": 56
+   }
+  },
+  {
+   "key": "Sector 4",
+   "kind": "sector",
+   "name": "Zona Essence și est",
+   "x": 82,
+   "z": 32,
+   "rect": {
+    "x0": 72,
+    "z0": 8,
+    "x1": 96,
+    "z1": 58
+   }
+  },
+  {
+   "key": "Central",
+   "kind": "central",
+   "name": "Comandă",
+   "x": 18,
+   "z": 8
+  },
+  {
+   "key": "Stand 1",
+   "kind": "stand",
+   "name": "Food Corner 1",
+   "x": 52,
+   "z": 24
+  },
+  {
+   "key": "Stand 6",
+   "kind": "stand",
+   "name": "Food Corner 6",
+   "x": 52,
+   "z": 29
+  },
+  {
+   "key": "Stand 2",
+   "kind": "stand",
+   "name": "Food Corner 2",
+   "x": 56,
+   "z": 24
+  },
+  {
+   "key": "Stand 7",
+   "kind": "stand",
+   "name": "Food Corner 7",
+   "x": 56,
+   "z": 29
+  },
+  {
+   "key": "Stand 3",
+   "kind": "stand",
+   "name": "Food Corner 3",
+   "x": 60,
+   "z": 24
+  },
+  {
+   "key": "Stand 8",
+   "kind": "stand",
+   "name": "Food Corner 8",
+   "x": 60,
+   "z": 29
+  },
+  {
+   "key": "Stand 4",
+   "kind": "stand",
+   "name": "Food Corner 4",
+   "x": 64,
+   "z": 24
+  },
+  {
+   "key": "Stand 9",
+   "kind": "stand",
+   "name": "Food Corner 9",
+   "x": 64,
+   "z": 29
+  },
+  {
+   "key": "Stand 5",
+   "kind": "stand",
+   "name": "Food Corner 5",
+   "x": 68,
+   "z": 24
+  },
+  {
+   "key": "Stand 10",
+   "kind": "stand",
+   "name": "Food Corner 10",
+   "x": 68,
+   "z": 29
+  }
+ ],
+ "decor": [
+  {
+   "id": "sea",
+   "kind": "sea",
+   "label": "Marea Neagră",
+   "x": 127,
+   "z": 40,
+   "w": 46,
+   "h": 140
+  },
+  {
+   "id": "beach",
+   "kind": "beach",
+   "label": "Plaja",
+   "x": 102,
+   "z": 40,
+   "w": 4,
+   "h": 140
+  },
+  {
+   "id": "boat-1",
+   "kind": "boat",
+   "label": null,
+   "x": 107,
+   "z": 85
+  },
+  {
+   "id": "boat-2",
+   "kind": "boat",
+   "label": null,
+   "x": 111,
+   "z": 88
+  },
+  {
+   "id": "dn39",
+   "kind": "road",
+   "label": "DN 39",
+   "x": -74.5,
+   "z": -30,
+   "path": [
+    [
+     -74.5,
+     -30
+    ],
+    [
+     -74.5,
+     110
+    ]
+   ],
+   "r": 5
+  },
+  {
+   "id": "acces",
+   "kind": "road",
+   "label": null,
+   "x": -72,
+   "z": 8,
+   "path": [
+    [
+     -72,
+     8
+    ],
+    [
+     -5,
+     8
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "r": 2.2
+  },
+  {
+   "id": "cale-ferata",
+   "kind": "railway",
+   "label": "Calea ferată Costinești–Constanța",
+   "x": -3.7,
+   "z": -30,
+   "path": [
+    [
+     -3.7,
+     -30
+    ],
+    [
+     -3.7,
+     110
+    ]
+   ],
+   "r": 3.5
+  },
+  {
+   "id": "trecere",
+   "kind": "crossing",
+   "label": null,
+   "x": -4,
+   "z": 7
+  },
+  {
+   "id": "gara",
+   "kind": "station",
+   "label": "Gara Costinești",
+   "x": -9,
+   "z": 100,
+   "w": 6,
+   "h": 8
+  },
+  {
+   "id": "parcare-mare",
+   "kind": "parking",
+   "label": "Parcare",
+   "x": -41,
+   "z": -19.5,
+   "w": 58,
+   "h": 13,
+   "rows": 3
+  },
+  {
+   "id": "parcare-mica",
+   "kind": "parking",
+   "label": "Parcare mică",
+   "x": -61,
+   "z": -2,
+   "w": 18,
+   "h": 12,
+   "rows": 2
+  },
+  {
+   "id": "heliport",
+   "kind": "heliport",
+   "label": "Heliport",
+   "x": -38,
+   "z": -4,
+   "r": 4
+  },
+  {
+   "id": "autobuze",
+   "kind": "bus_stop",
+   "label": "Stația de autocare",
+   "x": -19,
+   "z": -5,
+   "w": 10,
+   "h": 8
+  },
+  {
+   "id": "drop-off",
+   "kind": "dropoff",
+   "label": "Drop-off",
+   "x": -25,
+   "z": 4,
+   "w": 6,
+   "h": 4
+  },
+  {
+   "id": "camping",
+   "kind": "camping",
+   "label": "Camping",
+   "x": 28.5,
+   "z": -15.5,
+   "w": 43,
+   "h": 21,
+   "rows": 6
+  },
+  {
+   "id": "emil-costinescu",
+   "kind": "road",
+   "label": "Str. Emil Costinescu",
+   "x": 99,
+   "z": 47,
+   "path": [
+    [
+     99,
+     47
+    ],
+    [
+     99,
+     70
+    ]
+   ],
+   "r": 1.6
+  },
+  {
+   "id": "henri-coanda",
+   "kind": "road",
+   "label": "Str. Henri Coandă",
+   "x": 60,
+   "z": 103,
+   "path": [
+    [
+     60,
+     103
+    ],
+    [
+     90,
+     103
+    ]
+   ],
+   "r": 2.4
+  },
+  {
+   "id": "costinesti",
+   "kind": "town",
+   "label": "Costinești",
+   "x": 75,
+   "z": 109
+  },
+  {
+   "id": "corturi-nv",
+   "kind": "tent",
+   "label": "Control",
+   "x": 12,
+   "z": 6.5,
+   "w": 3,
+   "h": 7
+  },
+  {
+   "id": "corturi-se",
+   "kind": "tent",
+   "label": "Control",
+   "x": 86,
+   "z": 85,
+   "w": 4,
+   "h": 4
+  },
+  {
+   "id": "bilete",
+   "kind": "booth",
+   "label": "Bilete",
+   "x": 92.5,
+   "z": 97,
+   "w": 5,
+   "h": 4
+  },
+  {
+   "id": "promenada-nord",
+   "kind": "alley",
+   "label": null,
+   "x": 25,
+   "z": 14,
+   "path": [
+    [
+     25,
+     14
+    ],
+    [
+     72,
+     14
+    ]
+   ],
+   "r": 2.4
+  },
+  {
+   "id": "pe-jos-gara",
+   "kind": "alley",
+   "label": null,
+   "x": -8,
+   "z": 100,
+   "path": [
+    [
+     -8,
+     100
+    ],
+    [
+     -1.2,
+     97
+    ],
+    [
+     -1.2,
+     12
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "r": 1.6
+  },
+  {
+   "id": "pe-jos-henri",
+   "kind": "alley",
+   "label": null,
+   "x": 88,
+   "z": 103,
+   "path": [
+    [
+     88,
+     103
+    ],
+    [
+     93,
+     99
+    ],
+    [
+     96,
+     93
+    ]
+   ],
+   "r": 1.6
+  },
+  {
+   "id": "aleea-vest",
+   "kind": "alley",
+   "label": null,
+   "x": 2,
+   "z": 1,
+   "path": [
+    [
+     2,
+     1
+    ],
+    [
+     14,
+     20
+    ],
+    [
+     21,
+     34
+    ],
+    [
+     24,
+     57
+    ]
+   ],
+   "r": 2.4
+  },
+  {
+   "id": "aleea-mediana",
+   "kind": "alley",
+   "label": null,
+   "x": 10,
+   "z": 39,
+   "path": [
+    [
+     10,
+     39
+    ],
+    [
+     45,
+     39
+    ]
+   ],
+   "r": 2.2
+  },
+  {
+   "id": "aleea-sud",
+   "kind": "alley",
+   "label": null,
+   "x": 45,
+   "z": 62,
+   "path": [
+    [
+     45,
+     62
+    ],
+    [
+     86,
+     62
+    ]
+   ],
+   "r": 2.4
+  },
+  {
+   "id": "promenada-est",
+   "kind": "alley",
+   "label": null,
+   "x": 86,
+   "z": 30,
+   "path": [
+    [
+     86,
+     30
+    ],
+    [
+     86,
+     70
+    ],
+    [
+     96,
+     93
+    ]
+   ],
+   "r": 2.4
+  },
+  {
+   "id": "diagonala-1",
+   "kind": "alley",
+   "label": null,
+   "x": 24,
+   "z": 57,
+   "path": [
+    [
+     24,
+     57
+    ],
+    [
+     45,
+     62
+    ]
+   ],
+   "r": 2
+  },
+  {
+   "id": "diagonala-2",
+   "kind": "alley",
+   "label": null,
+   "x": 24,
+   "z": 57,
+   "path": [
+    [
+     24,
+     57
+    ],
+    [
+     36,
+     45
+    ]
+   ],
+   "r": 2
+  },
+  {
+   "id": "sens-1",
+   "kind": "roundabout",
+   "label": null,
+   "x": 21,
+   "z": 34,
+   "r": 3
+  },
+  {
+   "id": "sens-2",
+   "kind": "roundabout",
+   "label": null,
+   "x": 24,
+   "z": 57,
+   "r": 3
+  },
+  {
+   "id": "sens-3",
+   "kind": "roundabout",
+   "label": null,
+   "x": 47,
+   "z": 38,
+   "r": 3
+  },
+  {
+   "id": "sens-4",
+   "kind": "roundabout",
+   "label": null,
+   "x": 64,
+   "z": 52,
+   "r": 3
+  },
+  {
+   "id": "amusement",
+   "kind": "amusement",
+   "label": "Amusement Park",
+   "x": 28.5,
+   "z": 8,
+   "w": 13,
+   "h": 10
+  },
+  {
+   "id": "hype",
+   "kind": "hype",
+   "label": "Hype Play",
+   "x": 75.5,
+   "z": 79,
+   "w": 13,
+   "h": 24
+  },
+  {
+   "id": "dinner",
+   "kind": "dome",
+   "label": "Dinner in the Sky",
+   "x": 16,
+   "z": 30,
+   "r": 2
+  },
+  {
+   "id": "ferris",
+   "kind": "ferris",
+   "label": "Roata",
+   "x": 26,
+   "z": 32
+  },
+  {
+   "id": "lidl-tower",
+   "kind": "tower",
+   "label": "Lidl Tower",
+   "x": 45,
+   "z": 52
+  },
+  {
+   "id": "cablu-turn",
+   "kind": "cable",
+   "label": null,
+   "x": 45,
+   "z": 52,
+   "path": [
+    [
+     45,
+     52
+    ],
+    [
+     34,
+     37
+    ]
+   ],
+   "r": 0.3
+  },
+  {
+   "id": "cablu-ne",
+   "kind": "cable",
+   "label": null,
+   "x": 79,
+   "z": 15,
+   "path": [
+    [
+     79,
+     15
+    ],
+    [
+     94,
+     53
+    ]
+   ],
+   "r": 0.3
+  },
+  {
+   "id": "nibiru-teatru",
+   "kind": "dome",
+   "label": "Nibiru Space Theatre",
+   "x": 70,
+   "z": 44,
+   "r": 6
+  },
+  {
+   "id": "dom-1",
+   "kind": "dome",
+   "label": null,
+   "x": 54,
+   "z": 48,
+   "r": 3
+  },
+  {
+   "id": "dom-2",
+   "kind": "dome",
+   "label": null,
+   "x": 62,
+   "z": 47,
+   "r": 3
+  },
+  {
+   "id": "dom-se",
+   "kind": "dome",
+   "label": null,
+   "x": 87,
+   "z": 90,
+   "r": 4
+  },
+  {
+   "id": "baschet",
+   "kind": "court",
+   "label": "Baschet",
+   "x": 41,
+   "z": 27,
+   "w": 4,
+   "h": 4
+  },
+  {
+   "id": "padel",
+   "kind": "court",
+   "label": "Padel",
+   "x": 47,
+   "z": 28,
+   "w": 4,
+   "h": 4
+  },
+  {
+   "id": "roller",
+   "kind": "court",
+   "label": "Roller Rink",
+   "x": 12,
+   "z": 40,
+   "w": 6,
+   "h": 6
+  },
+  {
+   "id": "mitroi",
+   "kind": "dome",
+   "label": "Domeniile Mitroi",
+   "x": 38,
+   "z": 13,
+   "r": 2
+  },
+  {
+   "id": "spital",
+   "kind": "hospital",
+   "label": "Spital de campanie",
+   "x": 5.75,
+   "z": 36.5,
+   "w": 6.5,
+   "h": 11
+  },
+  {
+   "id": "vip-vest",
+   "kind": "vip",
+   "label": "Zona VIP",
+   "x": 8.25,
+   "z": 57.5,
+   "w": 9.5,
+   "h": 25
+  },
+  {
+   "id": "vip-nibiru-1",
+   "kind": "vip",
+   "label": "VIP",
+   "x": 46,
+   "z": 78,
+   "r": 2
+  },
+  {
+   "id": "vip-nibiru-2",
+   "kind": "vip",
+   "label": "VIP",
+   "x": 64,
+   "z": 76,
+   "r": 2
+  },
+  {
+   "id": "lidl",
+   "kind": "shop",
+   "label": "Magazin Lidl",
+   "x": 97.5,
+   "z": 29,
+   "w": 7,
+   "h": 8
+  },
+  {
+   "id": "medical-1",
+   "kind": "medical",
+   "label": "Medical",
+   "x": 82,
+   "z": 12
+  },
+  {
+   "id": "medical-2",
+   "kind": "medical",
+   "label": "Medical",
+   "x": 93,
+   "z": 72
+  },
+  {
+   "id": "medical-3",
+   "kind": "medical",
+   "label": "Medical",
+   "x": 93,
+   "z": 86
+  },
+  {
+   "id": "medical-4",
+   "kind": "medical",
+   "label": "Medical",
+   "x": 47,
+   "z": 58
+  },
+  {
+   "id": "topup-1",
+   "kind": "topup",
+   "label": "Top-up",
+   "x": 16,
+   "z": 4
+  },
+  {
+   "id": "topup-2",
+   "kind": "topup",
+   "label": "Top-up",
+   "x": 73,
+   "z": 17
+  },
+  {
+   "id": "topup-3",
+   "kind": "topup",
+   "label": "Top-up",
+   "x": 48,
+   "z": 59
+  },
+  {
+   "id": "topup-4",
+   "kind": "topup",
+   "label": "Top-up",
+   "x": 88,
+   "z": 67
+  },
+  {
+   "id": "topup-5",
+   "kind": "topup",
+   "label": "Top-up",
+   "x": 92,
+   "z": 36
+  },
+  {
+   "id": "atm-1",
+   "kind": "atm",
+   "label": "ATM",
+   "x": 25,
+   "z": 12
+  },
+  {
+   "id": "atm-2",
+   "kind": "atm",
+   "label": "ATM",
+   "x": 89,
+   "z": 75
+  }
+ ]
+}
