@@ -1,0 +1,29 @@
+/*
+ * Safety: the evacuation banner and its panel. Scarlet is the colour of the evacuation state and nothing else here: one banner, the routes on the map.
+ * Everything comes from src/styles/tokens.css.
+ */
+
+.evac-banner { display: flex; align-items: center; column-gap: 0.75rem; row-gap: 0.1rem; flex-wrap: wrap; margin: 0.5rem 0.75rem 0; padding: 0.4rem 0.9rem; border: 1px solid color-mix(in srgb, var(--ds-scarlet) 55%, transparent); border-radius: var(--ds-r-ctl); background: var(--ds-scarlet-tint); color: var(--ds-scarlet-ink); font-size: var(--ds-fs-callout, 0.9375rem); animation: evac-in var(--ds-dur-move) var(--ds-ease-smooth); }
+.evac-banner[data-exercise='true'] { border-style: dashed; }
+.evac-banner .evac-title { font-weight: 600; }
+.evac-banner .evac-sub { color: var(--ds-ink-2); font-size: var(--ds-fs-footnote, 0.8125rem); }
+@keyframes evac-in { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .evac-banner { animation: none; } }
+@media (max-height: 780px) { .evac-banner { padding-block: 0.3rem; margin-top: 0.35rem; } .evac-banner .evac-sub { display: none; } }
+
+.evac-wall { margin: 0; border-radius: 0; border-inline: 0; }
+
+.safety-section { display: grid; gap: 0.6rem; padding-top: 0.75rem; border-top: 1px solid var(--ds-line); }
+.safety-note { color: var(--ds-ink-2); font-size: var(--ds-fs-footnote, 0.8125rem); }
+.safety-confirm { display: grid; gap: 0.5rem; padding: 0.75rem; border: 1px solid color-mix(in srgb, var(--ds-scarlet) 45%, transparent); border-radius: var(--ds-r-ctl); background: var(--ds-scarlet-tint); }
+.safety-route { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.1rem 0.75rem; padding: 0.4rem 0; border-bottom: 1px solid var(--ds-line); font-size: var(--ds-fs-footnote, 0.8125rem); }
+.safety-route:last-child { border-bottom: 0; }
+.safety-steps { display: grid; gap: 0.4rem; }
+.safety-step { padding: 0.5rem 0.65rem; border: 1px solid var(--ds-card-border); border-radius: var(--ds-r-ctl); background: var(--ds-canvas); }
+.safety-step[data-reached='true'] { border-color: color-mix(in srgb, var(--ds-warn) 55%, transparent); background: var(--ds-warn-tint); }
+.safety-num { display: grid; grid-template-columns: 1fr 5.5rem; align-items: center; gap: 0.5rem; }
+
+/* the routes on the flat map: the dashes run towards the exit; with less motion asked for they stand still */
+.evac-flow { animation: evac-dash 1.4s linear infinite; }
+@keyframes evac-dash { to { stroke-dashoffset: -7.2; } }
+@media (prefers-reduced-motion: reduce) { .evac-flow { animation: none; } }
