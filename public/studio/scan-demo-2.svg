@@ -1,0 +1,4 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240' width='240' height='240' role='img' aria-label='Avatar abstract de test 2'>
+<defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#023e8a'/><stop offset='1' stop-color='#48cae4'/></linearGradient></defs>
+<rect width='240' height='240' fill='url(#g)'/><rect x='84' y='58' width='72' height='72' rx='22' fill='#caf0f8'/><path d='M44 232c8-52 36-82 76-82s68 30 76 82z' fill='#caf0f8'/>
+<text x='120' y='228' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#fff' opacity='.8'>imagine de test 2 · abstract</text></svg>
