@@ -1,0 +1,377 @@
+/*
+ * Design tokens of the whole app: FrontRow (the approved design system board, Figma node 17:12042).
+ *
+ * Three layers:
+ *   1. primitives   --ds-sky-*, --ds-scarlet-*, --ds-slate-*   raw values, never used by a component
+ *   2. semantic     --ds-canvas, --ds-ink, --ds-brand ...       what a component asks for
+ *   3. Tailwind     @theme inline below                         the same names as utilities: bg-surface, text-ink-2, shadow-e2, ease-smooth
+ *
+ * Crossing Point palette. Secondary text on raised surfaces uses a lighter muted shade for AA.
+ * Dark labels on bright actions. Operational states have independent semantic colours.
+ * Scoping: the variables the old pages know (--bg, --fg, --accent ...) are remapped only below a wrapper that carries
+ * data-ui="apple" (see the end of the file); the root layout carries it, so every page is drawn from these tokens.
+ */
+
+:root,
+[data-theme='dark'] {
+  /* 1. primitives (the names are older than the theme: sky is the orange family, scarlet the red one, slate the titanium greys).
+     50 to 100 are light, 800 and up dark, whatever the theme: the drawn clips and the shop illustrations ask for them by that meaning. */
+  --ds-sky-50: #fff2e7;
+  --ds-sky-100: #ffd7b7;
+  --ds-sky-300: #ffb16e;
+  --ds-sky-400: #ff8c35;
+  --ds-sky-500: #ff6a00;
+  --ds-sky-600: #e65f00;
+  --ds-sky-700: #ac4700;
+  --ds-sky-800: #76370e;
+  --ds-sky-900: #49230d;
+  --ds-sky-950: #301b10;
+  --ds-scarlet-300: #ff8e96;
+  --ds-scarlet-400: #ff9299;
+  --ds-scarlet-500: #ff747d;
+  --ds-scarlet-950: #3f343f;
+  --ds-slate-0: #ffffff;
+  --ds-slate-25: #f5f5f5;
+  --ds-slate-100: #e6e6e8;
+  --ds-slate-200: #c6c6ca;
+  --ds-slate-300: #a1a1aa;
+  --ds-slate-600: #303036;
+  --ds-slate-700: #48484e;
+  --ds-slate-800: #202024;
+  --ds-slate-850: #151518;
+  --ds-slate-900: #101013;
+  --ds-slate-950: #0b0b0d;
+  /* the dark of a screen that shows a picture or a video, darker than the ground */
+  --ds-screen: #09090b;
+
+  /* 2. semantic: surfaces. Ground, card, the well inside a card (a track, a neutral badge), what is raised on a card, a hovered row */
+  --ds-canvas: var(--ds-slate-950);
+  --ds-surface: var(--ds-slate-850);
+  --ds-sunken: var(--ds-slate-900);
+  --ds-raised: var(--ds-slate-800);
+  --ds-hover: #25252a;
+
+  /* semantic: text */
+  --ds-ink: var(--ds-slate-25);
+  --ds-ink-2: var(--ds-slate-200);
+  --ds-ink-3: var(--ds-slate-300);
+  /* the label on a filled orange or red control */
+  --ds-on-brand: #100b07;
+  --ds-on-strong: #100b07;
+  /* the light paper a QR code is printed on, whatever the theme: dark modules on a light quiet zone, so a scanner reads it */
+  --ds-paper: var(--ds-slate-0);
+  --ds-paper-ink: #0f1b2a;
+
+  /* semantic: hairlines */
+  /* the 1 px border of a card (the board's Border); --ds-line is for dividers inside it (alpha, so it sits on every surface) */
+  --ds-card-border: var(--ds-slate-600);
+  --ds-line: rgb(161 161 170 / .15);
+  --ds-line-strong: rgb(161 161 170 / .32);
+  /* the edge of an input, a checkbox, the off track of a switch: a control boundary needs 3:1 against its surface */
+  --ds-control-edge: #82828c;
+
+  /* semantic: brand (interactive) */
+  --ds-brand: var(--ds-sky-500);
+  --ds-brand-strong: var(--ds-sky-500);
+  --ds-brand-press: var(--ds-sky-400);
+  --ds-brand-ink: var(--ds-sky-300);
+  --ds-brand-tint: var(--ds-sky-950);
+  --ds-brand-tint-2: var(--ds-sky-900);
+
+  /* semantic: urgency (critical red) */
+  --ds-scarlet: var(--ds-scarlet-500);
+  --ds-scarlet-strong: var(--ds-scarlet-500);
+  --ds-scarlet-press: var(--ds-scarlet-400);
+  --ds-scarlet-ink: var(--ds-scarlet-300);
+  --ds-scarlet-tint: var(--ds-scarlet-950);
+
+  /* semantic: states that are not urgency. Warning is amber on purpose: it must never be read as red. */
+  --ds-urgent: #ff6a3d;
+  --ds-fr-overlay: #09090bcc;
+  --ds-fr-backdrop: #09090b;
+  --ds-fr-navigation: #111114;
+  --ds-fr-urgent-ink: #1a0e08;
+  --ds-fr-divider: #25252b;
+  --ds-fr-price-ink: #2a1a05;
+  --ds-fr-inactive: #a1a1aa;
+
+  --ds-ok: #66d6aa;
+  --ds-ok-ink: #7dddb7;
+  --ds-ok-tint: #294044;
+  --ds-warn: #f1be72;
+  --ds-warn-ink: #f4c784;
+  --ds-warn-tint: #3b3d3d;
+
+  /* semantic: elevation, three levels only. 1 = cards, 2 = a card lifted by hover or a pressed control row, 3 = sheets, popovers and the QM panel */
+  --ds-shadow-1: 0 1px 2px rgb(5 9 14 / 0.3), 0 8px 22px -10px rgb(5 9 14 / 0.45);
+  --ds-shadow-2: 0 2px 4px rgb(5 9 14 / 0.32), 0 14px 30px -10px rgb(5 9 14 / 0.55);
+  --ds-shadow-3: 0 4px 10px rgb(5 9 14 / 0.35), 0 30px 64px -14px rgb(5 9 14 / 0.7);
+  /* the soft shadow under an object that has no box of its own: place icons, avatars, the QM orb */
+  --ds-object-shadow: drop-shadow(0 3px 5px rgb(5 9 14 / 0.45));
+  --ds-ring: 0 0 0 3px rgb(255 106 0 / .55);
+  /* the very soft top-to-bottom sheen of a card and of a graphite control */
+  --ds-sheen: linear-gradient(180deg, rgb(255 255 255 / 0.045), rgb(255 255 255 / 0) 62%);
+  /* the fill of the primary action: orange with the same sheen, and its lit top edge */
+  --ds-brand-fill: linear-gradient(180deg,#ff8331,#ff6a00);
+  --ds-brand-fill-hover: linear-gradient(180deg,#ff9e59,#ff7c21);
+
+  /* semantic: materials (translucent surfaces; the blur is applied by .ds-material*) */
+  --ds-mat-thin: rgb(21 21 24 / .74);
+  --ds-mat-regular: rgb(21 21 24 / .86);
+  --ds-mat-thick: rgb(21 21 24 / .95);
+  --ds-mat-chrome: rgb(11 11 13 / .90);
+  /* the phone tab bar and the banner under it: labels sit over any page content, so the bar is solid */
+  --ds-mat-bar: #0b0b0d;
+  --ds-mat-edge: rgb(255 255 255 / 0.07);
+  --ds-mat-rim: rgb(161 161 170 / .2);
+  --ds-mat-blur: blur(20px) saturate(1.6);
+  /* the map label pills: dark, translucent, light text */
+  --ds-pill-fill: rgb(11 11 13 / .88);
+
+  /* 3. type: Inter for controls, Space Grotesk for headings. Both are loaded locally */
+  --ds-font-ui: var(--font-inter), 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --ds-font-display: var(--font-space), var(--font-inter), 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --ds-font-mono: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* radii: 14 px is the card (the board's radius/card), the rest scales down from it */
+  --ds-r-xs: 6px;
+  --ds-r-badge: 7px;
+  --ds-r-ctl: 10px;
+  --ds-r-card: 14px;
+  --ds-r-sheet: 18px;
+  --ds-r-pill: 999px;
+
+  /* spacing: a 4 px grid */
+  --ds-s-1: 4px;
+  --ds-s-2: 8px;
+  --ds-s-3: 12px;
+  --ds-s-4: 16px;
+  --ds-s-5: 20px;
+  --ds-s-6: 24px;
+  --ds-s-8: 32px;
+  --ds-s-10: 40px;
+
+  /* motion: nothing UI-level lasts longer than 500 ms. Only transform and opacity move (hover colours are the one exception, 160 ms). */
+  --ds-dur-press: 100ms;
+  --ds-dur-fast: 160ms;
+  --ds-dur-base: 220ms;
+  --ds-dur-sheet: 300ms;
+  --ds-dur-move: 400ms;
+  /* reduced motion: every move becomes a plain cross-fade of this length */
+  --ds-dur-reduced: 200ms;
+  /* the stagger between the cards of one entrance */
+  --ds-stagger: 45ms;
+  --ds-ease-standard: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --ds-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ds-ease-sheet: cubic-bezier(0.32, 0.72, 0, 1);
+  /* spring-smooth: a critically damped spring, no bounce, for moves and repositioning (about 400 ms). Fallback: a cubic-bezier of the same shape. */
+  --ds-ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  /* spring-snappy: slightly underdamped (about 4 percent overshoot), for sheets, popovers and toasts (about 300 ms). */
+  --ds-ease-snappy: cubic-bezier(0.34, 1.25, 0.64, 1);
+
+  /* stacking */
+  --ds-z-map: 10;
+  --ds-z-sheet: 20;
+  --ds-z-qm: 25;
+  --ds-z-bar: 40;
+  --ds-z-popover: 50;
+  --ds-z-toast: 60;
+  --ds-z-live: 70;
+  --ds-z-banner: 80;
+
+  /* the geometry of the shell */
+  --ds-sidebar-w: 13.25rem;
+  --ds-topbar-h: 3.25rem;
+  --ds-touch: 44px;
+  /* the demo banner at the very bottom (it clears the home indicator of a phone) and the phone tab bar that sits on it */
+  --ds-banner-h: calc(2.25rem + env(safe-area-inset-bottom, 0px));
+  --ds-tabbar-h: 3.25rem;
+  /* page geometry: one gutter and a few widths, so every page lines up the same way */
+  --ds-gutter: 1rem;
+  --ds-w-wide: 80rem;
+  --ds-w-page: 64rem;
+  --ds-w-narrow: 40rem;
+  --ds-w-form: 28rem;
+}
+
+@media (min-width: 768px) {
+  :root,
+  [data-theme='dark'] {
+    --ds-gutter: 1.75rem;
+  }
+}
+
+@supports (transition-timing-function: linear(0, 1)) {
+  :root,
+  [data-theme='dark'] {
+    --ds-ease-smooth: linear(0, 0.0477, 0.1531, 0.2784, 0.4028, 0.5162, 0.6144, 0.6965, 0.7636, 0.8174, 0.86, 0.8933, 0.9191, 0.9389, 0.9541, 0.9656, 0.9743, 0.9808, 0.9858, 0.9895, 0.9922, 0.9942, 0.9958, 0.9969, 0.9977, 0.9983, 0.9988);
+    --ds-ease-snappy: linear(0, 0.1252, 0.3721, 0.6178, 0.809, 0.9342, 1.0033, 1.0327, 1.0383, 1.0323, 1.0226, 1.0134, 1.0064, 1.002, 0.9996, 0.9987, 0.9985, 0.9988, 0.9992, 0.9995, 0.9998, 0.9999, 1, 1.0001, 1.0001, 1, 1);
+  }
+}
+
+/* people who ask for less transparency or more contrast get solid chrome: no blur, an opaque surface, a firmer edge */
+@media (prefers-reduced-transparency: reduce) {
+  :root,
+  [data-theme='dark'] {
+    --ds-mat-thin: var(--ds-surface);
+    --ds-mat-regular: var(--ds-surface);
+    --ds-mat-thick: var(--ds-surface);
+    --ds-mat-chrome: var(--ds-canvas);
+    --ds-mat-bar: var(--ds-canvas);
+    --ds-pill-fill: var(--ds-surface);
+    --ds-mat-blur: none;
+  }
+}
+@media (prefers-contrast: more) {
+  :root,
+  [data-theme='dark'] {
+    --ds-mat-thin: var(--ds-surface);
+    --ds-mat-regular: var(--ds-surface);
+    --ds-mat-thick: var(--ds-surface);
+    --ds-mat-chrome: var(--ds-surface);
+    --ds-mat-bar: var(--ds-surface);
+    --ds-pill-fill: var(--ds-surface);
+    --ds-mat-blur: none;
+    --ds-line: var(--ds-line-strong);
+    --ds-card-border: var(--ds-control-edge);
+  }
+}
+
+/* 3. Tailwind: the semantic layer as utilities (bg-canvas, text-ink-2, border-line, shadow-e2, rounded-ctl, ease-smooth, text-body ...) */
+@theme inline {
+  --color-canvas: var(--ds-canvas);
+  --color-surface: var(--ds-surface);
+  --color-sunken: var(--ds-sunken);
+  --color-raised: var(--ds-raised);
+  --color-screen: var(--ds-screen);
+  --color-paper: var(--ds-paper);
+  --color-paper-ink: var(--ds-paper-ink);
+  --color-hover: var(--ds-hover);
+  --color-ink: var(--ds-ink);
+  --color-ink-2: var(--ds-ink-2);
+  --color-ink-3: var(--ds-ink-3);
+  --color-on-brand: var(--ds-on-brand);
+  --color-on-strong: var(--ds-on-strong);
+  --color-line: var(--ds-line);
+  --color-edge: var(--ds-card-border);
+  --color-line-strong: var(--ds-line-strong);
+  --color-brand: var(--ds-brand);
+  --color-brand-strong: var(--ds-brand-strong);
+  --color-brand-press: var(--ds-brand-press);
+  --color-brand-ink: var(--ds-brand-ink);
+  --color-brand-tint: var(--ds-brand-tint);
+  --color-brand-tint-2: var(--ds-brand-tint-2);
+  --color-scarlet: var(--ds-scarlet);
+  --color-scarlet-strong: var(--ds-scarlet-strong);
+  --color-scarlet-press: var(--ds-scarlet-press);
+  --color-scarlet-ink: var(--ds-scarlet-ink);
+  --color-scarlet-tint: var(--ds-scarlet-tint);
+  --color-ok: var(--ds-ok);
+  --color-ok-ink: var(--ds-ok-ink);
+  --color-ok-tint: var(--ds-ok-tint);
+  --color-warn: var(--ds-warn);
+  --color-warn-ink: var(--ds-warn-ink);
+  --color-warn-tint: var(--ds-warn-tint);
+
+  --font-ui: var(--ds-font-ui);
+  --font-display: var(--ds-font-display);
+  --font-mono-ui: var(--ds-font-mono);
+
+  --text-caption2: 0.6875rem;
+  --text-caption2--line-height: 0.875rem;
+  --text-caption: 0.75rem;
+  --text-caption--line-height: 1rem;
+  --text-footnote: 0.8125rem;
+  --text-footnote--line-height: 1.125rem;
+  --text-body: 0.875rem;
+  --text-body--line-height: 1.25rem;
+  --text-callout: 0.9375rem;
+  --text-callout--line-height: 1.3125rem;
+  --text-headline: 1.0625rem;
+  --text-headline--line-height: 1.375rem;
+  --text-title3: 1.25rem;
+  --text-title3--line-height: 1.625rem;
+  --text-title2: 1.375rem;
+  --text-title2--line-height: 1.75rem;
+  --text-title1: 1.75rem;
+  --text-title1--line-height: 2.125rem;
+  --text-large: 2.125rem;
+  --text-large--line-height: 2.5rem;
+
+  --radius-xs: var(--ds-r-xs);
+  --radius-badge: var(--ds-r-badge);
+  --radius-ctl: var(--ds-r-ctl);
+  --radius-card: var(--ds-r-card);
+  --radius-sheet: var(--ds-r-sheet);
+
+  --shadow-e1: var(--ds-shadow-1);
+  --shadow-e2: var(--ds-shadow-2);
+  --shadow-e3: var(--ds-shadow-3);
+
+  --ease-smooth: var(--ds-ease-smooth);
+  --ease-snappy: var(--ds-ease-snappy);
+  --ease-sheet: var(--ds-ease-sheet);
+  --ease-ds-out: var(--ds-ease-out);
+
+  --z-sheet: var(--ds-z-sheet);
+  --z-bar: var(--ds-z-bar);
+  --z-popover: var(--ds-z-popover);
+}
+
+/*
+ * The wrapper that opts a page into the new look: <div data-ui="apple">. Below it (and on <html>, <body>, the header and the demo
+ * banner that sit outside it, through :has) the variables the old components were written against are the new tokens, so a page
+ * adopts the system by carrying the attribute, and a component by naming the semantic tokens.
+ */
+:root:has([data-ui='apple']) {
+  color-scheme: dark;
+  --bg: var(--ds-canvas);
+  --bg-2: var(--ds-surface);
+  --bg-3: var(--ds-sunken);
+  --fg: var(--ds-ink);
+  --muted: var(--ds-ink-3);
+  --accent: var(--ds-brand);
+  --accent-fg: var(--ds-on-brand);
+  --border: var(--ds-card-border);
+  --error: var(--ds-scarlet-ink);
+  --success: var(--ds-ok-ink);
+  --warn: var(--ds-warn-ink);
+  --radius: var(--ds-r-ctl);
+  --radius-card: var(--ds-r-card);
+  --radius-pill: var(--ds-r-pill);
+  --lantern-panel: var(--ds-mat-chrome);
+}
+
+:root:has([data-ui='apple']) body {
+  background: var(--ds-canvas);
+  color: var(--ds-ink);
+  font-family: var(--ds-font-ui);
+  line-height: 1.5;
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+:root:has([data-ui='apple']) :is(h1, h2, h3) {
+  font-family: var(--ds-font-display);
+  line-height: 1.15;
+  letter-spacing: -0.014em;
+}
+
+:root:has([data-ui='apple']) :is(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: none;
+  box-shadow: var(--ds-ring);
+  border-radius: var(--ds-r-ctl);
+}
+
+/* the demo banner stays on every page; inside the new look it is a quiet translucent strip */
+:root:has([data-ui='apple']) [data-demo-banner] {
+  background: var(--ds-mat-chrome);
+  -webkit-backdrop-filter: var(--ds-mat-blur);
+  backdrop-filter: var(--ds-mat-blur);
+  border-top: 1px solid var(--ds-line);
+  color: var(--ds-ink-3);
+  font-size: 0.75rem;
+  letter-spacing: 0.01em;
+  z-index: var(--ds-z-banner);
+}
