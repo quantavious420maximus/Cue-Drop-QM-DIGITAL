@@ -1,0 +1,97 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+!.env.example
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+/.superpowers
+
+# local persistence
+/.data/
+
+# plan B on the laptop: its own copy of the data and its named snapshots
+/.plan-b/
+
+# local secrets, never commit
+.secrets/
+PAROLA-DEMO.txt
+.vercel
+
+# playwright
+/e2e-results/
+/playwright-report/
+
+# Local tooling
+.pnp*
+dist/
+.vscode/
+.idea/
+*.log
+
+# Optional offline gallery cache
+/public/studio/creatie/examples/**
+!/public/studio/creatie/examples/index.json
+
+# Blender festival map: generated output stays local (scenes, previews, checkpoints)
+blender/renders/
+blender/checkpoints/
+blender/*.blend
+blender/*.blend1
+__pycache__/
+
+# Local tool state and credentials never belong in the repository
+.claude/
+supabase/.temp/
+.secrets/
+.vercel/
+.env*
+!.env.example
+*.pem
+*.key
+# Git bundles are copies of the history itself
+*.bundle
+
+node_modules/
+e2e-results/
+generated_images/
+AGENTS.md
+*.command
+
+*.command
