@@ -1,0 +1,5 @@
+Autocar din Cluj-Napoca; transport; 70; 40
+Autocar din Brașov; transport; 60; 30
+Loc de camping lângă scenă; cazare; 120; 50
+Fast lane · acces rapid; fast_lane; 45; 200
+Tricou Dealul Verde; merch; 80; 100
